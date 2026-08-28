@@ -1,0 +1,39 @@
+
+Scene: /root/autodl-tmp/8-Saint-Joseph-Oratory_gw_F1_2
+Method: ours_50000
+Metric evaluation progress:   0%|          | 0/31 [00:00<?, ?it/s]Metric evaluation progress:   3%|▎         | 1/31 [00:01<00:42,  1.40s/it]Metric evaluation progress:  13%|█▎        | 4/31 [00:01<00:08,  3.26it/s]Metric evaluation progress:  19%|█▉        | 6/31 [00:01<00:05,  4.86it/s]Metric evaluation progress:  26%|██▌       | 8/31 [00:01<00:03,  6.44it/s]Metric evaluation progress:  32%|███▏      | 10/31 [00:02<00:02,  7.89it/s]Metric evaluation progress:  39%|███▊      | 12/31 [00:02<00:02,  9.15it/s]Metric evaluation progress:  45%|████▌     | 14/31 [00:02<00:01, 10.21it/s]Metric evaluation progress:  52%|█████▏    | 16/31 [00:02<00:01, 11.08it/s]Metric evaluation progress:  58%|█████▊    | 18/31 [00:02<00:01, 11.71it/s]Metric evaluation progress:  65%|██████▍   | 20/31 [00:02<00:00, 12.19it/s]Metric evaluation progress:  71%|███████   | 22/31 [00:02<00:00, 12.55it/s]Metric evaluation progress:  77%|███████▋  | 24/31 [00:03<00:00, 12.81it/s]Metric evaluation progress:  84%|████████▍ | 26/31 [00:03<00:00, 13.00it/s]Metric evaluation progress:  90%|█████████ | 28/31 [00:03<00:00, 13.13it/s]Metric evaluation progress:  97%|█████████▋| 30/31 [00:03<00:00, 13.22it/s]Metric evaluation progress: 100%|██████████| 31/31 [00:03<00:00,  8.70it/s]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  SSIM :    0.7671199
+  PSNR :   22.5015697
+  LPIPS:    0.3126173
+

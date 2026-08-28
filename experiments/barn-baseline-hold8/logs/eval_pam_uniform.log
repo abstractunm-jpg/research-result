@@ -1,0 +1,39 @@
+[INFO] Loading scene, information and GT
+
+===========================
+Evaluating Barn
+===========================
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn.ply
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn_COLMAP_SfM.log
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn_COLMAP_SfM.log
+Estimated trajectory will leave as it is, no sparsity op is performed!
+[INFO] Loading and aligning the reconstruction
+[DEBUG] Loading predicted mesh: /root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/meshes/mesh_pam_1m_post.ply
+[DEBUG] Creating Open3D triangle mesh
+[DEBUG] Computing trajectory transform
+[INFO] First ICP iteration --------------------------------
+Traceback (most recent call last):
+  File "/root/autodl-tmp/GaussianWrapping/gaussian_wrapping/eval/TNTUniScanEvals/uniform_sampling_eval.py", line 396, in <module>
+    run_evaluation(
+  File "/root/autodl-tmp/GaussianWrapping/gaussian_wrapping/eval/TNTUniScanEvals/uniform_sampling_eval.py", line 266, in run_evaluation
+    predicted_pcd = get_predicted_pcd(ply_path, gt_pcd, trajectory_transform, vol, dTau, num_surface_samples)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/GaussianWrapping/gaussian_wrapping/eval/TNTUniScanEvals/uniform_sampling_eval.py", line 179, in get_predicted_pcd
+    trajectory_transform = compute_trajectory_transform(unaligned_mesh_o3d, trajectory_transform, gt_pcd, vol, dTau, debug_path=debug_path)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/GaussianWrapping/gaussian_wrapping/eval/TNTUniScanEvals/uniform_sampling_eval.py", line 144, in compute_trajectory_transform
+    pcd_icp1 = sample_points_from_mesh(mesh_o3d, int(1e6), trajectory_transform, crop_volume)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/GaussianWrapping/gaussian_wrapping/eval/TNTUniScanEvals/uniform_sampling_eval.py", line 59, in sample_points_from_mesh
+    sampled_vertices, _ = sample_surface(mesh_cropped, surface_samples=num_points)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/GaussianWrapping/gaussian_wrapping/eval/TNTUniScanEvals/uniform_sampling_eval.py", line 42, in sample_surface
+    sampled_v, sampled_faces = trimesh.sample.sample_surface_even(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/trimesh/sample.py", line 211, in sample_surface_even
+    points, index = sample_surface(mesh, count * 3, seed=seed)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/trimesh/sample.py", line 71, in sample_surface
+    face_pick = random(count) * weight_cum[-1]
+                                ~~~~~~~~~~^^^^
+IndexError: index -1 is out of bounds for axis 0 with size 0

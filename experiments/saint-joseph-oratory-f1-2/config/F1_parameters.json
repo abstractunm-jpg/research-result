@@ -1,0 +1,21 @@
+{
+  "tier": "F1-2",
+  "source_path": "/root/autodl-tmp/8-Saint-Joseph-Oratory",
+  "model_path": "/root/autodl-tmp/8-Saint-Joseph-Oratory_gw_F1_2",
+  "eval": true,
+  "iterations": 50000,
+  "densify_from_iter": 500,
+  "densify_until_iter": 30000,
+  "densify_grad_threshold": 0.00015,
+  "densification_interval": 100,
+  "opacity_reset_interval": 3000,
+  "resolution": -1,
+  "image_count": 243,
+  "original_resolution": [
+    4032,
+    3024
+  ],
+  "gpu": "NVIDIA GeForce RTX 4090 24GB",
+  "mesh_generation": false,
+  "fallback_reason": "F1-1 CUDA OOM at approx iteration 38220"
+}

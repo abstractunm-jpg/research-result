@@ -1,0 +1,4 @@
+mesh,vertices,faces,size_mb,watertight,path
+mtet_raw,4893554,9621127,193.95,False,/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/meshes/mesh_mtet_2pivots_raw.ply
+mtet_post,4555270,9062348,216.615,False,/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/meshes/mesh_mtet_2pivots_post.ply
+pam_post,891807,1873520,43.64,False,/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/meshes/mesh_pam_1m_post.ply

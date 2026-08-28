@@ -1,0 +1,62 @@
+
+Scene: /root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8
+Method: ours_30000
+Metric evaluation progress:   0%| | 0/52 [00:00/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/conv.py:456: UserWarning: Plan failed with a cudnnException: CUDNN_BACKEND_EXECUTION_PLAN_DESCRIPTOR: cudnnFinalize Descriptor Failed cudnn_status: CUDNN_STATUS_NOT_SUPPORTED (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:919.)
+  return F.conv2d(input, weight, bias, self.stride,
+
+Metric evaluation progress:   2%| | 1/52 [00:01
+
+
+
+
+
+Metric evaluation progress:  13%|▏| 7/52 [00:01
+
+
+
+
+Metric evaluation progress:  23%|▏| 12/52 [00:0
+
+
+
+
+Metric evaluation progress:  33%|▎| 17/52 [00:0
+
+
+
+
+Metric evaluation progress:  42%|▍| 22/52 [00:0
+
+
+
+
+Metric evaluation progress:  52%|▌| 27/52 [00:0
+
+
+
+
+Metric evaluation progress:  62%|▌| 32/52 [00:0
+
+
+
+
+Metric evaluation progress:  71%|▋| 37/52 [00:0
+
+
+
+
+Metric evaluation progress:  81%|▊| 42/52 [00:0
+
+
+
+
+Metric evaluation progress:  90%|▉| 47/52 [00:0
+
+
+
+
+Metric evaluation progress: 100%|█| 52/52 [00:0Metric evaluation progress: 100%|█| 52/52 [00:0
+  SSIM :    0.8933578
+  PSNR :   28.3488998
+  LPIPS:    0.1532771
+

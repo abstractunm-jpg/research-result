@@ -1,0 +1,7 @@
+scene,experiment,mesh_method,evaluation,precision,recall,fscore,log_path
+Barn,baseline_ours_eval_hold8,mtet,uniform,0.5113,0.5186,0.5149,/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_mtet_uniform.log
+Barn,baseline_ours_eval_hold8,mtet,virtual_scan,0.5582,0.4586,0.5035,/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_mtet_virtual_scan.log
+Barn,baseline_ours_eval_hold8,mtet,legacy,0.6364,0.467,0.5387,/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_mtet_legacy.log
+Barn,baseline_ours_eval_hold8,pam,uniform,,,,/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_pam_uniform.log
+Barn,baseline_ours_eval_hold8,pam,virtual_scan,,,,/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_pam_virtual_scan.log
+Barn,baseline_ours_eval_hold8,pam,legacy,0.0,0.0,0.0,/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_pam_legacy.log

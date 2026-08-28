@@ -1,0 +1,15 @@
+# 3DGS models and checkpoints are intentionally excluded from this repository.
+*.pth
+**/point_cloud/**
+**/Gaussian/**
+
+# Point samples generated during mesh extraction/evaluation are not final meshes.
+**/*candidate_points*.ply
+**/*.precision.ply
+**/*.recall.ply
+
+# Local/editor artifacts.
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

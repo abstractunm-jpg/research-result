@@ -1,0 +1,197 @@
+[INFO] Loading scene, information and GT
+
+===========================
+Evaluating Barn
+===========================
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn.ply
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn_COLMAP_SfM.log
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn_COLMAP_SfM.log
+Estimated trajectory will leave as it is, no sparsity op is performed!
+[INFO] Loading and aligning the reconstruction
+[DEBUG] Loading predicted mesh: /root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/meshes/mesh_mtet_2pivots_post.ply
+[DEBUG] Creating Open3D triangle mesh
+[DEBUG] Computing trajectory transform
+[INFO] First ICP iteration --------------------------------
+[Registration] voxel_size: 0.010000, threshold: 0.800000
+[WARNING] Assuming source point cloud is already cropped and downsampled
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 4397843 points.
+[Open3D DEBUG] ICP Iteration #0: Fitness 1.0000, RMSE 0.1631
+[Open3D DEBUG] ICP Iteration #1: Fitness 1.0000, RMSE 0.1474
+[Open3D DEBUG] ICP Iteration #2: Fitness 1.0000, RMSE 0.1341
+[Open3D DEBUG] ICP Iteration #3: Fitness 1.0000, RMSE 0.1233
+[Open3D DEBUG] ICP Iteration #4: Fitness 1.0000, RMSE 0.1146
+[Open3D DEBUG] ICP Iteration #5: Fitness 1.0000, RMSE 0.1076
+[Open3D DEBUG] ICP Iteration #6: Fitness 0.9999, RMSE 0.1020
+[Open3D DEBUG] ICP Iteration #7: Fitness 0.9999, RMSE 0.0976
+[Open3D DEBUG] ICP Iteration #8: Fitness 0.9999, RMSE 0.0940
+[Open3D DEBUG] ICP Iteration #9: Fitness 0.9999, RMSE 0.0913
+[Open3D DEBUG] ICP Iteration #10: Fitness 0.9999, RMSE 0.0891
+[Open3D DEBUG] ICP Iteration #11: Fitness 0.9999, RMSE 0.0875
+[Open3D DEBUG] ICP Iteration #12: Fitness 0.9999, RMSE 0.0862
+[Open3D DEBUG] ICP Iteration #13: Fitness 0.9999, RMSE 0.0852
+[Open3D DEBUG] ICP Iteration #14: Fitness 0.9999, RMSE 0.0844
+[Open3D DEBUG] ICP Iteration #15: Fitness 0.9999, RMSE 0.0839
+[Open3D DEBUG] ICP Iteration #16: Fitness 0.9999, RMSE 0.0834
+[Open3D DEBUG] ICP Iteration #17: Fitness 0.9999, RMSE 0.0831
+[Open3D DEBUG] ICP Iteration #18: Fitness 0.9999, RMSE 0.0828
+[Open3D DEBUG] ICP Iteration #19: Fitness 0.9999, RMSE 0.0826
+[Open3D DEBUG] ICP Iteration #20: Fitness 0.9999, RMSE 0.0825
+[Open3D DEBUG] ICP Iteration #21: Fitness 0.9999, RMSE 0.0824
+[Open3D DEBUG] ICP Iteration #22: Fitness 0.9999, RMSE 0.0823
+[Open3D DEBUG] ICP Iteration #23: Fitness 0.9999, RMSE 0.0823
+[Open3D DEBUG] ICP Iteration #24: Fitness 0.9999, RMSE 0.0822
+[Open3D DEBUG] ICP Iteration #25: Fitness 0.9999, RMSE 0.0822
+[Open3D DEBUG] ICP Iteration #26: Fitness 0.9999, RMSE 0.0822
+[Open3D DEBUG] ICP Iteration #27: Fitness 0.9999, RMSE 0.0822
+[Open3D DEBUG] ICP Iteration #28: Fitness 0.9999, RMSE 0.0822
+[Open3D DEBUG] ICP Iteration #29: Fitness 0.9999, RMSE 0.0822
+[Open3D DEBUG] ICP Iteration #30: Fitness 0.9999, RMSE 0.0821
+[Open3D DEBUG] ICP Iteration #31: Fitness 0.9999, RMSE 0.0821
+[Open3D DEBUG] ICP Iteration #32: Fitness 0.9999, RMSE 0.0821
+[Open3D DEBUG] ICP Iteration #33: Fitness 0.9999, RMSE 0.0821
+[Open3D DEBUG] ICP Iteration #34: Fitness 0.9999, RMSE 0.0821
+[INFO] Second ICP iteration --------------------------------
+[Open3D DEBUG] [RemoveDuplicatedVertices] 0 vertices have been removed.
+[Open3D DEBUG] [RemoveDuplicatedTriangles] 0 triangles have been removed.
+[Open3D DEBUG] [RemoveUnreferencedVertices] 68 vertices have been removed.
+[Open3D DEBUG] [RemoveDegenerateTriangles] 0 triangles have been removed.
+[Open3D DEBUG] Triangle mesh sampled from 4555269 vertices and 9062348 triangles to 1844336 vertices and 3684742 triangles.
+[Registration] voxel_size: 0.005000, threshold: 0.200000
+[WARNING] Assuming source point cloud is already cropped and downsampled
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 10532960 points.
+[Open3D DEBUG] ICP Iteration #0: Fitness 0.9648, RMSE 0.0351
+[Open3D DEBUG] ICP Iteration #1: Fitness 0.9646, RMSE 0.0343
+[Open3D DEBUG] ICP Iteration #2: Fitness 0.9644, RMSE 0.0338
+[Open3D DEBUG] ICP Iteration #3: Fitness 0.9643, RMSE 0.0334
+[Open3D DEBUG] ICP Iteration #4: Fitness 0.9643, RMSE 0.0333
+[Open3D DEBUG] ICP Iteration #5: Fitness 0.9642, RMSE 0.0331
+[Open3D DEBUG] ICP Iteration #6: Fitness 0.9641, RMSE 0.0330
+[Open3D DEBUG] ICP Iteration #7: Fitness 0.9641, RMSE 0.0330
+[Open3D DEBUG] ICP Iteration #8: Fitness 0.9641, RMSE 0.0329
+[Open3D DEBUG] ICP Iteration #9: Fitness 0.9640, RMSE 0.0329
+[Open3D DEBUG] ICP Iteration #10: Fitness 0.9640, RMSE 0.0329
+[Open3D DEBUG] ICP Iteration #11: Fitness 0.9640, RMSE 0.0329
+[Open3D DEBUG] ICP Iteration #12: Fitness 0.9640, RMSE 0.0328
+[Open3D DEBUG] ICP Iteration #13: Fitness 0.9640, RMSE 0.0328
+[Open3D DEBUG] ICP Iteration #14: Fitness 0.9640, RMSE 0.0328
+[Open3D DEBUG] ICP Iteration #15: Fitness 0.9640, RMSE 0.0328
+[Open3D DEBUG] ICP Iteration #16: Fitness 0.9640, RMSE 0.0328
+[Open3D DEBUG] ICP Iteration #17: Fitness 0.9640, RMSE 0.0328
+[Open3D DEBUG] ICP Iteration #18: Fitness 0.9640, RMSE 0.0328
+[INFO] Third ICP iteration --------------------------------
+[Open3D DEBUG] [RemoveDuplicatedVertices] 0 vertices have been removed.
+[Open3D DEBUG] [RemoveDuplicatedTriangles] 0 triangles have been removed.
+[Open3D DEBUG] [RemoveUnreferencedVertices] 87 vertices have been removed.
+[Open3D DEBUG] [RemoveDegenerateTriangles] 0 triangles have been removed.
+[Open3D DEBUG] Triangle mesh sampled from 4555269 vertices and 9062348 triangles to 1845890 vertices and 3687860 triangles.
+[Registration] threshold: 0.020000
+[WARNING] Assuming source point cloud is already cropped and downsampled
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 3909765 points.
+[Open3D DEBUG] ICP Iteration #0: Fitness 0.7720, RMSE 0.0114
+[Open3D DEBUG] ICP Iteration #1: Fitness 0.7761, RMSE 0.0114
+[Open3D DEBUG] ICP Iteration #2: Fitness 0.7788, RMSE 0.0113
+[Open3D DEBUG] ICP Iteration #3: Fitness 0.7808, RMSE 0.0113
+[Open3D DEBUG] ICP Iteration #4: Fitness 0.7822, RMSE 0.0113
+[Open3D DEBUG] ICP Iteration #5: Fitness 0.7831, RMSE 0.0113
+[Open3D DEBUG] ICP Iteration #6: Fitness 0.7837, RMSE 0.0113
+[Open3D DEBUG] ICP Iteration #7: Fitness 0.7839, RMSE 0.0113
+[Open3D DEBUG] ICP Iteration #8: Fitness 0.7841, RMSE 0.0113
+[Open3D DEBUG] ICP Iteration #9: Fitness 0.7842, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #10: Fitness 0.7841, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #11: Fitness 0.7840, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #12: Fitness 0.7839, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #13: Fitness 0.7838, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #14: Fitness 0.7837, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #15: Fitness 0.7836, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #16: Fitness 0.7833, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #17: Fitness 0.7832, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #18: Fitness 0.7830, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #19: Fitness 0.7828, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #20: Fitness 0.7827, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #21: Fitness 0.7825, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #22: Fitness 0.7824, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #23: Fitness 0.7822, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #24: Fitness 0.7821, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #25: Fitness 0.7820, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #26: Fitness 0.7819, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #27: Fitness 0.7818, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #28: Fitness 0.7818, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #29: Fitness 0.7817, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #30: Fitness 0.7816, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #31: Fitness 0.7816, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #32: Fitness 0.7815, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #33: Fitness 0.7815, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #34: Fitness 0.7814, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #35: Fitness 0.7814, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #36: Fitness 0.7813, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #37: Fitness 0.7813, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #38: Fitness 0.7813, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #39: Fitness 0.7812, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #40: Fitness 0.7812, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #41: Fitness 0.7812, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #42: Fitness 0.7811, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #43: Fitness 0.7811, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #44: Fitness 0.7810, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #45: Fitness 0.7810, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #46: Fitness 0.7810, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #47: Fitness 0.7810, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #48: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #49: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #50: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #51: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #52: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #53: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #54: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #55: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #56: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #57: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #58: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #59: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #60: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #61: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #62: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #63: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #64: Fitness 0.7809, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #65: Fitness 0.7808, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #66: Fitness 0.7808, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #67: Fitness 0.7808, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #68: Fitness 0.7808, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #69: Fitness 0.7808, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #70: Fitness 0.7808, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #71: Fitness 0.7808, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #72: Fitness 0.7808, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #73: Fitness 0.7808, RMSE 0.0112
+[Open3D DEBUG] ICP Iteration #74: Fitness 0.7808, RMSE 0.0112
+[DEBUG] Aligning mesh
+[DEBUG] Cropping and transforming mesh
+[Open3D DEBUG] [RemoveDuplicatedVertices] 0 vertices have been removed.
+[Open3D DEBUG] [RemoveDuplicatedTriangles] 0 triangles have been removed.
+[Open3D DEBUG] [RemoveUnreferencedVertices] 76 vertices have been removed.
+[Open3D DEBUG] [RemoveDegenerateTriangles] 0 triangles have been removed.
+[Open3D DEBUG] Triangle mesh sampled from 4555269 vertices and 9062348 triangles to 1846927 vertices and 3689885 triangles.
+[DEBUG] Sampling surface
+[DEBUG] Creating point cloud
+[DEBUG] Point cloud created
+[INFO] Downsampling the point clouds
+[Open3D DEBUG] Pointcloud down sampled from 10000000 points to 9659949 points.
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 12071207 points.
+[INFO] Computing distances
+[Precision file: /root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/mesh_metrics/mtet/uniform/Barn.precision.ply]
+[Recall file: /root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/mesh_metrics/mtet/uniform/Barn.recall.ply]
+[ViewDistances] Add color coding to visualize error
+[Open3D DEBUG] Write geometry::PointCloud: 9659949 vertices.
+[ViewDistances] Add color coding to visualize error
+[Open3D DEBUG] Write geometry::PointCloud: 12071207 vertices.
+[EvaluateHisto]
+[get_f1_score_histo2]
+==============================
+evaluation result : Barn
+==============================
+distance tau : 0.010
+precision : 0.5113
+recall : 0.5186
+f-score : 0.5149
+==============================

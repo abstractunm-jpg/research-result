@@ -1,0 +1,1 @@
+Namespace(sh_degree=3, source_path='/root/autodl-tmp/8-Saint-Joseph-Oratory', model_path='/root/autodl-tmp/8-Saint-Joseph-Oratory_gw_F1_2', images='images', resolution=-1, white_background=False, data_device='cuda', eval=True, llff=8, kernel_size=0.0, use_unbounded_opacity=False)

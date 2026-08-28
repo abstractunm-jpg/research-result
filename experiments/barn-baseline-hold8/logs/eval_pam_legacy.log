@@ -1,0 +1,66 @@
+
+===========================
+Evaluating Barn
+===========================
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/meshes/mesh_pam_1m_post.ply
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn.ply
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn_COLMAP_SfM.log
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn_COLMAP_SfM.log
+Estimated trajectory will leave as it is, no sparsity op is performed!
+[Registration] voxel_size: 0.010000, threshold: 0.800000
+[Open3D DEBUG] Pointcloud down sampled from 2765327 points to 0 points.
+[Open3D DEBUG] Pointcloud down sampled from 0 points to 0 points.
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 4397843 points.
+[Open3D DEBUG] ICP Iteration #0: Fitness 0.0000, RMSE 0.0000
+[Registration] voxel_size: 0.005000, threshold: 0.200000
+[Open3D DEBUG] Pointcloud down sampled from 2765327 points to 0 points.
+[Open3D DEBUG] Pointcloud down sampled from 0 points to 0 points.
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 10532960 points.
+[Open3D DEBUG] ICP Iteration #0: Fitness 0.0000, RMSE 0.0000
+[Registration] threshold: 0.020000
+[Open3D DEBUG] Pointcloud down sampled from 2765327 points to 0 points.
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 3909765 points.
+[Open3D DEBUG] ICP Iteration #0: Fitness 0.0000, RMSE 0.0000
+[EvaluateHisto]
+[Open3D DEBUG] Pointcloud down sampled from 2765327 points to 0 points.
+[Open3D DEBUG] Pointcloud down sampled from 0 points to 0 points.
+[1;33m[Open3D WARNING] [KDTreeFlann::SetRawData] Failed due to no data.[0;m
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/mesh_metrics/pam/legacy/Barn.precision.ply
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 10532960 points.
+[compute_point_cloud_to_point_cloud_distance]
+[compute_point_cloud_to_point_cloud_distance]
+[1;33m[Open3D WARNING] [KDTreeFlann::SetRawData] Failed due to no data.[0;m
+[ViewDistances] Add color coding to visualize error
+[1;33m[Open3D WARNING] Write PLY failed: point cloud has 0 points.[0;m
+[Open3D DEBUG] Write geometry::PointCloud: 0 vertices.
+[ViewDistances] Add color coding to visualize error
+[Open3D DEBUG] Write geometry::PointCloud: 10532960 vertices.
+[get_f1_score_histo2]
+==============================
+evaluation result : Barn
+==============================
+distance tau : 0.010
+precision : 0.0000
+recall : 0.0000
+f-score : 0.0000
+==============================
+Traceback (most recent call last):
+  File "/root/autodl-tmp/GaussianWrapping/gaussian_wrapping/eval/tnt/run.py", line 253, in <module>
+    run_evaluation(
+  File "/root/autodl-tmp/GaussianWrapping/gaussian_wrapping/eval/tnt/run.py", line 199, in run_evaluation
+    plot_graph(
+  File "/root/autodl-tmp/GaussianWrapping/gaussian_wrapping/eval/tnt/plot.py", line 58, in plot_graph
+    ax.plot(
+  File "/root/miniconda3/lib/python3.12/site-packages/matplotlib/axes/_axes.py", line 1779, in plot
+    lines = [*self._get_lines(self, *args, data=data, **kwargs)]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/matplotlib/axes/_base.py", line 296, in __call__
+    yield from self._plot_args(
+               ^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/matplotlib/axes/_base.py", line 486, in _plot_args
+    raise ValueError(f"x and y must have same first dimension, but "
+ValueError: x and y must have same first dimension, but have shapes (0,) and (1,)

@@ -1,0 +1,4 @@
+total=410
+train=358
+test=52
+rule=sorted image names, index modulo 8

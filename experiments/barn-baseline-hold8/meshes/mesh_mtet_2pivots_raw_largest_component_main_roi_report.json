@@ -1,0 +1,76 @@
+{
+  "generated_at_utc": "2026-08-20T16:36:24.330768+00:00",
+  "input": {
+    "path": "C:\\Desktop\\Research\\Barn\\baseline_ours_eval_hold8\\meshes\\mesh_mtet_2pivots_raw_largest_component.ply",
+    "vertices": 4555270,
+    "faces": 9062348,
+    "bytes": 190695148
+  },
+  "reference": {
+    "path": "C:\\Desktop\\Research\\Barn\\baseline_ours_eval_hold8\\meshes\\mesh_pam_scene_1m_post.ply",
+    "vertices": 966479,
+    "faces": 2042135,
+    "original_bounds_min_xyz": [
+      -5.302846908569336,
+      -4.866777420043945,
+      -5.299564838409424
+    ],
+    "original_bounds_max_xyz": [
+      5.303346157073975,
+      0.7917026877403259,
+      5.298562049865723
+    ]
+  },
+  "crop": {
+    "horizontal_quantile_each_tail": 0.025,
+    "applied_bounds_min_xyz": [
+      -3.9187437891960144,
+      -4.866777420043945,
+      -3.105281126499176
+    ],
+    "applied_bounds_max_xyz": [
+      3.131404864788053,
+      0.7917026877403259,
+      3.4276542186737053
+    ],
+    "finite_input_vertices": 4555270,
+    "vertices_after_bounds": 3285886,
+    "vertices_after_mesh_support": 3278403,
+    "faces_after_vertex_crop": 6547082,
+    "support": {
+      "distance": 0.2,
+      "voxel_size": 0.05,
+      "voxel_boundary_allowance": 0.04330127018922193,
+      "reference_occupied_voxels": 64322,
+      "dilation_offsets": 461,
+      "grid_shape": [
+        226,
+        126,
+        224
+      ]
+    }
+  },
+  "connected_component": {
+    "face_component_count": 26,
+    "largest_component_faces": 6119758,
+    "largest_component_vertices": 3062323,
+    "discarded_component_faces": 427324
+  },
+  "output": {
+    "path": "C:\\Desktop\\Research\\Barn\\baseline_ours_eval_hold8\\meshes\\mesh_mtet_2pivots_raw_largest_component_main_roi.ply",
+    "vertices": 3062323,
+    "faces": 6119758,
+    "bytes": 128554524,
+    "bounds_min_xyz": [
+      -3.918712615966797,
+      -0.9381741285324097,
+      -3.1052727699279785
+    ],
+    "bounds_max_xyz": [
+      3.1313910484313965,
+      0.6757131814956665,
+      3.427643060684204
+    ]
+  },
+  "elapsed_seconds": 9.805113399997936
+}

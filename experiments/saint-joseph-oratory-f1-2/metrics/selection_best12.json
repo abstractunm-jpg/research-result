@@ -1,0 +1,151 @@
+{
+  "method": "rank sum: PSNR desc + SSIM desc + LPIPS asc; lower is better",
+  "candidate_count": 31,
+  "selected_count": 12,
+  "selected": [
+    {
+      "filename": "00021.png",
+      "PSNR": 26.256500244140625,
+      "SSIM": 0.8815717697143555,
+      "LPIPS": 0.2635616064071655,
+      "rank_PSNR": 6,
+      "rank_SSIM": 1,
+      "rank_LPIPS": 6,
+      "composite_rank_sum": 13,
+      "selected_rank": 1,
+      "copied_filename": "00021.png"
+    },
+    {
+      "filename": "00020.png",
+      "PSNR": 26.519283294677734,
+      "SSIM": 0.8781803846359253,
+      "LPIPS": 0.27330851554870605,
+      "rank_PSNR": 4,
+      "rank_SSIM": 2,
+      "rank_LPIPS": 8,
+      "composite_rank_sum": 14,
+      "selected_rank": 2,
+      "copied_filename": "00020.png"
+    },
+    {
+      "filename": "00019.png",
+      "PSNR": 26.906641006469727,
+      "SSIM": 0.8779901266098022,
+      "LPIPS": 0.2821708917617798,
+      "rank_PSNR": 3,
+      "rank_SSIM": 3,
+      "rank_LPIPS": 11,
+      "composite_rank_sum": 17,
+      "selected_rank": 3,
+      "copied_filename": "00019.png"
+    },
+    {
+      "filename": "00004.png",
+      "PSNR": 24.993080139160156,
+      "SSIM": 0.8613314628601074,
+      "LPIPS": 0.23381507396697998,
+      "rank_PSNR": 9,
+      "rank_SSIM": 8,
+      "rank_LPIPS": 2,
+      "composite_rank_sum": 19,
+      "selected_rank": 4,
+      "copied_filename": "00004.png"
+    },
+    {
+      "filename": "00018.png",
+      "PSNR": 27.442806243896484,
+      "SSIM": 0.8724611401557922,
+      "LPIPS": 0.2966424822807312,
+      "rank_PSNR": 1,
+      "rank_SSIM": 4,
+      "rank_LPIPS": 15,
+      "composite_rank_sum": 20,
+      "selected_rank": 5,
+      "copied_filename": "00018.png"
+    },
+    {
+      "filename": "00022.png",
+      "PSNR": 24.89330291748047,
+      "SSIM": 0.86980140209198,
+      "LPIPS": 0.26259732246398926,
+      "rank_PSNR": 10,
+      "rank_SSIM": 5,
+      "rank_LPIPS": 5,
+      "composite_rank_sum": 20,
+      "selected_rank": 6,
+      "copied_filename": "00022.png"
+    },
+    {
+      "filename": "00003.png",
+      "PSNR": 24.701251983642578,
+      "SSIM": 0.8689419627189636,
+      "LPIPS": 0.23533175885677338,
+      "rank_PSNR": 11,
+      "rank_SSIM": 6,
+      "rank_LPIPS": 3,
+      "composite_rank_sum": 20,
+      "selected_rank": 7,
+      "copied_filename": "00003.png"
+    },
+    {
+      "filename": "00005.png",
+      "PSNR": 23.91594696044922,
+      "SSIM": 0.8528327345848083,
+      "LPIPS": 0.23186248540878296,
+      "rank_PSNR": 13,
+      "rank_SSIM": 9,
+      "rank_LPIPS": 1,
+      "composite_rank_sum": 23,
+      "selected_rank": 8,
+      "copied_filename": "00005.png"
+    },
+    {
+      "filename": "00017.png",
+      "PSNR": 25.932373046875,
+      "SSIM": 0.8688926100730896,
+      "LPIPS": 0.2928367853164673,
+      "rank_PSNR": 7,
+      "rank_SSIM": 7,
+      "rank_LPIPS": 14,
+      "composite_rank_sum": 28,
+      "selected_rank": 9,
+      "copied_filename": "00017.png"
+    },
+    {
+      "filename": "00006.png",
+      "PSNR": 22.792434692382812,
+      "SSIM": 0.8188061118125916,
+      "LPIPS": 0.25169217586517334,
+      "rank_PSNR": 15,
+      "rank_SSIM": 12,
+      "rank_LPIPS": 4,
+      "composite_rank_sum": 31,
+      "selected_rank": 10,
+      "copied_filename": "00006.png"
+    },
+    {
+      "filename": "00015.png",
+      "PSNR": 27.185937881469727,
+      "SSIM": 0.843167781829834,
+      "LPIPS": 0.31517261266708374,
+      "rank_PSNR": 2,
+      "rank_SSIM": 10,
+      "rank_LPIPS": 20,
+      "composite_rank_sum": 32,
+      "selected_rank": 11,
+      "copied_filename": "00015.png"
+    },
+    {
+      "filename": "00016.png",
+      "PSNR": 26.38323974609375,
+      "SSIM": 0.8404101729393005,
+      "LPIPS": 0.3073352575302124,
+      "rank_PSNR": 5,
+      "rank_SSIM": 11,
+      "rank_LPIPS": 18,
+      "composite_rank_sum": 34,
+      "selected_rank": 12,
+      "copied_filename": "00016.png"
+    }
+  ]
+}

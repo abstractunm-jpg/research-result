@@ -1,0 +1,102 @@
+
+===========================
+Evaluating Barn
+===========================
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/meshes/mesh_mtet_2pivots_post.ply
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn.ply
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn_COLMAP_SfM.log
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/geometry_gt/Barn/Barn_COLMAP_SfM.log
+Estimated trajectory will leave as it is, no sparsity op is performed!
+[Registration] voxel_size: 0.010000, threshold: 0.800000
+[Open3D DEBUG] Pointcloud down sampled from 13617617 points to 4799460 points.
+[Open3D DEBUG] Pointcloud down sampled from 4799460 points to 2206112 points.
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 4397843 points.
+[Open3D DEBUG] ICP Iteration #0: Fitness 1.0000, RMSE 0.1676
+[Open3D DEBUG] ICP Iteration #1: Fitness 1.0000, RMSE 0.1453
+[Open3D DEBUG] ICP Iteration #2: Fitness 1.0000, RMSE 0.1258
+[Open3D DEBUG] ICP Iteration #3: Fitness 1.0000, RMSE 0.1093
+[Open3D DEBUG] ICP Iteration #4: Fitness 1.0000, RMSE 0.0953
+[Open3D DEBUG] ICP Iteration #5: Fitness 1.0000, RMSE 0.0834
+[Open3D DEBUG] ICP Iteration #6: Fitness 1.0000, RMSE 0.0733
+[Open3D DEBUG] ICP Iteration #7: Fitness 1.0000, RMSE 0.0649
+[Open3D DEBUG] ICP Iteration #8: Fitness 1.0000, RMSE 0.0579
+[Open3D DEBUG] ICP Iteration #9: Fitness 1.0000, RMSE 0.0522
+[Open3D DEBUG] ICP Iteration #10: Fitness 1.0000, RMSE 0.0477
+[Open3D DEBUG] ICP Iteration #11: Fitness 1.0000, RMSE 0.0440
+[Open3D DEBUG] ICP Iteration #12: Fitness 1.0000, RMSE 0.0413
+[Open3D DEBUG] ICP Iteration #13: Fitness 1.0000, RMSE 0.0393
+[Open3D DEBUG] ICP Iteration #14: Fitness 1.0000, RMSE 0.0378
+[Open3D DEBUG] ICP Iteration #15: Fitness 1.0000, RMSE 0.0367
+[Open3D DEBUG] ICP Iteration #16: Fitness 1.0000, RMSE 0.0360
+[Open3D DEBUG] ICP Iteration #17: Fitness 1.0000, RMSE 0.0355
+[Open3D DEBUG] ICP Iteration #18: Fitness 1.0000, RMSE 0.0351
+[Open3D DEBUG] ICP Iteration #19: Fitness 1.0000, RMSE 0.0349
+[Registration] voxel_size: 0.005000, threshold: 0.200000
+[Open3D DEBUG] Pointcloud down sampled from 13617617 points to 5539450 points.
+[Open3D DEBUG] Pointcloud down sampled from 5539450 points to 3950154 points.
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 10532960 points.
+[Open3D DEBUG] ICP Iteration #0: Fitness 0.9984, RMSE 0.0194
+[Open3D DEBUG] ICP Iteration #1: Fitness 0.9984, RMSE 0.0184
+[Open3D DEBUG] ICP Iteration #2: Fitness 0.9984, RMSE 0.0178
+[Open3D DEBUG] ICP Iteration #3: Fitness 0.9984, RMSE 0.0174
+[Open3D DEBUG] ICP Iteration #4: Fitness 0.9984, RMSE 0.0172
+[Open3D DEBUG] ICP Iteration #5: Fitness 0.9984, RMSE 0.0170
+[Open3D DEBUG] ICP Iteration #6: Fitness 0.9983, RMSE 0.0169
+[Open3D DEBUG] ICP Iteration #7: Fitness 0.9983, RMSE 0.0168
+[Open3D DEBUG] ICP Iteration #8: Fitness 0.9983, RMSE 0.0168
+[Open3D DEBUG] ICP Iteration #9: Fitness 0.9983, RMSE 0.0168
+[Open3D DEBUG] ICP Iteration #10: Fitness 0.9984, RMSE 0.0168
+[Open3D DEBUG] ICP Iteration #11: Fitness 0.9984, RMSE 0.0168
+[Open3D DEBUG] ICP Iteration #12: Fitness 0.9984, RMSE 0.0168
+[Open3D DEBUG] ICP Iteration #13: Fitness 0.9984, RMSE 0.0168
+[Open3D DEBUG] ICP Iteration #14: Fitness 0.9984, RMSE 0.0168
+[Open3D DEBUG] ICP Iteration #15: Fitness 0.9984, RMSE 0.0168
+[Open3D DEBUG] ICP Iteration #16: Fitness 0.9984, RMSE 0.0168
+[Registration] threshold: 0.020000
+[Open3D DEBUG] Pointcloud down sampled from 13617617 points to 5540779 points.
+[Open3D DEBUG] Pointcloud down sampled from 5540779 points to 5540779 points.
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 3909765 points.
+[Open3D DEBUG] ICP Iteration #0: Fitness 0.9040, RMSE 0.0106
+[Open3D DEBUG] ICP Iteration #1: Fitness 0.9031, RMSE 0.0104
+[Open3D DEBUG] ICP Iteration #2: Fitness 0.9016, RMSE 0.0103
+[Open3D DEBUG] ICP Iteration #3: Fitness 0.9000, RMSE 0.0103
+[Open3D DEBUG] ICP Iteration #4: Fitness 0.8987, RMSE 0.0102
+[Open3D DEBUG] ICP Iteration #5: Fitness 0.8975, RMSE 0.0102
+[Open3D DEBUG] ICP Iteration #6: Fitness 0.8966, RMSE 0.0102
+[Open3D DEBUG] ICP Iteration #7: Fitness 0.8957, RMSE 0.0102
+[Open3D DEBUG] ICP Iteration #8: Fitness 0.8949, RMSE 0.0102
+[Open3D DEBUG] ICP Iteration #9: Fitness 0.8942, RMSE 0.0101
+[Open3D DEBUG] ICP Iteration #10: Fitness 0.8936, RMSE 0.0101
+[Open3D DEBUG] ICP Iteration #11: Fitness 0.8930, RMSE 0.0101
+[Open3D DEBUG] ICP Iteration #12: Fitness 0.8925, RMSE 0.0101
+[Open3D DEBUG] ICP Iteration #13: Fitness 0.8920, RMSE 0.0101
+[Open3D DEBUG] ICP Iteration #14: Fitness 0.8916, RMSE 0.0101
+[Open3D DEBUG] ICP Iteration #15: Fitness 0.8912, RMSE 0.0101
+[Open3D DEBUG] ICP Iteration #16: Fitness 0.8909, RMSE 0.0101
+[Open3D DEBUG] ICP Iteration #17: Fitness 0.8905, RMSE 0.0101
+[Open3D DEBUG] ICP Iteration #18: Fitness 0.8902, RMSE 0.0101
+[Open3D DEBUG] ICP Iteration #19: Fitness 0.8900, RMSE 0.0100
+[EvaluateHisto]
+[Open3D DEBUG] Pointcloud down sampled from 13617617 points to 5542483 points.
+[Open3D DEBUG] Pointcloud down sampled from 5542483 points to 3951311 points.
+/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/mesh_metrics/mtet/legacy/Barn.precision.ply
+[Open3D DEBUG] Pointcloud down sampled from 12746387 points to 11729295 points.
+[Open3D DEBUG] Pointcloud down sampled from 11729295 points to 10532960 points.
+[compute_point_cloud_to_point_cloud_distance]
+[compute_point_cloud_to_point_cloud_distance]
+[ViewDistances] Add color coding to visualize error
+[Open3D DEBUG] Write geometry::PointCloud: 3951311 vertices.
+[ViewDistances] Add color coding to visualize error
+[Open3D DEBUG] Write geometry::PointCloud: 10532960 vertices.
+[get_f1_score_histo2]
+==============================
+evaluation result : Barn
+==============================
+distance tau : 0.010
+precision : 0.6364
+recall : 0.4670
+f-score : 0.5387
+==============================

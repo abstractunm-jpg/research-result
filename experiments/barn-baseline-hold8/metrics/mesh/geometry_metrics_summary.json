@@ -1,0 +1,62 @@
+[
+  {
+    "scene": "Barn",
+    "experiment": "baseline_ours_eval_hold8",
+    "mesh_method": "mtet",
+    "evaluation": "uniform",
+    "precision": 0.5113,
+    "recall": 0.5186,
+    "fscore": 0.5149,
+    "log_path": "/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_mtet_uniform.log"
+  },
+  {
+    "scene": "Barn",
+    "experiment": "baseline_ours_eval_hold8",
+    "mesh_method": "mtet",
+    "evaluation": "virtual_scan",
+    "precision": 0.5582,
+    "recall": 0.4586,
+    "fscore": 0.5035,
+    "log_path": "/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_mtet_virtual_scan.log"
+  },
+  {
+    "scene": "Barn",
+    "experiment": "baseline_ours_eval_hold8",
+    "mesh_method": "mtet",
+    "evaluation": "legacy",
+    "precision": 0.6364,
+    "recall": 0.467,
+    "fscore": 0.5387,
+    "log_path": "/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_mtet_legacy.log"
+  },
+  {
+    "scene": "Barn",
+    "experiment": "baseline_ours_eval_hold8",
+    "mesh_method": "pam",
+    "evaluation": "uniform",
+    "precision": null,
+    "recall": null,
+    "fscore": null,
+    "log_path": "/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_pam_uniform.log"
+  },
+  {
+    "scene": "Barn",
+    "experiment": "baseline_ours_eval_hold8",
+    "mesh_method": "pam",
+    "evaluation": "virtual_scan",
+    "precision": null,
+    "recall": null,
+    "fscore": null,
+    "log_path": "/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_pam_virtual_scan.log"
+  },
+  {
+    "scene": "Barn",
+    "experiment": "baseline_ours_eval_hold8",
+    "mesh_method": "pam",
+    "evaluation": "legacy",
+    "precision": 0.0,
+    "recall": 0.0,
+    "fscore": 0.0,
+    "log_path": "/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/logs/eval_pam_legacy.log"
+  }
+]

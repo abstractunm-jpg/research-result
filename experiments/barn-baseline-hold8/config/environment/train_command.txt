@@ -1,0 +1,15 @@
+python -u gaussian_wrapping/train.py \
+    -s /root/autodl-tmp/TNT/Barn \
+    -m /root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8 \
+    -r 2 \
+    --eval \
+    --iterations 30000 \
+    --rasterizer ours \
+    --feature_dc_lr 0.0013 \
+    --feature_rest_lr 0.00011 \
+    --exposure_compensation \
+    --data_device cpu \
+    --N_max_gaussians 6000000 \
+    --test_iterations 7000 15000 30000 \
+    --save_iterations 7000 15000 30000 \
+    --checkpoint_iterations 7000 15000 25000

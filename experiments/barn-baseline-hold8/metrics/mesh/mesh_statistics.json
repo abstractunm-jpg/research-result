@@ -1,0 +1,26 @@
+[
+  {
+    "mesh": "mtet_raw",
+    "vertices": 4893554,
+    "faces": 9621127,
+    "size_mb": 193.95,
+    "watertight": false,
+    "path": "/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/meshes/mesh_mtet_2pivots_raw.ply"
+  },
+  {
+    "mesh": "mtet_post",
+    "vertices": 4555270,
+    "faces": 9062348,
+    "size_mb": 216.615,
+    "watertight": false,
+    "path": "/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/meshes/mesh_mtet_2pivots_post.ply"
+  },
+  {
+    "mesh": "pam_post",
+    "vertices": 891807,
+    "faces": 1873520,
+    "size_mb": 43.64,
+    "watertight": false,
+    "path": "/root/autodl-tmp/experiments/Barn/baseline_ours_eval_hold8/meshes/mesh_pam_1m_post.ply"
+  }
+]

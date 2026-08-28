@@ -1,0 +1,6 @@
+Python: 3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]
+PyTorch: 2.3.0+cu121
+Torch CUDA: 12.1
+CUDA available: True
+GPU: NVIDIA vGPU-48GB
+Compute capability: (8, 9)

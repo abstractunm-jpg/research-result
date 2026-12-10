@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "SJ-21",
+    "name": "抱厦栏杆",
+    "family": "planar_balustrade",
+    "role": "balustrade",
+    "scale_cad": "1:20",
+    "units": "meters",
+    "bbox_min_m": [
+      -1.575,
+      -0.075,
+      0.0
+    ],
+    "bbox_max_m": [
+      1.575,
+      0.075,
+      1.515
+    ],
+    "size_m": [
+      3.15,
+      0.15,
+      1.515
+    ],
+    "num_verts": 11896,
+    "num_faces": 5948,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-21.obj",
+      "pointcloud_ply": "SJ-21.ply"
+    }
+  },
+  {
+    "id": "SJ-23",
+    "name": "前殿窗",
+    "family": "planar_fenestration",
+    "role": "window",
+    "scale_cad": "1:30",
+    "units": "meters",
+    "bbox_min_m": [
+      -1.4659,
+      -0.36,
+      0.0
+    ],
+    "bbox_max_m": [
+      1.4659,
+      0.36,
+      2.86
+    ],
+    "size_m": [
+      2.9318,
+      0.72,
+      2.86
+    ],
+    "num_verts": 1008,
+    "num_faces": 504,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-23.obj",
+      "pointcloud_ply": "SJ-23.ply"
+    }
+  },
+  {
+    "id": "SJ-24",
+    "name": "前殿门",
+    "family": "planar_fenestration",
+    "role": "door",
+    "scale_cad": "1:50",
+    "units": "meters",
+    "bbox_min_m": [
+      -2.6852,
+      -0.36,
+      0.0
+    ],
+    "bbox_max_m": [
+      2.6852,
+      0.36,
+      6.01
+    ],
+    "size_m": [
+      5.3705,
+      0.72,
+      6.01
+    ],
+    "num_verts": 976,
+    "num_faces": 488,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-24.obj",
+      "pointcloud_ply": "SJ-24.ply"
+    }
+  },
+  {
+    "id": "SJ-25",
+    "name": "后殿单扇门",
+    "family": "planar_fenestration",
+    "role": "door",
+    "scale_cad": "1:30",
+    "units": "meters",
+    "bbox_min_m": [
+      -1.1103,
+      -0.36,
+      0.0
+    ],
+    "bbox_max_m": [
+      1.1103,
+      0.36,
+      3.91
+    ],
+    "size_m": [
+      2.2206,
+      0.72,
+      3.91
+    ],
+    "num_verts": 952,
+    "num_faces": 476,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-25.obj",
+      "pointcloud_ply": "SJ-25.ply"
+    }
+  },
+  {
+    "id": "SJ-26",
+    "name": "后殿圆窗1(直棂)",
+    "family": "planar_fenestration",
+    "role": "circular_window",
+    "scale_cad": "1:30",
+    "units": "meters",
+    "bbox_min_m": [
+      -1.74,
+      -0.36,
+      0.0
+    ],
+    "bbox_max_m": [
+      1.74,
+      0.36,
+      3.48
+    ],
+    "size_m": [
+      3.48,
+      0.72,
+      3.48
+    ],
+    "num_verts": 105548,
+    "num_faces": 52774,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-26.obj",
+      "pointcloud_ply": "SJ-26.ply"
+    }
+  },
+  {
+    "id": "SJ-27",
+    "name": "后殿圆窗2(卷草)",
+    "family": "planar_fenestration",
+    "role": "circular_window",
+    "scale_cad": "1:30",
+    "units": "meters",
+    "bbox_min_m": [
+      -1.74,
+      -0.36,
+      0.0
+    ],
+    "bbox_max_m": [
+      1.74,
+      0.36,
+      3.48
+    ],
+    "size_m": [
+      3.48,
+      0.72,
+      3.48
+    ],
+    "num_verts": 58756,
+    "num_faces": 29378,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-27.obj",
+      "pointcloud_ply": "SJ-27.ply"
+    }
+  },
+  {
+    "id": "SJ-28",
+    "name": "后殿门",
+    "family": "planar_fenestration",
+    "role": "door",
+    "scale_cad": "1:50",
+    "units": "meters",
+    "bbox_min_m": [
+      -2.725,
+      -0.36,
+      0.0
+    ],
+    "bbox_max_m": [
+      2.725,
+      0.36,
+      6.22
+    ],
+    "size_m": [
+      5.45,
+      0.72,
+      6.22
+    ],
+    "num_verts": 45560,
+    "num_faces": 22780,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-28.obj",
+      "pointcloud_ply": "SJ-28.ply"
+    }
+  },
+  {
+    "id": "SJ-30",
+    "name": "抱厦柱头科",
+    "family": "volumetric_dougong",
+    "role": "column_top",
+    "scale_cad": "1:10",
+    "units": "meters",
+    "bbox_min_m": [
+      -0.604,
+      -0.2125,
+      -0.305
+    ],
+    "bbox_max_m": [
+      0.604,
+      0.4525,
+      0.755
+    ],
+    "size_m": [
+      1.208,
+      0.665,
+      1.06
+    ],
+    "num_verts": 2426,
+    "num_faces": 1096,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-30.obj",
+      "pointcloud_ply": "SJ-30.ply",
+      "body_mesh_obj": "SJ-30_body.obj",
+      "body_pointcloud_ply": "SJ-30_body.ply"
+    },
+    "has_context_stubs": true,
+    "zuodou_pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "body_bbox_min_m": [
+      -0.4375,
+      -0.2125,
+      0.0
+    ],
+    "body_bbox_max_m": [
+      0.4375,
+      0.4525,
+      0.58
+    ],
+    "body_size_m": [
+      0.875,
+      0.665,
+      0.58
+    ],
+    "body_num_verts": 1918,
+    "body_num_faces": 844,
+    "body_groups": [
+      "ang_beak",
+      "cloud_shuatou",
+      "layer1_guagong",
+      "layer1_huagong",
+      "layer1_shibadou",
+      "layer2_inner_gong",
+      "layer2_outer_gong",
+      "layer2_shibadou",
+      "layer2_wangong",
+      "zuodou"
+    ],
+    "ctx_groups": [
+      "ctx_column_stub",
+      "ctx_efang",
+      "ctx_fang_beam",
+      "ctx_pingbanfang",
+      "ctx_yanlin"
+    ],
+    "cut_planes_m": [
+      {
+        "axis": "x",
+        "value_m": -0.604,
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin",
+          "ctx_fang_beam",
+          "ctx_pingbanfang",
+          "ctx_efang"
+        ],
+        "note": "cad_break_line"
+      },
+      {
+        "axis": "x",
+        "value_m": 0.604,
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin",
+          "ctx_fang_beam",
+          "ctx_pingbanfang",
+          "ctx_efang"
+        ],
+        "note": "cad_break_line"
+      },
+      {
+        "axis": "z",
+        "value_m": -0.305,
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "groups": [
+          "ctx_column_stub"
+        ],
+        "note": "cad_break_line"
+      }
+    ],
+    "source_cad_sheet": "page-11.png (2018 title block swapped vs page-10; verified real column_top in 0172_V.JPG)",
+    "has_column_stub": true,
+    "rear_tail_omitted": true,
+    "cad_official_body_mm": [
+      875.0,
+      665.0,
+      580.0
+    ],
+    "cad_official_with_purlin_h_mm": 755.0,
+    "cad_context_mm": {
+      "beam_span_x": 1208.0,
+      "yanlin_d": 240.0,
+      "yanlin_z": [
+        515.0,
+        755.0
+      ],
+      "fang_beam_dy_hz": [
+        60.0,
+        100.0
+      ],
+      "pingbanfang_dy_hz": [
+        310.0,
+        90.0
+      ],
+      "efang_dy_hz": [
+        110.0,
+        170.0
+      ],
+      "column_d": 310.0,
+      "column_z": [
+        -305.0,
+        -90.0
+      ],
+      "body_w_over_col_d": 2.823
+    },
+    "cad_notes": "Inward (-Y) rear tie-beam tail (抱头梁, y < -212.5mm) omitted per user request."
+  },
+  {
+    "id": "SJ-31",
+    "name": "抱厦平身科",
+    "family": "volumetric_dougong",
+    "role": "inter_column",
+    "scale_cad": "1:10",
+    "units": "meters",
+    "bbox_min_m": [
+      -0.604,
+      -0.4525,
+      -0.26
+    ],
+    "bbox_max_m": [
+      0.604,
+      0.4525,
+      0.755
+    ],
+    "size_m": [
+      1.208,
+      0.905,
+      1.015
+    ],
+    "num_verts": 2596,
+    "num_faces": 1160,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-31.obj",
+      "pointcloud_ply": "SJ-31.ply",
+      "body_mesh_obj": "SJ-31_body.obj",
+      "body_pointcloud_ply": "SJ-31_body.ply"
+    },
+    "has_context_stubs": true,
+    "zuodou_pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "body_bbox_min_m": [
+      -0.4075,
+      -0.4525,
+      0.0
+    ],
+    "body_bbox_max_m": [
+      0.4075,
+      0.4525,
+      0.5
+    ],
+    "body_size_m": [
+      0.815,
+      0.905,
+      0.5
+    ],
+    "body_num_verts": 2282,
+    "body_num_faces": 1004,
+    "body_groups": [
+      "ang_beak",
+      "cloud_shuatou",
+      "layer1_guagong",
+      "layer1_huagong",
+      "layer1_shibadou",
+      "layer2_inner_gong",
+      "layer2_outer_gong",
+      "layer2_shibadou",
+      "layer2_wangong",
+      "zuodou"
+    ],
+    "ctx_groups": [
+      "ctx_efang",
+      "ctx_fang_beam",
+      "ctx_pingbanfang",
+      "ctx_yanlin"
+    ],
+    "cut_planes_m": [
+      {
+        "axis": "x",
+        "value_m": -0.604,
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin",
+          "ctx_fang_beam",
+          "ctx_pingbanfang",
+          "ctx_efang"
+        ],
+        "note": "cad_break_line"
+      },
+      {
+        "axis": "x",
+        "value_m": 0.604,
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin",
+          "ctx_fang_beam",
+          "ctx_pingbanfang",
+          "ctx_efang"
+        ],
+        "note": "cad_break_line"
+      }
+    ],
+    "source_cad_sheet": "page-10.png (2018 title block swapped vs page-11; verified real inter_column in 0172_V.JPG)",
+    "has_column_stub": false,
+    "rear_tail_omitted": true,
+    "cad_official_body_mm": [
+      815.0,
+      905.0,
+      500.0
+    ],
+    "cad_official_with_purlin_h_mm": 755.0,
+    "cad_context_mm": {
+      "beam_span_x": 1208.0,
+      "yanlin_d": 240.0,
+      "yanlin_z": [
+        515.0,
+        755.0
+      ],
+      "fang_beam_dy_hz": [
+        60.0,
+        100.0
+      ],
+      "pingbanfang_dy_hz": [
+        310.0,
+        90.0
+      ],
+      "efang_dy_hz": [
+        110.0,
+        170.0
+      ],
+      "column_d": null
+    },
+    "cad_notes": "Inter-column bracket: no column stub, no rear tie beam; keeps open-porch symmetric cloud scroll."
+  },
+  {
+    "id": "SJ-32",
+    "name": "抱厦角科",
+    "family": "volumetric_dougong",
+    "role": "corner",
+    "scale_cad": "1:15",
+    "units": "meters",
+    "bbox_min_m": [
+      -0.5225,
+      -0.5225,
+      -0.36
+    ],
+    "bbox_max_m": [
+      0.5225,
+      0.5225,
+      0.755
+    ],
+    "size_m": [
+      1.045,
+      1.045,
+      1.115
+    ],
+    "num_verts": 4394,
+    "num_faces": 2004,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-32.obj",
+      "pointcloud_ply": "SJ-32.ply",
+      "body_mesh_obj": "SJ-32_body.obj",
+      "body_pointcloud_ply": "SJ-32_body.ply"
+    },
+    "has_context_stubs": true,
+    "zuodou_pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "body_bbox_min_m": [
+      -0.5218,
+      -0.4075,
+      0.0
+    ],
+    "body_bbox_max_m": [
+      0.4075,
+      0.5218,
+      0.695
+    ],
+    "body_size_m": [
+      0.9293,
+      0.9293,
+      0.695
+    ],
+    "body_num_verts": 3544,
+    "body_num_faces": 1584,
+    "body_groups": [
+      "ang_beak",
+      "ang_beak_perp",
+      "cloud_shuatou",
+      "cloud_shuatou_perp",
+      "corner_45_ang_lower",
+      "corner_45_ang_upper",
+      "corner_45_shibadou",
+      "corner_vase",
+      "layer1_guagong",
+      "layer1_guagong_perp",
+      "layer1_huagong",
+      "layer1_huagong_perp",
+      "layer1_shibadou",
+      "layer1_shibadou_perp",
+      "layer2_inner_gong",
+      "layer2_inner_gong_perp",
+      "layer2_outer_gong",
+      "layer2_outer_gong_perp",
+      "layer2_shibadou",
+      "layer2_shibadou_perp",
+      "layer2_wangong",
+      "layer2_wangong_perp",
+      "zuodou"
+    ],
+    "ctx_groups": [
+      "ctx_column_stub",
+      "ctx_corner_beam_45",
+      "ctx_efang",
+      "ctx_efang_perp",
+      "ctx_fang_beam",
+      "ctx_fang_beam_perp",
+      "ctx_pingbanfang",
+      "ctx_pingbanfang_perp",
+      "ctx_yanlin",
+      "ctx_yanlin_perp"
+    ],
+    "cut_planes_m": [
+      {
+        "axis": "x",
+        "value_m": 0.5225,
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin",
+          "ctx_fang_beam",
+          "ctx_pingbanfang",
+          "ctx_efang"
+        ],
+        "note": "cad_break_line"
+      },
+      {
+        "axis": "y",
+        "value_m": -0.5225,
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin_perp",
+          "ctx_fang_beam_perp",
+          "ctx_pingbanfang_perp",
+          "ctx_efang_perp"
+        ],
+        "note": "cad_break_line"
+      },
+      {
+        "axis": "z",
+        "value_m": -0.36,
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "groups": [
+          "ctx_column_stub"
+        ],
+        "note": "cad_break_line"
+      }
+    ],
+    "source_cad_sheet": "page-12.png (1:15, verified with real photo 0499_V.JPG incl. corner ewer 汤瓶)",
+    "has_column_stub": true,
+    "rear_tail_omitted": true,
+    "optional_exclude_groups": [
+      "corner_vase"
+    ],
+    "cad_official_body_mm": [
+      1045.0,
+      1045.0,
+      695.0
+    ],
+    "cad_official_with_purlin_h_mm": 755.0,
+    "cad_context_mm": {
+      "inward_break_mm": 522.5,
+      "yanlin_d": 240.0,
+      "yanlin_z": [
+        515.0,
+        755.0
+      ],
+      "pingbanfang_dy_hz": [
+        310.0,
+        90.0
+      ],
+      "pingbanfang_overhang": 298.0,
+      "efang_dy_hz": [
+        110.0,
+        170.0
+      ],
+      "efang_overhang": 252.0,
+      "column_d": 310.0,
+      "column_z": [
+        -360.0,
+        -90.0
+      ]
+    },
+    "cad_notes": "Exact 0.000mm non-chiral mirror symmetry about (-0.707,+0.707); inward rear tails omitted."
+  },
+  {
+    "id": "SJ-33",
+    "name": "前殿柱头科",
+    "family": "volumetric_dougong",
+    "role": "column_top",
+    "scale_cad": "1:10",
+    "units": "meters",
+    "bbox_min_m": [
+      -0.515,
+      -0.135,
+      -0.455
+    ],
+    "bbox_max_m": [
+      0.515,
+      0.308,
+      0.57
+    ],
+    "size_m": [
+      1.03,
+      0.443,
+      1.025
+    ],
+    "num_verts": 1232,
+    "num_faces": 560,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-33.obj",
+      "pointcloud_ply": "SJ-33.ply",
+      "body_mesh_obj": "SJ-33_body.obj",
+      "body_pointcloud_ply": "SJ-33_body.ply"
+    },
+    "has_context_stubs": true,
+    "zuodou_pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "body_bbox_min_m": [
+      -0.335,
+      -0.1075,
+      0.0
+    ],
+    "body_bbox_max_m": [
+      0.335,
+      0.308,
+      0.365
+    ],
+    "body_size_m": [
+      0.67,
+      0.4155,
+      0.365
+    ],
+    "body_num_verts": 772,
+    "body_num_faces": 332,
+    "body_groups": [
+      "cloud_shuatou",
+      "shibadou",
+      "zhengxin_gong",
+      "zhengxin_gong_ear",
+      "zuodou"
+    ],
+    "ctx_groups": [
+      "ctx_column_stub",
+      "ctx_dianban",
+      "ctx_efang",
+      "ctx_pingbanfang",
+      "ctx_yanlin"
+    ],
+    "cut_planes_m": [
+      {
+        "axis": "x",
+        "value_m": -0.515,
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin",
+          "ctx_dianban",
+          "ctx_pingbanfang",
+          "ctx_efang"
+        ],
+        "note": "cad_break_line"
+      },
+      {
+        "axis": "x",
+        "value_m": 0.515,
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin",
+          "ctx_dianban",
+          "ctx_pingbanfang",
+          "ctx_efang"
+        ],
+        "note": "cad_break_line"
+      },
+      {
+        "axis": "z",
+        "value_m": -0.455,
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "groups": [
+          "ctx_column_stub"
+        ],
+        "note": "cad_break_line"
+      }
+    ],
+    "source_cad_sheet": "page-13.png (1:10, verified with real photo 0481_V.JPG)",
+    "has_column_stub": true,
+    "rear_tail_omitted": true,
+    "cad_official_body_mm": [
+      670.0,
+      415.5,
+      365.0
+    ],
+    "cad_official_with_rear_beam_d_mm": 610.0,
+    "cad_context_mm": {
+      "beam_span_x": 1030.0,
+      "yanlin_d": 250.0,
+      "yanlin_z": [
+        320.0,
+        570.0
+      ],
+      "dianban_dy_hz": [
+        65.0,
+        75.0
+      ],
+      "pingbanfang_dy_hz": [
+        270.0,
+        90.0
+      ],
+      "efang_dy_hz": [
+        115.0,
+        180.0
+      ],
+      "column_d": 230.0,
+      "column_z": [
+        -455.0,
+        -90.0
+      ],
+      "body_w_over_col_d": 2.913,
+      "note_real_col_d_mm": 320.0
+    },
+    "cad_notes": "Inward (-Y) rear tie-beam tail (抱头梁, y < -107.5mm) omitted per user request. Real built Front Hall column ~310-320mm vs 230mm drawn on page-13."
+  },
+  {
+    "id": "SJ-34",
+    "name": "前殿平身科",
+    "family": "volumetric_dougong",
+    "role": "inter_column",
+    "scale_cad": "1:10",
+    "units": "meters",
+    "bbox_min_m": [
+      -0.4,
+      -0.3,
+      -0.27
+    ],
+    "bbox_max_m": [
+      0.4,
+      0.3,
+      0.57
+    ],
+    "size_m": [
+      0.8,
+      0.6,
+      0.84
+    ],
+    "num_verts": 1218,
+    "num_faces": 536,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-34.obj",
+      "pointcloud_ply": "SJ-34.ply",
+      "body_mesh_obj": "SJ-34_body.obj",
+      "body_pointcloud_ply": "SJ-34_body.ply"
+    },
+    "has_context_stubs": true,
+    "zuodou_pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "body_bbox_min_m": [
+      -0.335,
+      -0.3,
+      0.0
+    ],
+    "body_bbox_max_m": [
+      0.335,
+      0.3,
+      0.345
+    ],
+    "body_size_m": [
+      0.67,
+      0.6,
+      0.345
+    ],
+    "body_num_verts": 952,
+    "body_num_faces": 404,
+    "body_groups": [
+      "cloud_shuatou",
+      "shibadou",
+      "zhengxin_gong",
+      "zhengxin_gong_ear",
+      "zuodou"
+    ],
+    "ctx_groups": [
+      "ctx_dianban",
+      "ctx_efang",
+      "ctx_pingbanfang",
+      "ctx_yanlin"
+    ],
+    "cut_planes_m": [
+      {
+        "axis": "x",
+        "value_m": -0.4,
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin",
+          "ctx_dianban",
+          "ctx_pingbanfang",
+          "ctx_efang"
+        ],
+        "note": "cad_break_line"
+      },
+      {
+        "axis": "x",
+        "value_m": 0.4,
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin",
+          "ctx_dianban",
+          "ctx_pingbanfang",
+          "ctx_efang"
+        ],
+        "note": "cad_break_line"
+      }
+    ],
+    "source_cad_sheet": "page-14.png (1:10, verified with real photo 0481_V.JPG)",
+    "has_column_stub": false,
+    "rear_tail_omitted": true,
+    "cad_official_body_mm": [
+      670.0,
+      600.0,
+      345.0
+    ],
+    "cad_context_mm": {
+      "beam_span_x": 800.0,
+      "yanlin_d": 250.0,
+      "yanlin_z": [
+        320.0,
+        570.0
+      ],
+      "dianban_dy_hz": [
+        65.0,
+        75.0
+      ],
+      "pingbanfang_dy_hz": [
+        270.0,
+        90.0
+      ],
+      "efang_dy_hz": [
+        115.0,
+        180.0
+      ],
+      "column_d": null
+    },
+    "cad_notes": "Inter-column bracket: no column stub, no rear tie beam; keeps open-porch symmetric cloud scroll."
+  },
+  {
+    "id": "SJ-35",
+    "name": "前殿角科",
+    "family": "volumetric_dougong",
+    "role": "corner",
+    "scale_cad": "1:10",
+    "units": "meters",
+    "bbox_min_m": [
+      -0.34,
+      -0.435,
+      -0.455
+    ],
+    "bbox_max_m": [
+      0.435,
+      0.34,
+      0.57
+    ],
+    "size_m": [
+      0.775,
+      0.775,
+      1.025
+    ],
+    "num_verts": 2222,
+    "num_faces": 996,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-35.obj",
+      "pointcloud_ply": "SJ-35.ply",
+      "body_mesh_obj": "SJ-35_body.obj",
+      "body_pointcloud_ply": "SJ-35_body.ply"
+    },
+    "has_context_stubs": true,
+    "zuodou_pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "body_bbox_min_m": [
+      -0.335,
+      -0.335,
+      0.0
+    ],
+    "body_bbox_max_m": [
+      0.335,
+      0.335,
+      0.32
+    ],
+    "body_size_m": [
+      0.67,
+      0.67,
+      0.32
+    ],
+    "body_num_verts": 1288,
+    "body_num_faces": 556,
+    "body_groups": [
+      "corner_45_arm",
+      "shibadou",
+      "shibadou_perp",
+      "zhengxin_gong_ear_x",
+      "zhengxin_gong_ear_y",
+      "zhengxin_gong_x",
+      "zhengxin_gong_y",
+      "zuodou"
+    ],
+    "ctx_groups": [
+      "ctx_column_stub",
+      "ctx_dianban",
+      "ctx_dianban_perp",
+      "ctx_efang",
+      "ctx_efang_perp",
+      "ctx_pingbanfang",
+      "ctx_pingbanfang_perp",
+      "ctx_yanlin",
+      "ctx_yanlin_perp"
+    ],
+    "cut_planes_m": [
+      {
+        "axis": "x",
+        "value_m": 0.435,
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin",
+          "ctx_dianban",
+          "ctx_pingbanfang",
+          "ctx_efang"
+        ],
+        "note": "cad_break_line"
+      },
+      {
+        "axis": "y",
+        "value_m": -0.435,
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "groups": [
+          "ctx_yanlin_perp",
+          "ctx_dianban_perp",
+          "ctx_pingbanfang_perp",
+          "ctx_efang_perp"
+        ],
+        "note": "cad_break_line"
+      },
+      {
+        "axis": "z",
+        "value_m": -0.455,
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "groups": [
+          "ctx_column_stub"
+        ],
+        "note": "cad_break_line"
+      }
+    ],
+    "source_cad_sheet": "page-15.png (1:10, verified with real photo 0309_V.JPG)",
+    "has_column_stub": true,
+    "rear_tail_omitted": true,
+    "cad_official_body_mm": [
+      670.0,
+      670.0,
+      320.0
+    ],
+    "cad_context_mm": {
+      "inward_break_mm": 435.0,
+      "yanlin_d": 250.0,
+      "yanlin_z": [
+        320.0,
+        570.0
+      ],
+      "yanlin_overhang": 340.0,
+      "dianban_dy_hz": [
+        65.0,
+        75.0
+      ],
+      "pingbanfang_dy_hz": [
+        270.0,
+        90.0
+      ],
+      "pingbanfang_overhang": 280.0,
+      "efang_dy_hz": [
+        115.0,
+        180.0
+      ],
+      "efang_overhang_top_bot": [
+        250.0,
+        175.0
+      ],
+      "column_d": 230.0,
+      "column_z": [
+        -455.0,
+        -90.0
+      ],
+      "body_w_over_col_d": 2.913,
+      "note_real_col_d_mm": 320.0
+    },
+    "cad_notes": "Exact 0.000mm non-chiral mirror symmetry about (-0.707,+0.707); exposed -X/+Y overhanging purlins & S-scrolled 霸王拳 efang kept as real matching edges; rear diagonal tail omitted."
+  },
+  {
+    "id": "SJ-36",
+    "name": "前殿正脊鸱吻",
+    "family": "volumetric_sculpture",
+    "role": "ridge_chiwen",
+    "scale_cad": "1:20",
+    "units": "meters",
+    "bbox_min_m": [
+      -0.61,
+      -0.18,
+      0.0
+    ],
+    "bbox_max_m": [
+      0.61,
+      0.18,
+      1.53
+    ],
+    "size_m": [
+      1.22,
+      0.36,
+      1.53
+    ],
+    "num_verts": 1044,
+    "num_faces": 420,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-36.obj",
+      "pointcloud_ply": "SJ-36.ply"
+    }
+  },
+  {
+    "id": "SJ-37",
+    "name": "后殿正脊全套",
+    "family": "volumetric_sculpture",
+    "role": "main_ridge",
+    "scale_cad": "1:30",
+    "units": "meters",
+    "bbox_min_m": [
+      -3.7374,
+      -0.325,
+      0.0
+    ],
+    "bbox_max_m": [
+      3.7374,
+      0.325,
+      2.74
+    ],
+    "size_m": [
+      7.4749,
+      0.65,
+      2.74
+    ],
+    "num_verts": 4086,
+    "num_faces": 1812,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-37.obj",
+      "pointcloud_ply": "SJ-37.ply"
+    }
+  },
+  {
+    "id": "SJ-38",
+    "name": "后殿垂脊垂兽",
+    "family": "volumetric_sculpture",
+    "role": "sloped_ridge",
+    "scale_cad": "1:40",
+    "units": "meters",
+    "bbox_min_m": [
+      -0.8,
+      -0.14,
+      0.3601
+    ],
+    "bbox_max_m": [
+      0.8,
+      0.14,
+      1.7324
+    ],
+    "size_m": [
+      1.6,
+      0.28,
+      1.3724
+    ],
+    "num_verts": 924,
+    "num_faces": 372,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-38.obj",
+      "pointcloud_ply": "SJ-38.ply"
+    }
+  },
+  {
+    "id": "SJ-39",
+    "name": "南大寺披水",
+    "family": "volumetric_canopy",
+    "role": "canopy",
+    "scale_cad": "1:20",
+    "units": "meters",
+    "bbox_min_m": [
+      -0.7725,
+      -0.58,
+      0.0
+    ],
+    "bbox_max_m": [
+      0.7725,
+      0.58,
+      1.515
+    ],
+    "size_m": [
+      1.545,
+      1.16,
+      1.515
+    ],
+    "num_verts": 17690,
+    "num_faces": 8800,
+    "num_points": 12000,
+    "files": {
+      "mesh_obj": "SJ-39.obj",
+      "pointcloud_ply": "SJ-39.ply"
+    }
+  }
+]

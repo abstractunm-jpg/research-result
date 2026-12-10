@@ -1,0 +1,76 @@
+source cloud 752038 removed 40851 candidate CAD 1310009
+visibility views 20 / 869 supported 220772 / 1310009
+visibility views 40 / 869 supported 303858 / 1310009
+visibility views 60 / 869 supported 404682 / 1310009
+visibility views 80 / 869 supported 429255 / 1310009
+visibility views 100 / 869 supported 506864 / 1310009
+visibility views 120 / 869 supported 520793 / 1310009
+visibility views 140 / 869 supported 596701 / 1310009
+visibility views 160 / 869 supported 621809 / 1310009
+visibility views 180 / 869 supported 639619 / 1310009
+visibility views 200 / 869 supported 668698 / 1310009
+visibility views 220 / 869 supported 675497 / 1310009
+visibility views 240 / 869 supported 683762 / 1310009
+visibility views 260 / 869 supported 694073 / 1310009
+visibility views 280 / 869 supported 704007 / 1310009
+visibility views 300 / 869 supported 715443 / 1310009
+visibility views 320 / 869 supported 724910 / 1310009
+visibility views 340 / 869 supported 730053 / 1310009
+visibility views 360 / 869 supported 736120 / 1310009
+visibility views 380 / 869 supported 738265 / 1310009
+visibility views 400 / 869 supported 740781 / 1310009
+visibility views 420 / 869 supported 741782 / 1310009
+visibility views 440 / 869 supported 743942 / 1310009
+visibility views 460 / 869 supported 745126 / 1310009
+visibility views 480 / 869 supported 746024 / 1310009
+visibility views 500 / 869 supported 747266 / 1310009
+visibility views 520 / 869 supported 748174 / 1310009
+visibility views 540 / 869 supported 748768 / 1310009
+visibility views 560 / 869 supported 749914 / 1310009
+visibility views 580 / 869 supported 750533 / 1310009
+visibility views 600 / 869 supported 751192 / 1310009
+visibility views 620 / 869 supported 751537 / 1310009
+visibility views 640 / 869 supported 751797 / 1310009
+visibility views 660 / 869 supported 752010 / 1310009
+visibility views 680 / 869 supported 752263 / 1310009
+visibility views 700 / 869 supported 752431 / 1310009
+visibility views 720 / 869 supported 752605 / 1310009
+visibility views 740 / 869 supported 752736 / 1310009
+visibility views 760 / 869 supported 752853 / 1310009
+visibility views 780 / 869 supported 753030 / 1310009
+visibility views 800 / 869 supported 753157 / 1310009
+visibility views 820 / 869 supported 753167 / 1310009
+visibility views 840 / 869 supported 753175 / 1310009
+visibility views 860 / 869 supported 753190 / 1310009
+visibility views 869 / 869 supported 753190 / 1310009
+CAD selection Counter({1: 280000, 2: 115000, 3: 76000}) groups 131
+color views 35 / 869 direct 244233 / 471000
+color views 70 / 869 direct 271909 / 471000
+color views 105 / 869 direct 329335 / 471000
+color views 140 / 869 direct 434528 / 471000
+color views 175 / 869 direct 449164 / 471000
+color views 210 / 869 direct 455108 / 471000
+color views 245 / 869 direct 459010 / 471000
+color views 280 / 869 direct 461780 / 471000
+color views 315 / 869 direct 463966 / 471000
+color views 350 / 869 direct 465476 / 471000
+color views 385 / 869 direct 466541 / 471000
+color views 420 / 869 direct 467475 / 471000
+
+COLMAP / PLY read-back
+exported 1182187 points direct RGB 0.9937579617834394
+radial retained point records byte-identical 711187
+1110 image records and observation indices verified
+track bijections 3917500 3780034
+{"images": 1110, "radial_tracked_observations": 3917500, "pinhole_tracked_observations": 3780034, "removed_observations_reset": 203634, "pinhole_outside_crop_reset": 137466, "dangling_references": 0, "tracks_round_trip": true, "rigs_frames_preserved": true, "nonfinite_values": 0, "retained_records_identical": 711187, "consecutive_cad_ids": [848905, 1319904], "display_ply_roundtrip": true, "training_ply_roundtrip": true, "diagnostic_pngs_verified": 3}
+
+MixGS initialization
+{
+  "source_checkout": "/home/ctq/work/MixGS",
+  "actual_mixgs_dataset_loader_passed": true,
+  "actual_mixgs_cuda_gaussian_initialization_passed": true,
+  "initialized_gaussians": 1182187,
+  "read_cameras": 1110,
+  "radial_binary_read_by_mixgs_colmap_reader": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

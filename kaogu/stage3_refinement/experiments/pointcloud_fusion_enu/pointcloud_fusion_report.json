@@ -1,0 +1,2058 @@
+{
+  "group_sampling": {
+    "SJ-21_east_03": {
+      "source": 3,
+      "samples": 762,
+      "geometric_first_hit": 762,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 8.099574975870512,
+      "view_supported_face_area_m2": 3.7215564725767982
+    },
+    "SJ-21_east_04": {
+      "source": 3,
+      "samples": 700,
+      "geometric_first_hit": 700,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 8.099687611670415,
+      "view_supported_face_area_m2": 3.3085110655006487
+    },
+    "SJ-23_north_01": {
+      "source": 3,
+      "samples": 3198,
+      "geometric_first_hit": 3198,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 26.8530761185782,
+      "view_supported_face_area_m2": 21.988256503898157
+    },
+    "SJ-23_north_04": {
+      "source": 3,
+      "samples": 3226,
+      "geometric_first_hit": 3226,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 26.853143990864375,
+      "view_supported_face_area_m2": 22.006687061583456
+    },
+    "SJ-23_south_01": {
+      "source": 3,
+      "samples": 3123,
+      "geometric_first_hit": 3123,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 26.853160680455726,
+      "view_supported_face_area_m2": 21.206054214180007
+    },
+    "SJ-23_south_02": {
+      "source": 3,
+      "samples": 3098,
+      "geometric_first_hit": 3098,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 26.853081223828738,
+      "view_supported_face_area_m2": 20.345317219080442
+    },
+    "SJ-24_north_00": {
+      "source": 3,
+      "samples": 7320,
+      "geometric_first_hit": 7320,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 68.98565784559375,
+      "view_supported_face_area_m2": 48.641430394978045
+    },
+    "SJ-24_south_00": {
+      "source": 3,
+      "samples": 7261,
+      "geometric_first_hit": 7261,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 68.98569411091873,
+      "view_supported_face_area_m2": 48.17516328311772
+    },
+    "SJ-25_north_03": {
+      "source": 3,
+      "samples": 3178,
+      "geometric_first_hit": 3178,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 27.785472911462058,
+      "view_supported_face_area_m2": 21.430866980727494
+    },
+    "SJ-25_south_04": {
+      "source": 3,
+      "samples": 3143,
+      "geometric_first_hit": 3143,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 27.78550962733707,
+      "view_supported_face_area_m2": 21.465048065568077
+    },
+    "SJ-26_north_06": {
+      "source": 3,
+      "samples": 4571,
+      "geometric_first_hit": 4571,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 40.11919099838683,
+      "view_supported_face_area_m2": 21.536286907651387
+    },
+    "SJ-26_north_07": {
+      "source": 3,
+      "samples": 4634,
+      "geometric_first_hit": 4634,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 40.11917257884775,
+      "view_supported_face_area_m2": 21.639030679454674
+    },
+    "SJ-26_south_06": {
+      "source": 3,
+      "samples": 4734,
+      "geometric_first_hit": 4734,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 40.11922771973766,
+      "view_supported_face_area_m2": 21.6960545163891
+    },
+    "SJ-26_south_07": {
+      "source": 3,
+      "samples": 4614,
+      "geometric_first_hit": 4614,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 40.119217923153734,
+      "view_supported_face_area_m2": 21.687337926263353
+    },
+    "SJ-28_north_02": {
+      "source": 3,
+      "samples": 9937,
+      "geometric_first_hit": 9937,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 98.4570064741952,
+      "view_supported_face_area_m2": 67.01154011111053
+    },
+    "SJ-28_south_05": {
+      "source": 3,
+      "samples": 9901,
+      "geometric_first_hit": 9901,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 98.45727631033361,
+      "view_supported_face_area_m2": 67.07537244807068
+    },
+    "SJ-30_east_12": {
+      "source": 1,
+      "samples": 4291,
+      "geometric_first_hit": 4291,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.692700988125446,
+      "view_supported_face_area_m2": 3.9013115340142086
+    },
+    "SJ-30_east_18": {
+      "source": 1,
+      "samples": 4242,
+      "geometric_first_hit": 4242,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.608082321549725,
+      "view_supported_face_area_m2": 3.686016787516098
+    },
+    "SJ-30_east_23": {
+      "source": 1,
+      "samples": 4287,
+      "geometric_first_hit": 4287,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.703715253644077,
+      "view_supported_face_area_m2": 3.8378505353209302
+    },
+    "SJ-30_east_25": {
+      "source": 1,
+      "samples": 4229,
+      "geometric_first_hit": 4229,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.562065730641212,
+      "view_supported_face_area_m2": 3.5408001531714204
+    },
+    "SJ-31_east_05": {
+      "source": 1,
+      "samples": 4895,
+      "geometric_first_hit": 4895,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.501566676942723,
+      "view_supported_face_area_m2": 3.8544752835407485
+    },
+    "SJ-31_east_06": {
+      "source": 1,
+      "samples": 4568,
+      "geometric_first_hit": 4568,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.196781123540155,
+      "view_supported_face_area_m2": 3.506941872750394
+    },
+    "SJ-31_east_07": {
+      "source": 1,
+      "samples": 4816,
+      "geometric_first_hit": 4816,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.516982163748626,
+      "view_supported_face_area_m2": 3.727548653222315
+    },
+    "SJ-31_east_08": {
+      "source": 1,
+      "samples": 4328,
+      "geometric_first_hit": 4328,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.108852963098804,
+      "view_supported_face_area_m2": 3.2436377540231094
+    },
+    "SJ-31_east_09": {
+      "source": 1,
+      "samples": 4621,
+      "geometric_first_hit": 4621,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.325715326626698,
+      "view_supported_face_area_m2": 3.2744571835089324
+    },
+    "SJ-31_east_10": {
+      "source": 1,
+      "samples": 4645,
+      "geometric_first_hit": 4645,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.305420004494424,
+      "view_supported_face_area_m2": 3.4014812294219894
+    },
+    "SJ-31_east_11": {
+      "source": 1,
+      "samples": 4505,
+      "geometric_first_hit": 4505,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.165456045767122,
+      "view_supported_face_area_m2": 3.5046737948652718
+    },
+    "SJ-31_east_13": {
+      "source": 1,
+      "samples": 4519,
+      "geometric_first_hit": 4519,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.261136955142608,
+      "view_supported_face_area_m2": 3.351388217453459
+    },
+    "SJ-31_east_14": {
+      "source": 1,
+      "samples": 4563,
+      "geometric_first_hit": 4563,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.267954183441869,
+      "view_supported_face_area_m2": 3.41426414183222
+    },
+    "SJ-31_east_15": {
+      "source": 1,
+      "samples": 4454,
+      "geometric_first_hit": 4454,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.196544509469403,
+      "view_supported_face_area_m2": 3.153556224352048
+    },
+    "SJ-31_east_16": {
+      "source": 1,
+      "samples": 4852,
+      "geometric_first_hit": 4852,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.359519916183586,
+      "view_supported_face_area_m2": 3.7057257955759835
+    },
+    "SJ-31_east_17": {
+      "source": 1,
+      "samples": 4386,
+      "geometric_first_hit": 4386,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.71241082567835,
+      "view_supported_face_area_m2": 3.2555532796618576
+    },
+    "SJ-31_east_19": {
+      "source": 1,
+      "samples": 4396,
+      "geometric_first_hit": 4396,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.788099259859656,
+      "view_supported_face_area_m2": 3.206311283483072
+    },
+    "SJ-31_east_20": {
+      "source": 1,
+      "samples": 4150,
+      "geometric_first_hit": 4150,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.941364358191244,
+      "view_supported_face_area_m2": 3.150411520481316
+    },
+    "SJ-31_east_22": {
+      "source": 1,
+      "samples": 4710,
+      "geometric_first_hit": 4710,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.113958949002492,
+      "view_supported_face_area_m2": 3.4266034613491296
+    },
+    "SJ-31_east_24": {
+      "source": 1,
+      "samples": 4646,
+      "geometric_first_hit": 4646,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.327110964927167,
+      "view_supported_face_area_m2": 3.6416651134509928
+    },
+    "SJ-31_north_11": {
+      "source": 1,
+      "samples": 7356,
+      "geometric_first_hit": 7356,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 6.371957988180959,
+      "view_supported_face_area_m2": 4.707923203272105
+    },
+    "SJ-31_north_15": {
+      "source": 1,
+      "samples": 7193,
+      "geometric_first_hit": 7193,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 6.371934973658858,
+      "view_supported_face_area_m2": 4.553311064741591
+    },
+    "SJ-31_north_18": {
+      "source": 1,
+      "samples": 7008,
+      "geometric_first_hit": 7008,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 6.371890081058661,
+      "view_supported_face_area_m2": 4.5985411321944785
+    },
+    "SJ-31_south_10": {
+      "source": 1,
+      "samples": 7130,
+      "geometric_first_hit": 7130,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 6.371867073861109,
+      "view_supported_face_area_m2": 4.4961677145143355
+    },
+    "SJ-31_south_13": {
+      "source": 1,
+      "samples": 6860,
+      "geometric_first_hit": 6860,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 6.371869025028623,
+      "view_supported_face_area_m2": 4.514014354400336
+    },
+    "SJ-31_south_14": {
+      "source": 1,
+      "samples": 7164,
+      "geometric_first_hit": 7164,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 6.3718896524562485,
+      "view_supported_face_area_m2": 4.648755695126472
+    },
+    "SJ-32_east_21": {
+      "source": 1,
+      "samples": 12501,
+      "geometric_first_hit": 10953,
+      "preserved_outward_no_confirmed_view": 1548,
+      "total_mesh_area_m2": 7.494920150686946,
+      "view_supported_face_area_m2": 6.80772122265708
+    },
+    "SJ-32_east_26": {
+      "source": 1,
+      "samples": 9487,
+      "geometric_first_hit": 9487,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 7.118743958333154,
+      "view_supported_face_area_m2": 6.157254896869214
+    },
+    "SJ-33_north_08": {
+      "source": 1,
+      "samples": 3592,
+      "geometric_first_hit": 3592,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.2571636329089113,
+      "view_supported_face_area_m2": 2.4363877652932517
+    },
+    "SJ-33_north_09": {
+      "source": 1,
+      "samples": 3651,
+      "geometric_first_hit": 3651,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.287026488545635,
+      "view_supported_face_area_m2": 2.456760275993549
+    },
+    "SJ-33_north_10": {
+      "source": 1,
+      "samples": 3068,
+      "geometric_first_hit": 3068,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.324120046347021,
+      "view_supported_face_area_m2": 2.4494106701489935
+    },
+    "SJ-33_north_12": {
+      "source": 1,
+      "samples": 3132,
+      "geometric_first_hit": 3132,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.3274753929893564,
+      "view_supported_face_area_m2": 2.4320279268780034
+    },
+    "SJ-33_south_08": {
+      "source": 1,
+      "samples": 2959,
+      "geometric_first_hit": 2959,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.210534518384611,
+      "view_supported_face_area_m2": 2.34062753180843
+    },
+    "SJ-33_south_09": {
+      "source": 1,
+      "samples": 2876,
+      "geometric_first_hit": 2876,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.0774009816433976,
+      "view_supported_face_area_m2": 2.282283333547948
+    },
+    "SJ-33_south_11": {
+      "source": 1,
+      "samples": 2996,
+      "geometric_first_hit": 2996,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.2598613938454566,
+      "view_supported_face_area_m2": 2.3426347824429667
+    },
+    "SJ-33_south_12": {
+      "source": 1,
+      "samples": 2801,
+      "geometric_first_hit": 2801,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.2245436711088917,
+      "view_supported_face_area_m2": 2.341658906638993
+    },
+    "SJ-34_north_13": {
+      "source": 1,
+      "samples": 3483,
+      "geometric_first_hit": 3483,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 2.8687340646826947,
+      "view_supported_face_area_m2": 2.157245998800621
+    },
+    "SJ-34_north_14": {
+      "source": 1,
+      "samples": 3862,
+      "geometric_first_hit": 3862,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.1260982027722655,
+      "view_supported_face_area_m2": 2.3872725150687666
+    },
+    "SJ-34_north_16": {
+      "source": 1,
+      "samples": 3781,
+      "geometric_first_hit": 3781,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.126125172781273,
+      "view_supported_face_area_m2": 2.258509102811832
+    },
+    "SJ-34_north_17": {
+      "source": 1,
+      "samples": 3596,
+      "geometric_first_hit": 3596,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.020701419928048,
+      "view_supported_face_area_m2": 2.2141541983709487
+    },
+    "SJ-34_north_19": {
+      "source": 1,
+      "samples": 3560,
+      "geometric_first_hit": 3560,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.1260892450697573,
+      "view_supported_face_area_m2": 2.22884772631975
+    },
+    "SJ-34_north_20": {
+      "source": 1,
+      "samples": 3554,
+      "geometric_first_hit": 3554,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.0009553571227174,
+      "view_supported_face_area_m2": 2.1729170877774857
+    },
+    "SJ-34_north_21": {
+      "source": 1,
+      "samples": 3431,
+      "geometric_first_hit": 3431,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 2.9491844691972258,
+      "view_supported_face_area_m2": 2.072567711717688
+    },
+    "SJ-34_north_22": {
+      "source": 1,
+      "samples": 3542,
+      "geometric_first_hit": 3542,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.000953339636293,
+      "view_supported_face_area_m2": 2.1999520440555504
+    },
+    "SJ-34_north_23": {
+      "source": 1,
+      "samples": 3613,
+      "geometric_first_hit": 3613,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.1260994925885273,
+      "view_supported_face_area_m2": 2.293586215581455
+    },
+    "SJ-34_north_24": {
+      "source": 1,
+      "samples": 3688,
+      "geometric_first_hit": 3688,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.1261155886182497,
+      "view_supported_face_area_m2": 2.284892416408194
+    },
+    "SJ-34_north_25": {
+      "source": 1,
+      "samples": 3657,
+      "geometric_first_hit": 3657,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.0206944239451428,
+      "view_supported_face_area_m2": 2.2483516911767643
+    },
+    "SJ-34_south_15": {
+      "source": 1,
+      "samples": 3678,
+      "geometric_first_hit": 3678,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.026034335654077,
+      "view_supported_face_area_m2": 2.194374633931102
+    },
+    "SJ-34_south_16": {
+      "source": 1,
+      "samples": 3674,
+      "geometric_first_hit": 3674,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.1261022145268127,
+      "view_supported_face_area_m2": 2.3129618276171056
+    },
+    "SJ-34_south_17": {
+      "source": 1,
+      "samples": 3640,
+      "geometric_first_hit": 3640,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.0260161357076956,
+      "view_supported_face_area_m2": 2.2137422242215195
+    },
+    "SJ-34_south_18": {
+      "source": 1,
+      "samples": 3805,
+      "geometric_first_hit": 3805,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.1261261428667506,
+      "view_supported_face_area_m2": 2.3273338134121255
+    },
+    "SJ-34_south_19": {
+      "source": 1,
+      "samples": 3836,
+      "geometric_first_hit": 3836,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.1261207730808014,
+      "view_supported_face_area_m2": 2.2468252513842675
+    },
+    "SJ-34_south_20": {
+      "source": 1,
+      "samples": 3649,
+      "geometric_first_hit": 3649,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 2.997929240415976,
+      "view_supported_face_area_m2": 2.2416641488508504
+    },
+    "SJ-34_south_21": {
+      "source": 1,
+      "samples": 3861,
+      "geometric_first_hit": 3861,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.1261210081727193,
+      "view_supported_face_area_m2": 2.372599696720969
+    },
+    "SJ-34_south_22": {
+      "source": 1,
+      "samples": 3585,
+      "geometric_first_hit": 3585,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 2.980154635961111,
+      "view_supported_face_area_m2": 2.306792286731661
+    },
+    "SJ-34_south_23": {
+      "source": 1,
+      "samples": 2558,
+      "geometric_first_hit": 2558,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 2.8142660703077134,
+      "view_supported_face_area_m2": 1.9781969650226636
+    },
+    "SJ-34_south_24": {
+      "source": 1,
+      "samples": 3419,
+      "geometric_first_hit": 3419,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 2.960224183561432,
+      "view_supported_face_area_m2": 2.192794973367326
+    },
+    "SJ-34_south_25": {
+      "source": 1,
+      "samples": 3601,
+      "geometric_first_hit": 3601,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.126121030342359,
+      "view_supported_face_area_m2": 2.29836092829828
+    },
+    "SJ-34_south_26": {
+      "source": 1,
+      "samples": 3420,
+      "geometric_first_hit": 3420,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 2.8477603195580485,
+      "view_supported_face_area_m2": 2.155272589044947
+    },
+    "SJ-35_north_27": {
+      "source": 1,
+      "samples": 3516,
+      "geometric_first_hit": 3516,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.2636275822102334,
+      "view_supported_face_area_m2": 2.5951454199631536
+    },
+    "SJ-35_north_28": {
+      "source": 1,
+      "samples": 4858,
+      "geometric_first_hit": 4858,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.6040902968136015,
+      "view_supported_face_area_m2": 3.1386303046892854
+    },
+    "SJ-35_south_27": {
+      "source": 1,
+      "samples": 4543,
+      "geometric_first_hit": 4543,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.468733874717753,
+      "view_supported_face_area_m2": 2.919042669055394
+    },
+    "SJ-35_south_29": {
+      "source": 1,
+      "samples": 4713,
+      "geometric_first_hit": 4713,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.6040495454233845,
+      "view_supported_face_area_m2": 3.0957640357373246
+    },
+    "SJ-39_north_05": {
+      "source": 3,
+      "samples": 1270,
+      "geometric_first_hit": 1270,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 12.203029291352792,
+      "view_supported_face_area_m2": 8.694329766634484
+    },
+    "SJ-39_south_03": {
+      "source": 3,
+      "samples": 1330,
+      "geometric_first_hit": 1330,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 12.203011397260227,
+      "view_supported_face_area_m2": 8.75497604816965
+    },
+    "col_baoxia_e11_01": {
+      "source": 2,
+      "samples": 2254,
+      "geometric_first_hit": 2254,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.319629296365665,
+      "view_supported_face_area_m2": 3.811960358514792
+    },
+    "col_baoxia_e11_02": {
+      "source": 2,
+      "samples": 2389,
+      "geometric_first_hit": 2389,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.577875104249653,
+      "view_supported_face_area_m2": 4.035473357751773
+    },
+    "col_baoxia_e11_03": {
+      "source": 2,
+      "samples": 2391,
+      "geometric_first_hit": 2391,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.577885722568993,
+      "view_supported_face_area_m2": 4.03548846276123
+    },
+    "col_baoxia_e11_04": {
+      "source": 2,
+      "samples": 2222,
+      "geometric_first_hit": 2222,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.319616332553327,
+      "view_supported_face_area_m2": 3.811952895478929
+    },
+    "col_baoxia_e12_01": {
+      "source": 2,
+      "samples": 1883,
+      "geometric_first_hit": 1883,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.8067890626957004,
+      "view_supported_face_area_m2": 3.3667275343792302
+    },
+    "col_baoxia_e12_02": {
+      "source": 2,
+      "samples": 1685,
+      "geometric_first_hit": 1685,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.8067620339810295,
+      "view_supported_face_area_m2": 3.348109125562223
+    },
+    "col_baoxia_e12_03": {
+      "source": 2,
+      "samples": 1861,
+      "geometric_first_hit": 1861,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.8068082868283453,
+      "view_supported_face_area_m2": 3.3592959204252635
+    },
+    "col_baoxia_e12_04": {
+      "source": 2,
+      "samples": 1802,
+      "geometric_first_hit": 1802,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.806779775551778,
+      "view_supported_face_area_m2": 3.3555876480748683
+    },
+    "col_baoxia_e12_05": {
+      "source": 2,
+      "samples": 1686,
+      "geometric_first_hit": 1686,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.8067918201131135,
+      "view_supported_face_area_m2": 3.3556062253519316
+    },
+    "col_baoxia_e12_06": {
+      "source": 2,
+      "samples": 1808,
+      "geometric_first_hit": 1808,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 3.806775194084991,
+      "view_supported_face_area_m2": 3.348158526058084
+    },
+    "col_front_north_01": {
+      "source": 2,
+      "samples": 2842,
+      "geometric_first_hit": 2842,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.45006543679783,
+      "view_supported_face_area_m2": 4.83784107247045
+    },
+    "col_front_north_02": {
+      "source": 2,
+      "samples": 2801,
+      "geometric_first_hit": 2801,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.4550558334203,
+      "view_supported_face_area_m2": 4.818541036112948
+    },
+    "col_front_north_03": {
+      "source": 2,
+      "samples": 2701,
+      "geometric_first_hit": 2701,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.239869750955399,
+      "view_supported_face_area_m2": 4.604950925447306
+    },
+    "col_front_north_04": {
+      "source": 2,
+      "samples": 2719,
+      "geometric_first_hit": 2719,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.238031619992217,
+      "view_supported_face_area_m2": 4.588886262627683
+    },
+    "col_front_north_05": {
+      "source": 2,
+      "samples": 2771,
+      "geometric_first_hit": 2771,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.455077175505551,
+      "view_supported_face_area_m2": 4.830486161348642
+    },
+    "col_front_north_06": {
+      "source": 2,
+      "samples": 2618,
+      "geometric_first_hit": 2618,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.15352243293046,
+      "view_supported_face_area_m2": 4.613785127822839
+    },
+    "col_front_south_01": {
+      "source": 2,
+      "samples": 2656,
+      "geometric_first_hit": 2656,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.11109593340609,
+      "view_supported_face_area_m2": 4.531542747097961
+    },
+    "col_front_south_02": {
+      "source": 2,
+      "samples": 2751,
+      "geometric_first_hit": 2751,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.353341404247476,
+      "view_supported_face_area_m2": 4.734966498083569
+    },
+    "col_front_south_03": {
+      "source": 2,
+      "samples": 2663,
+      "geometric_first_hit": 2663,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.353361280051512,
+      "view_supported_face_area_m2": 4.727017537651479
+    },
+    "col_front_south_04": {
+      "source": 2,
+      "samples": 2638,
+      "geometric_first_hit": 2638,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.353326180184926,
+      "view_supported_face_area_m2": 4.727035711366262
+    },
+    "col_front_south_05": {
+      "source": 2,
+      "samples": 2712,
+      "geometric_first_hit": 2712,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.353320444512264,
+      "view_supported_face_area_m2": 4.7270301403435955
+    },
+    "col_front_south_06": {
+      "source": 2,
+      "samples": 2508,
+      "geometric_first_hit": 2508,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.133707544552884,
+      "view_supported_face_area_m2": 4.540204796640422
+    },
+    "col_north_QZ19": {
+      "source": 2,
+      "samples": 2169,
+      "geometric_first_hit": 2169,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782391636743347,
+      "view_supported_face_area_m2": 3.54759386030753
+    },
+    "col_north_QZ20": {
+      "source": 2,
+      "samples": 2153,
+      "geometric_first_hit": 2153,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782391636743374,
+      "view_supported_face_area_m2": 3.5475938603075283
+    },
+    "col_north_QZ21": {
+      "source": 2,
+      "samples": 2120,
+      "geometric_first_hit": 2120,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.7823916367433785,
+      "view_supported_face_area_m2": 3.547593860307532
+    },
+    "col_north_QZ22": {
+      "source": 2,
+      "samples": 2142,
+      "geometric_first_hit": 2142,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782439070217809,
+      "view_supported_face_area_m2": 3.547639787981992
+    },
+    "col_north_QZ23": {
+      "source": 2,
+      "samples": 2081,
+      "geometric_first_hit": 2081,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.7823916367433625,
+      "view_supported_face_area_m2": 3.5475938603075168
+    },
+    "col_north_QZ24": {
+      "source": 2,
+      "samples": 2117,
+      "geometric_first_hit": 2117,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.78243907021784,
+      "view_supported_face_area_m2": 3.5475974561851267
+    },
+    "col_north_QZ25": {
+      "source": 2,
+      "samples": 2095,
+      "geometric_first_hit": 2095,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782393868420974,
+      "view_supported_face_area_m2": 3.5475949761463292
+    },
+    "col_north_QZ26": {
+      "source": 2,
+      "samples": 2095,
+      "geometric_first_hit": 2095,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782396100298567,
+      "view_supported_face_area_m2": 3.5475971371239234
+    },
+    "col_north_QZ27": {
+      "source": 2,
+      "samples": 2070,
+      "geometric_first_hit": 2070,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782396100298552,
+      "view_supported_face_area_m2": 3.5475971371239083
+    },
+    "col_north_QZ28": {
+      "source": 2,
+      "samples": 2105,
+      "geometric_first_hit": 2105,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782393868420956,
+      "view_supported_face_area_m2": 3.547596021185126
+    },
+    "col_south_QZ01": {
+      "source": 2,
+      "samples": 2092,
+      "geometric_first_hit": 2092,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.7823916367433705,
+      "view_supported_face_area_m2": 3.547593860307524
+    },
+    "col_south_QZ02": {
+      "source": 2,
+      "samples": 2144,
+      "geometric_first_hit": 2144,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.7823916367433545,
+      "view_supported_face_area_m2": 3.547593860307524
+    },
+    "col_south_QZ03": {
+      "source": 2,
+      "samples": 2095,
+      "geometric_first_hit": 2095,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782439070217816,
+      "view_supported_face_area_m2": 3.5476387429431866
+    },
+    "col_south_QZ04": {
+      "source": 2,
+      "samples": 2125,
+      "geometric_first_hit": 2125,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782439070217832,
+      "view_supported_face_area_m2": 3.5476397879819856
+    },
+    "col_south_QZ05": {
+      "source": 2,
+      "samples": 2092,
+      "geometric_first_hit": 2092,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.78239386842098,
+      "view_supported_face_area_m2": 3.547596021185134
+    },
+    "col_south_QZ06": {
+      "source": 2,
+      "samples": 2097,
+      "geometric_first_hit": 2097,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782393868420949,
+      "view_supported_face_area_m2": 3.5475960211851034
+    },
+    "col_south_QZ07": {
+      "source": 2,
+      "samples": 2129,
+      "geometric_first_hit": 2129,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782393868420965,
+      "view_supported_face_area_m2": 3.547594976146322
+    },
+    "col_south_QZ08": {
+      "source": 2,
+      "samples": 2163,
+      "geometric_first_hit": 2163,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782396100298545,
+      "view_supported_face_area_m2": 3.5475971371239012
+    },
+    "col_south_QZ09": {
+      "source": 2,
+      "samples": 2171,
+      "geometric_first_hit": 2171,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782393868420949,
+      "view_supported_face_area_m2": 3.547596021185133
+    },
+    "col_south_QZ10": {
+      "source": 2,
+      "samples": 2113,
+      "geometric_first_hit": 2113,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.782439070217831,
+      "view_supported_face_area_m2": 3.5476387429431875
+    },
+    "col_west_QZ11": {
+      "source": 2,
+      "samples": 2462,
+      "geometric_first_hit": 2462,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.688935464378691,
+      "view_supported_face_area_m2": 4.1486031452031815
+    },
+    "col_west_QZ12": {
+      "source": 2,
+      "samples": 2467,
+      "geometric_first_hit": 2467,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.688899804699419,
+      "view_supported_face_area_m2": 4.148568794123903
+    },
+    "col_west_QZ13": {
+      "source": 2,
+      "samples": 2658,
+      "geometric_first_hit": 2658,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.99758001355816,
+      "view_supported_face_area_m2": 4.4403859176674
+    },
+    "col_west_QZ14": {
+      "source": 2,
+      "samples": 2655,
+      "geometric_first_hit": 2655,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.997576739788122,
+      "view_supported_face_area_m2": 4.440395479887196
+    },
+    "col_west_QZ15": {
+      "source": 2,
+      "samples": 2596,
+      "geometric_first_hit": 2596,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 5.99758001355815,
+      "view_supported_face_area_m2": 4.440385917667395
+    },
+    "col_west_QZ16": {
+      "source": 2,
+      "samples": 2497,
+      "geometric_first_hit": 2497,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.688940704246767,
+      "view_supported_face_area_m2": 4.148608528598144
+    },
+    "col_west_QZ17": {
+      "source": 2,
+      "samples": 2477,
+      "geometric_first_hit": 2477,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.688941448225336,
+      "view_supported_face_area_m2": 4.148608909399822
+    },
+    "col_west_QZ18": {
+      "source": 2,
+      "samples": 2459,
+      "geometric_first_hit": 2459,
+      "preserved_outward_no_confirmed_view": 0,
+      "total_mesh_area_m2": 4.688906742401383,
+      "view_supported_face_area_m2": 4.148575477425872
+    }
+  },
+  "photo_count": 454,
+  "color_photos": [
+    "DJI_20260417075838_0004_V.JPG",
+    "DJI_20260417075852_0008_V.JPG",
+    "DJI_20260417075852_0009_V.JPG",
+    "DJI_20260417075853_0010_V.JPG",
+    "DJI_20260417075911_0022_V.JPG",
+    "DJI_20260417075911_0023_V.JPG",
+    "DJI_20260417075916_0031_V.JPG",
+    "DJI_20260417075933_0044_V.JPG",
+    "DJI_20260417075933_0045_V.JPG",
+    "DJI_20260417075934_0046_V.JPG",
+    "DJI_20260417075935_0047_V.JPG",
+    "DJI_20260417075935_0048_V.JPG",
+    "DJI_20260417075936_0049_V.JPG",
+    "DJI_20260417075944_0062_V.JPG",
+    "DJI_20260417075959_0070_V.JPG",
+    "DJI_20260417080001_0072_V.JPG",
+    "DJI_20260417080002_0074_V.JPG",
+    "DJI_20260417080005_0079_V.JPG",
+    "DJI_20260417080007_0081_V.JPG",
+    "DJI_20260417080008_0083_V.JPG",
+    "DJI_20260417080010_0086_V.JPG",
+    "DJI_20260417080012_0090_V.JPG",
+    "DJI_20260417080015_0094_V.JPG",
+    "DJI_20260417080016_0096_V.JPG",
+    "DJI_20260417080017_0097_V.JPG",
+    "DJI_20260417080017_0098_V.JPG",
+    "DJI_20260417080018_0099_V.JPG",
+    "DJI_20260417080029_0101_V.JPG",
+    "DJI_20260417080029_0102_V.JPG",
+    "DJI_20260417080030_0103_V.JPG",
+    "DJI_20260417080030_0104_V.JPG",
+    "DJI_20260417080032_0106_V.JPG",
+    "DJI_20260417080034_0108_V.JPG",
+    "DJI_20260417080036_0111_V.JPG",
+    "DJI_20260417080036_0112_V.JPG",
+    "DJI_20260417080038_0114_V.JPG",
+    "DJI_20260417080038_0115_V.JPG",
+    "DJI_20260417080041_0120_V.JPG",
+    "DJI_20260417080044_0125_V.JPG",
+    "DJI_20260417080046_0128_V.JPG",
+    "DJI_20260417080047_0129_V.JPG",
+    "DJI_20260417080048_0131_V.JPG",
+    "DJI_20260417080050_0133_V.JPG",
+    "DJI_20260417080104_0140_V.JPG",
+    "DJI_20260417080105_0141_V.JPG",
+    "DJI_20260417080105_0142_V.JPG",
+    "DJI_20260417080107_0144_V.JPG",
+    "DJI_20260417080108_0145_V.JPG",
+    "DJI_20260417080108_0146_V.JPG",
+    "DJI_20260417080110_0148_V.JPG",
+    "DJI_20260417080111_0150_V.JPG",
+    "DJI_20260417080112_0152_V.JPG",
+    "DJI_20260417080114_0156_V.JPG",
+    "DJI_20260417080116_0158_V.JPG",
+    "DJI_20260417080118_0161_V.JPG",
+    "DJI_20260417080120_0164_V.JPG",
+    "DJI_20260417080121_0166_V.JPG",
+    "DJI_20260417080123_0168_V.JPG",
+    "DJI_20260417080123_0169_V.JPG",
+    "DJI_20260417080124_0170_V.JPG",
+    "DJI_20260417080124_0171_V.JPG",
+    "DJI_20260417080125_0172_V.JPG",
+    "DJI_20260417080136_0175_V.JPG",
+    "DJI_20260417080136_0176_V.JPG",
+    "DJI_20260417080137_0177_V.JPG",
+    "DJI_20260417080138_0178_V.JPG",
+    "DJI_20260417080139_0179_V.JPG",
+    "DJI_20260417080140_0180_V.JPG",
+    "DJI_20260417080142_0183_V.JPG",
+    "DJI_20260417080142_0184_V.JPG",
+    "DJI_20260417080144_0187_V.JPG",
+    "DJI_20260417080145_0188_V.JPG",
+    "DJI_20260417080145_0189_V.JPG",
+    "DJI_20260417080152_0200_V.JPG",
+    "DJI_20260417080153_0201_V.JPG",
+    "DJI_20260417080153_0202_V.JPG",
+    "DJI_20260417080155_0204_V.JPG",
+    "DJI_20260417080156_0206_V.JPG",
+    "DJI_20260417080157_0207_V.JPG",
+    "DJI_20260417080159_0209_V.JPG",
+    "DJI_20260417080159_0210_V.JPG",
+    "DJI_20260417080209_0211_V.JPG",
+    "DJI_20260417080212_0215_V.JPG",
+    "DJI_20260417080214_0217_V.JPG",
+    "DJI_20260417080214_0218_V.JPG",
+    "DJI_20260417080215_0219_V.JPG",
+    "DJI_20260417080220_0227_V.JPG",
+    "DJI_20260417080220_0228_V.JPG",
+    "DJI_20260417080221_0229_V.JPG",
+    "DJI_20260417080223_0232_V.JPG",
+    "DJI_20260417080225_0235_V.JPG",
+    "DJI_20260417080225_0236_V.JPG",
+    "DJI_20260417080226_0237_V.JPG",
+    "DJI_20260417080227_0238_V.JPG",
+    "DJI_20260417080237_0240_V.JPG",
+    "DJI_20260417080238_0241_V.JPG",
+    "DJI_20260417080239_0243_V.JPG",
+    "DJI_20260417080240_0245_V.JPG",
+    "DJI_20260417080246_0255_V.JPG",
+    "DJI_20260417080247_0256_V.JPG",
+    "DJI_20260417080248_0258_V.JPG",
+    "DJI_20260417080248_0259_V.JPG",
+    "DJI_20260417080249_0260_V.JPG",
+    "DJI_20260417080249_0261_V.JPG",
+    "DJI_20260417080250_0262_V.JPG",
+    "DJI_20260417080251_0263_V.JPG",
+    "DJI_20260417080251_0264_V.JPG",
+    "DJI_20260417080303_0267_V.JPG",
+    "DJI_20260417080303_0268_V.JPG",
+    "DJI_20260417080304_0269_V.JPG",
+    "DJI_20260417080309_0277_V.JPG",
+    "DJI_20260417080310_0278_V.JPG",
+    "DJI_20260417080310_0279_V.JPG",
+    "DJI_20260417080323_0283_V.JPG",
+    "DJI_20260417080324_0284_V.JPG",
+    "DJI_20260417080324_0285_V.JPG",
+    "DJI_20260417080325_0286_V.JPG",
+    "DJI_20260417080326_0287_V.JPG",
+    "DJI_20260417080533_0024_V.JPG",
+    "DJI_20260417080535_0026_V.JPG",
+    "DJI_20260417080535_0027_V.JPG",
+    "DJI_20260417080536_0028_V.JPG",
+    "DJI_20260417080541_0035_V.JPG",
+    "DJI_20260417080542_0036_V.JPG",
+    "DJI_20260417080542_0037_V.JPG",
+    "DJI_20260417080543_0038_V.JPG",
+    "DJI_20260417080545_0041_V.JPG",
+    "DJI_20260417080547_0043_V.JPG",
+    "DJI_20260417080547_0044_V.JPG",
+    "DJI_20260417080548_0045_V.JPG",
+    "DJI_20260417080549_0046_V.JPG",
+    "DJI_20260417080604_0068_V.JPG",
+    "DJI_20260417080608_0073_V.JPG",
+    "DJI_20260417080608_0074_V.JPG",
+    "DJI_20260417080610_0076_V.JPG",
+    "DJI_20260417080610_0077_V.JPG",
+    "DJI_20260417080611_0078_V.JPG",
+    "DJI_20260417080612_0079_V.JPG",
+    "DJI_20260417080613_0080_V.JPG",
+    "DJI_20260417080613_0081_V.JPG",
+    "DJI_20260417080614_0082_V.JPG",
+    "DJI_20260417080615_0083_V.JPG",
+    "DJI_20260417080615_0084_V.JPG",
+    "DJI_20260417080616_0085_V.JPG",
+    "DJI_20260417080617_0086_V.JPG",
+    "DJI_20260417080622_0094_V.JPG",
+    "DJI_20260417080623_0095_V.JPG",
+    "DJI_20260417080624_0096_V.JPG",
+    "DJI_20260417080624_0097_V.JPG",
+    "DJI_20260417080625_0098_V.JPG",
+    "DJI_20260417080626_0099_V.JPG",
+    "DJI_20260417080627_0100_V.JPG",
+    "DJI_20260417080627_0101_V.JPG",
+    "DJI_20260417080633_0109_V.JPG",
+    "DJI_20260417080634_0111_V.JPG",
+    "DJI_20260417080635_0112_V.JPG",
+    "DJI_20260417080636_0113_V.JPG",
+    "DJI_20260417080639_0118_V.JPG",
+    "DJI_20260417080640_0119_V.JPG",
+    "DJI_20260417080641_0120_V.JPG",
+    "DJI_20260417080641_0121_V.JPG",
+    "DJI_20260417080642_0122_V.JPG",
+    "DJI_20260417080643_0123_V.JPG",
+    "DJI_20260417080643_0124_V.JPG",
+    "DJI_20260417080644_0125_V.JPG",
+    "DJI_20260417080645_0126_V.JPG",
+    "DJI_20260417080645_0127_V.JPG",
+    "DJI_20260417080646_0128_V.JPG",
+    "DJI_20260417080647_0129_V.JPG",
+    "DJI_20260417080648_0130_V.JPG",
+    "DJI_20260417080648_0131_V.JPG",
+    "DJI_20260417080649_0132_V.JPG",
+    "DJI_20260417080650_0133_V.JPG",
+    "DJI_20260417080650_0134_V.JPG",
+    "DJI_20260417080651_0135_V.JPG",
+    "DJI_20260417080652_0136_V.JPG",
+    "DJI_20260417080652_0137_V.JPG",
+    "DJI_20260417080653_0138_V.JPG",
+    "DJI_20260417080654_0139_V.JPG",
+    "DJI_20260417080655_0140_V.JPG",
+    "DJI_20260417080655_0141_V.JPG",
+    "DJI_20260417080656_0142_V.JPG",
+    "DJI_20260417080722_0148_V.JPG",
+    "DJI_20260417080733_0149_V.JPG",
+    "DJI_20260417080745_0152_V.JPG",
+    "DJI_20260417090243_0005_V.JPG",
+    "DJI_20260417090244_0007_V.JPG",
+    "DJI_20260417090245_0008_V.JPG",
+    "DJI_20260417090249_0014_V.JPG",
+    "DJI_20260417090254_0021_V.JPG",
+    "DJI_20260417090255_0023_V.JPG",
+    "DJI_20260417090257_0026_V.JPG",
+    "DJI_20260417090307_0039_V.JPG",
+    "DJI_20260417090353_0105_V.JPG",
+    "DJI_20260417090412_0118_V.JPG",
+    "DJI_20260417090413_0119_V.JPG",
+    "DJI_20260417090413_0120_V.JPG",
+    "DJI_20260417090414_0121_V.JPG",
+    "DJI_20260417090415_0122_V.JPG",
+    "DJI_20260417090415_0123_V.JPG",
+    "DJI_20260417090416_0124_V.JPG",
+    "DJI_20260417090418_0126_V.JPG",
+    "DJI_20260417090418_0127_V.JPG",
+    "DJI_20260417090419_0128_V.JPG",
+    "DJI_20260417090420_0129_V.JPG",
+    "DJI_20260417090420_0130_V.JPG",
+    "DJI_20260417090421_0131_V.JPG",
+    "DJI_20260417090434_0150_V.JPG",
+    "DJI_20260417090435_0151_V.JPG",
+    "DJI_20260417090436_0152_V.JPG",
+    "DJI_20260417090436_0153_V.JPG",
+    "DJI_20260417090437_0154_V.JPG",
+    "DJI_20260417090438_0155_V.JPG",
+    "DJI_20260417090439_0156_V.JPG",
+    "DJI_20260417090447_0168_V.JPG",
+    "DJI_20260417090448_0169_V.JPG",
+    "DJI_20260417090448_0170_V.JPG",
+    "DJI_20260417090449_0171_V.JPG",
+    "DJI_20260417090450_0172_V.JPG",
+    "DJI_20260417090450_0173_V.JPG",
+    "DJI_20260417090451_0174_V.JPG",
+    "DJI_20260417090452_0175_V.JPG",
+    "DJI_20260417090453_0176_V.JPG",
+    "DJI_20260417090453_0177_V.JPG",
+    "DJI_20260417090454_0178_V.JPG",
+    "DJI_20260417090455_0179_V.JPG",
+    "DJI_20260417090455_0180_V.JPG",
+    "DJI_20260417090456_0181_V.JPG",
+    "DJI_20260417090601_0274_V.JPG",
+    "DJI_20260417090614_0292_V.JPG",
+    "DJI_20260417090615_0294_V.JPG",
+    "DJI_20260417090626_0309_V.JPG",
+    "DJI_20260417090626_0310_V.JPG",
+    "DJI_20260417090627_0311_V.JPG",
+    "DJI_20260417090628_0312_V.JPG",
+    "DJI_20260417090628_0313_V.JPG",
+    "DJI_20260417090629_0314_V.JPG",
+    "DJI_20260417090630_0315_V.JPG",
+    "DJI_20260417090631_0316_V.JPG",
+    "DJI_20260417090631_0317_V.JPG",
+    "DJI_20260417090632_0318_V.JPG",
+    "DJI_20260417090633_0319_V.JPG",
+    "DJI_20260417090633_0320_V.JPG",
+    "DJI_20260417090634_0321_V.JPG",
+    "DJI_20260417090635_0323_V.JPG",
+    "DJI_20260417090636_0324_V.JPG",
+    "DJI_20260417090637_0325_V.JPG",
+    "DJI_20260417090638_0326_V.JPG",
+    "DJI_20260417090638_0327_V.JPG",
+    "DJI_20260417090639_0328_V.JPG",
+    "DJI_20260417090640_0329_V.JPG",
+    "DJI_20260417090640_0330_V.JPG",
+    "DJI_20260417090641_0331_V.JPG",
+    "DJI_20260417090642_0332_V.JPG",
+    "DJI_20260417090643_0334_V.JPG",
+    "DJI_20260417090644_0335_V.JPG",
+    "DJI_20260417090645_0337_V.JPG",
+    "DJI_20260417090647_0339_V.JPG",
+    "DJI_20260417090647_0340_V.JPG",
+    "DJI_20260417090649_0342_V.JPG",
+    "DJI_20260417090649_0343_V.JPG",
+    "DJI_20260417090651_0345_V.JPG",
+    "DJI_20260417090652_0346_V.JPG",
+    "DJI_20260417090652_0347_V.JPG",
+    "DJI_20260417090653_0348_V.JPG",
+    "DJI_20260417090654_0350_V.JPG",
+    "DJI_20260417090656_0352_V.JPG",
+    "DJI_20260417090656_0353_V.JPG",
+    "DJI_20260417090658_0355_V.JPG",
+    "DJI_20260417090659_0356_V.JPG",
+    "DJI_20260417090659_0357_V.JPG",
+    "DJI_20260417090700_0358_V.JPG",
+    "DJI_20260417090701_0359_V.JPG",
+    "DJI_20260417090701_0360_V.JPG",
+    "DJI_20260417090702_0361_V.JPG",
+    "DJI_20260417090712_0375_V.JPG",
+    "DJI_20260417090713_0376_V.JPG",
+    "DJI_20260417090713_0377_V.JPG",
+    "DJI_20260417090714_0378_V.JPG",
+    "DJI_20260417090715_0379_V.JPG",
+    "DJI_20260417090715_0380_V.JPG",
+    "DJI_20260417090716_0381_V.JPG",
+    "DJI_20260417090717_0382_V.JPG",
+    "DJI_20260417090718_0384_V.JPG",
+    "DJI_20260417090724_0392_V.JPG",
+    "DJI_20260417090727_0397_V.JPG",
+    "DJI_20260417090736_0409_V.JPG",
+    "DJI_20260417090738_0413_V.JPG",
+    "DJI_20260417090745_0423_V.JPG",
+    "DJI_20260417090748_0426_V.JPG",
+    "DJI_20260417090748_0427_V.JPG",
+    "DJI_20260417090749_0428_V.JPG",
+    "DJI_20260417090750_0430_V.JPG",
+    "DJI_20260417090751_0431_V.JPG",
+    "DJI_20260417090752_0432_V.JPG",
+    "DJI_20260417090752_0433_V.JPG",
+    "DJI_20260417090753_0434_V.JPG",
+    "DJI_20260417090754_0435_V.JPG",
+    "DJI_20260417090755_0436_V.JPG",
+    "DJI_20260417090755_0437_V.JPG",
+    "DJI_20260417090756_0438_V.JPG",
+    "DJI_20260417090757_0439_V.JPG",
+    "DJI_20260417090757_0440_V.JPG",
+    "DJI_20260417090758_0441_V.JPG",
+    "DJI_20260417090759_0442_V.JPG",
+    "DJI_20260417090759_0443_V.JPG",
+    "DJI_20260417090800_0444_V.JPG",
+    "DJI_20260417090801_0445_V.JPG",
+    "DJI_20260417090802_0447_V.JPG",
+    "DJI_20260417090803_0448_V.JPG",
+    "DJI_20260417090804_0450_V.JPG",
+    "DJI_20260417090805_0451_V.JPG",
+    "DJI_20260417090806_0452_V.JPG",
+    "DJI_20260417090806_0453_V.JPG",
+    "DJI_20260417090807_0454_V.JPG",
+    "DJI_20260417090808_0455_V.JPG",
+    "DJI_20260417090809_0456_V.JPG",
+    "DJI_20260417090809_0457_V.JPG",
+    "DJI_20260417090810_0458_V.JPG",
+    "DJI_20260417090811_0459_V.JPG",
+    "DJI_20260417090811_0460_V.JPG",
+    "DJI_20260417090812_0461_V.JPG",
+    "DJI_20260417090813_0462_V.JPG",
+    "DJI_20260417090813_0463_V.JPG",
+    "DJI_20260417090814_0464_V.JPG",
+    "DJI_20260417090815_0465_V.JPG",
+    "DJI_20260417090816_0466_V.JPG",
+    "DJI_20260417090817_0468_V.JPG",
+    "DJI_20260417090818_0469_V.JPG",
+    "DJI_20260417090818_0470_V.JPG",
+    "DJI_20260417090819_0471_V.JPG",
+    "DJI_20260417090820_0473_V.JPG",
+    "DJI_20260417090821_0474_V.JPG",
+    "DJI_20260417090822_0475_V.JPG",
+    "DJI_20260417090823_0476_V.JPG",
+    "DJI_20260417090823_0477_V.JPG",
+    "DJI_20260417090824_0478_V.JPG",
+    "DJI_20260417090825_0479_V.JPG",
+    "DJI_20260417090825_0480_V.JPG",
+    "DJI_20260417090826_0481_V.JPG",
+    "DJI_20260417090827_0482_V.JPG",
+    "DJI_20260417090827_0483_V.JPG",
+    "DJI_20260417090828_0484_V.JPG",
+    "DJI_20260417090829_0485_V.JPG",
+    "DJI_20260417090830_0486_V.JPG",
+    "DJI_20260417090830_0487_V.JPG",
+    "DJI_20260417090831_0488_V.JPG",
+    "DJI_20260417090832_0489_V.JPG",
+    "DJI_20260417090832_0490_V.JPG",
+    "DJI_20260417090833_0491_V.JPG",
+    "DJI_20260417090834_0492_V.JPG",
+    "DJI_20260417090834_0493_V.JPG",
+    "DJI_20260417090835_0494_V.JPG",
+    "DJI_20260417090838_0498_V.JPG",
+    "DJI_20260417090839_0499_V.JPG",
+    "DJI_20260417090840_0501_V.JPG",
+    "DJI_20260417090841_0502_V.JPG",
+    "DJI_20260417090841_0503_V.JPG",
+    "DJI_20260417090842_0504_V.JPG",
+    "DJI_20260417090843_0505_V.JPG",
+    "DJI_20260417090853_0519_V.JPG",
+    "DJI_20260417090853_0520_V.JPG",
+    "DJI_20260417090854_0521_V.JPG",
+    "DJI_20260417090855_0522_V.JPG",
+    "DJI_20260417090855_0523_V.JPG",
+    "DJI_20260417090856_0524_V.JPG",
+    "DJI_20260417090857_0525_V.JPG",
+    "DJI_20260417090908_0526_V.JPG",
+    "DJI_20260417090910_0528_V.JPG",
+    "DJI_20260417090910_0529_V.JPG",
+    "DJI_20260417090911_0530_V.JPG",
+    "DJI_20260417090912_0532_V.JPG",
+    "DJI_20260417090913_0533_V.JPG",
+    "DJI_20260417090914_0534_V.JPG",
+    "DJI_20260417090914_0535_V.JPG",
+    "DJI_20260417090915_0536_V.JPG",
+    "DJI_20260417090916_0537_V.JPG",
+    "DJI_20260417090918_0540_V.JPG",
+    "DJI_20260417090919_0541_V.JPG",
+    "DJI_20260417090919_0542_V.JPG",
+    "DJI_20260417090920_0543_V.JPG",
+    "DJI_20260417090921_0544_V.JPG",
+    "DJI_20260417090928_0555_V.JPG",
+    "DJI_20260417090929_0556_V.JPG",
+    "DJI_20260417090930_0557_V.JPG",
+    "DJI_20260417090931_0559_V.JPG",
+    "DJI_20260417090934_0563_V.JPG",
+    "DJI_20260417090936_0566_V.JPG",
+    "DJI_20260417090938_0569_V.JPG",
+    "DJI_20260417090939_0570_V.JPG",
+    "DJI_20260417090941_0573_V.JPG",
+    "DJI_20260417090943_0576_V.JPG",
+    "DJI_20260417091002_0603_V.JPG",
+    "DJI_20260417091031_0644_V.JPG",
+    "DJI_20260417091031_0645_V.JPG",
+    "DJI_20260417091032_0646_V.JPG",
+    "DJI_20260417091033_0647_V.JPG",
+    "DJI_20260417091034_0648_V.JPG",
+    "DJI_20260417091034_0649_V.JPG",
+    "DJI_20260417091036_0652_V.JPG",
+    "DJI_20260417091037_0653_V.JPG",
+    "DJI_20260417091038_0654_V.JPG",
+    "DJI_20260417091038_0655_V.JPG",
+    "DJI_20260417091039_0656_V.JPG",
+    "DJI_20260417091040_0657_V.JPG",
+    "DJI_20260417091042_0660_V.JPG",
+    "DJI_20260417091043_0661_V.JPG",
+    "DJI_20260417091043_0662_V.JPG",
+    "DJI_20260417091044_0663_V.JPG",
+    "DJI_20260417091045_0664_V.JPG",
+    "DJI_20260417091045_0665_V.JPG",
+    "DJI_20260417091046_0666_V.JPG",
+    "DJI_20260417091047_0667_V.JPG",
+    "DJI_20260417091048_0668_V.JPG",
+    "DJI_20260417091048_0669_V.JPG",
+    "DJI_20260417091049_0670_V.JPG",
+    "DJI_20260417091050_0671_V.JPG",
+    "DJI_20260417091050_0672_V.JPG",
+    "DJI_20260417091051_0673_V.JPG",
+    "DJI_20260417091052_0674_V.JPG",
+    "DJI_20260417091052_0675_V.JPG",
+    "DJI_20260417091053_0676_V.JPG",
+    "DJI_20260417091054_0677_V.JPG",
+    "DJI_20260417091055_0678_V.JPG",
+    "DJI_20260417091055_0679_V.JPG",
+    "DJI_20260417091056_0680_V.JPG",
+    "DJI_20260417091057_0681_V.JPG",
+    "DJI_20260417091057_0682_V.JPG",
+    "DJI_20260417091058_0683_V.JPG",
+    "DJI_20260417091059_0684_V.JPG",
+    "DJI_20260417091059_0685_V.JPG",
+    "DJI_20260417091100_0686_V.JPG",
+    "DJI_20260417091101_0687_V.JPG",
+    "DJI_20260417091102_0688_V.JPG",
+    "DJI_20260417091102_0689_V.JPG",
+    "DJI_20260417091103_0690_V.JPG",
+    "DJI_20260417091104_0691_V.JPG",
+    "DJI_20260417091104_0692_V.JPG",
+    "DJI_20260417091106_0694_V.JPG",
+    "DJI_20260417091106_0695_V.JPG",
+    "DJI_20260417091109_0698_V.JPG",
+    "DJI_20260417091109_0699_V.JPG",
+    "DJI_20260417091110_0700_V.JPG",
+    "DJI_20260417091229_0813_V.JPG",
+    "DJI_20260417091230_0814_V.JPG",
+    "DJI_20260417091231_0815_V.JPG",
+    "DJI_20260417091231_0816_V.JPG",
+    "DJI_20260417091232_0817_V.JPG",
+    "DJI_20260417091233_0818_V.JPG",
+    "DJI_20260417091233_0819_V.JPG",
+    "DJI_20260417091234_0820_V.JPG",
+    "DJI_20260417091235_0821_V.JPG",
+    "DJI_20260417091454_0950_V.JPG",
+    "DJI_20260417091506_0967_V.JPG"
+  ],
+  "fallback_color": {
+    "SJ-23_north_04": {
+      "count": 11,
+      "donor_group": "SJ-23_north_04",
+      "homologous_donor": false
+    },
+    "SJ-23_south_01": {
+      "count": 19,
+      "donor_group": "SJ-23_south_01",
+      "homologous_donor": false
+    },
+    "SJ-23_south_02": {
+      "count": 1,
+      "donor_group": "SJ-23_south_02",
+      "homologous_donor": false
+    },
+    "SJ-24_south_00": {
+      "count": 2,
+      "donor_group": "SJ-24_south_00",
+      "homologous_donor": false
+    },
+    "SJ-25_north_03": {
+      "count": 5,
+      "donor_group": "SJ-25_north_03",
+      "homologous_donor": false
+    },
+    "SJ-25_south_04": {
+      "count": 28,
+      "donor_group": "SJ-25_south_04",
+      "homologous_donor": false
+    },
+    "SJ-26_north_06": {
+      "count": 49,
+      "donor_group": "SJ-26_north_06",
+      "homologous_donor": false
+    },
+    "SJ-26_north_07": {
+      "count": 34,
+      "donor_group": "SJ-26_north_07",
+      "homologous_donor": false
+    },
+    "SJ-26_south_06": {
+      "count": 24,
+      "donor_group": "SJ-26_south_06",
+      "homologous_donor": false
+    },
+    "SJ-26_south_07": {
+      "count": 78,
+      "donor_group": "SJ-26_south_07",
+      "homologous_donor": false
+    },
+    "SJ-28_north_02": {
+      "count": 3,
+      "donor_group": "SJ-28_north_02",
+      "homologous_donor": false
+    },
+    "SJ-28_south_05": {
+      "count": 50,
+      "donor_group": "SJ-28_south_05",
+      "homologous_donor": false
+    },
+    "SJ-30_east_12": {
+      "count": 23,
+      "donor_group": "SJ-30_east_12",
+      "homologous_donor": false
+    },
+    "SJ-30_east_18": {
+      "count": 21,
+      "donor_group": "SJ-30_east_18",
+      "homologous_donor": false
+    },
+    "SJ-30_east_23": {
+      "count": 11,
+      "donor_group": "SJ-30_east_23",
+      "homologous_donor": false
+    },
+    "SJ-30_east_25": {
+      "count": 17,
+      "donor_group": "SJ-30_east_25",
+      "homologous_donor": false
+    },
+    "SJ-31_east_05": {
+      "count": 35,
+      "donor_group": "SJ-31_east_05",
+      "homologous_donor": false
+    },
+    "SJ-31_east_06": {
+      "count": 14,
+      "donor_group": "SJ-31_east_06",
+      "homologous_donor": false
+    },
+    "SJ-31_east_07": {
+      "count": 29,
+      "donor_group": "SJ-31_east_07",
+      "homologous_donor": false
+    },
+    "SJ-31_east_08": {
+      "count": 17,
+      "donor_group": "SJ-31_east_08",
+      "homologous_donor": false
+    },
+    "SJ-31_east_09": {
+      "count": 11,
+      "donor_group": "SJ-31_east_09",
+      "homologous_donor": false
+    },
+    "SJ-31_east_10": {
+      "count": 15,
+      "donor_group": "SJ-31_east_10",
+      "homologous_donor": false
+    },
+    "SJ-31_east_11": {
+      "count": 14,
+      "donor_group": "SJ-31_east_11",
+      "homologous_donor": false
+    },
+    "SJ-31_east_13": {
+      "count": 28,
+      "donor_group": "SJ-31_east_13",
+      "homologous_donor": false
+    },
+    "SJ-31_east_14": {
+      "count": 27,
+      "donor_group": "SJ-31_east_14",
+      "homologous_donor": false
+    },
+    "SJ-31_east_15": {
+      "count": 8,
+      "donor_group": "SJ-31_east_15",
+      "homologous_donor": false
+    },
+    "SJ-31_east_16": {
+      "count": 19,
+      "donor_group": "SJ-31_east_16",
+      "homologous_donor": false
+    },
+    "SJ-31_east_17": {
+      "count": 37,
+      "donor_group": "SJ-31_east_17",
+      "homologous_donor": false
+    },
+    "SJ-31_east_19": {
+      "count": 36,
+      "donor_group": "SJ-31_east_19",
+      "homologous_donor": false
+    },
+    "SJ-31_east_20": {
+      "count": 16,
+      "donor_group": "SJ-31_east_20",
+      "homologous_donor": false
+    },
+    "SJ-31_east_22": {
+      "count": 26,
+      "donor_group": "SJ-31_east_22",
+      "homologous_donor": false
+    },
+    "SJ-31_east_24": {
+      "count": 54,
+      "donor_group": "SJ-31_east_24",
+      "homologous_donor": false
+    },
+    "SJ-31_north_11": {
+      "count": 13,
+      "donor_group": "SJ-31_north_11",
+      "homologous_donor": false
+    },
+    "SJ-31_north_15": {
+      "count": 22,
+      "donor_group": "SJ-31_north_15",
+      "homologous_donor": false
+    },
+    "SJ-31_north_18": {
+      "count": 20,
+      "donor_group": "SJ-31_north_18",
+      "homologous_donor": false
+    },
+    "SJ-31_south_10": {
+      "count": 19,
+      "donor_group": "SJ-31_south_10",
+      "homologous_donor": false
+    },
+    "SJ-31_south_13": {
+      "count": 25,
+      "donor_group": "SJ-31_south_13",
+      "homologous_donor": false
+    },
+    "SJ-31_south_14": {
+      "count": 12,
+      "donor_group": "SJ-31_south_14",
+      "homologous_donor": false
+    },
+    "SJ-32_east_21": {
+      "count": 1643,
+      "donor_group": "SJ-32_east_21",
+      "homologous_donor": false
+    },
+    "SJ-32_east_26": {
+      "count": 70,
+      "donor_group": "SJ-32_east_26",
+      "homologous_donor": false
+    },
+    "SJ-33_north_08": {
+      "count": 7,
+      "donor_group": "SJ-33_north_08",
+      "homologous_donor": false
+    },
+    "SJ-33_north_09": {
+      "count": 9,
+      "donor_group": "SJ-33_north_09",
+      "homologous_donor": false
+    },
+    "SJ-33_north_10": {
+      "count": 20,
+      "donor_group": "SJ-33_north_10",
+      "homologous_donor": false
+    },
+    "SJ-33_north_12": {
+      "count": 7,
+      "donor_group": "SJ-33_north_12",
+      "homologous_donor": false
+    },
+    "SJ-33_south_08": {
+      "count": 11,
+      "donor_group": "SJ-33_south_08",
+      "homologous_donor": false
+    },
+    "SJ-33_south_09": {
+      "count": 43,
+      "donor_group": "SJ-33_south_09",
+      "homologous_donor": false
+    },
+    "SJ-33_south_11": {
+      "count": 10,
+      "donor_group": "SJ-33_south_11",
+      "homologous_donor": false
+    },
+    "SJ-33_south_12": {
+      "count": 31,
+      "donor_group": "SJ-33_south_12",
+      "homologous_donor": false
+    },
+    "SJ-34_north_13": {
+      "count": 5,
+      "donor_group": "SJ-34_north_13",
+      "homologous_donor": false
+    },
+    "SJ-34_north_16": {
+      "count": 3,
+      "donor_group": "SJ-34_north_16",
+      "homologous_donor": false
+    },
+    "SJ-34_north_17": {
+      "count": 1,
+      "donor_group": "SJ-34_north_17",
+      "homologous_donor": false
+    },
+    "SJ-34_north_19": {
+      "count": 1,
+      "donor_group": "SJ-34_north_19",
+      "homologous_donor": false
+    },
+    "SJ-34_north_20": {
+      "count": 4,
+      "donor_group": "SJ-34_north_20",
+      "homologous_donor": false
+    },
+    "SJ-34_north_22": {
+      "count": 4,
+      "donor_group": "SJ-34_north_22",
+      "homologous_donor": false
+    },
+    "SJ-34_north_24": {
+      "count": 3,
+      "donor_group": "SJ-34_north_24",
+      "homologous_donor": false
+    },
+    "SJ-34_north_25": {
+      "count": 1,
+      "donor_group": "SJ-34_north_25",
+      "homologous_donor": false
+    },
+    "SJ-34_south_15": {
+      "count": 11,
+      "donor_group": "SJ-34_south_15",
+      "homologous_donor": false
+    },
+    "SJ-34_south_16": {
+      "count": 3,
+      "donor_group": "SJ-34_south_16",
+      "homologous_donor": false
+    },
+    "SJ-34_south_17": {
+      "count": 7,
+      "donor_group": "SJ-34_south_17",
+      "homologous_donor": false
+    },
+    "SJ-34_south_18": {
+      "count": 2,
+      "donor_group": "SJ-34_south_18",
+      "homologous_donor": false
+    },
+    "SJ-34_south_19": {
+      "count": 2,
+      "donor_group": "SJ-34_south_19",
+      "homologous_donor": false
+    },
+    "SJ-34_south_20": {
+      "count": 7,
+      "donor_group": "SJ-34_south_20",
+      "homologous_donor": false
+    },
+    "SJ-34_south_21": {
+      "count": 6,
+      "donor_group": "SJ-34_south_21",
+      "homologous_donor": false
+    },
+    "SJ-34_south_22": {
+      "count": 12,
+      "donor_group": "SJ-34_south_22",
+      "homologous_donor": false
+    },
+    "SJ-34_south_23": {
+      "count": 12,
+      "donor_group": "SJ-34_south_23",
+      "homologous_donor": false
+    },
+    "SJ-34_south_24": {
+      "count": 7,
+      "donor_group": "SJ-34_south_24",
+      "homologous_donor": false
+    },
+    "SJ-34_south_25": {
+      "count": 5,
+      "donor_group": "SJ-34_south_25",
+      "homologous_donor": false
+    },
+    "SJ-34_south_26": {
+      "count": 4,
+      "donor_group": "SJ-34_south_26",
+      "homologous_donor": false
+    },
+    "SJ-35_north_27": {
+      "count": 31,
+      "donor_group": "SJ-35_north_27",
+      "homologous_donor": false
+    },
+    "SJ-35_north_28": {
+      "count": 14,
+      "donor_group": "SJ-35_north_28",
+      "homologous_donor": false
+    },
+    "SJ-35_south_27": {
+      "count": 29,
+      "donor_group": "SJ-35_south_27",
+      "homologous_donor": false
+    },
+    "SJ-35_south_29": {
+      "count": 5,
+      "donor_group": "SJ-35_south_29",
+      "homologous_donor": false
+    },
+    "SJ-39_north_05": {
+      "count": 4,
+      "donor_group": "SJ-39_north_05",
+      "homologous_donor": false
+    },
+    "SJ-39_south_03": {
+      "count": 2,
+      "donor_group": "SJ-39_south_03",
+      "homologous_donor": false
+    },
+    "col_baoxia_e11_04": {
+      "count": 14,
+      "donor_group": "col_baoxia_e11_04",
+      "homologous_donor": false
+    },
+    "col_baoxia_e12_06": {
+      "count": 3,
+      "donor_group": "col_baoxia_e12_06",
+      "homologous_donor": false
+    },
+    "col_front_north_05": {
+      "count": 1,
+      "donor_group": "col_front_north_05",
+      "homologous_donor": false
+    },
+    "col_front_north_06": {
+      "count": 4,
+      "donor_group": "col_front_north_06",
+      "homologous_donor": false
+    },
+    "col_front_south_02": {
+      "count": 2,
+      "donor_group": "col_front_south_02",
+      "homologous_donor": false
+    },
+    "col_front_south_04": {
+      "count": 1,
+      "donor_group": "col_front_south_04",
+      "homologous_donor": false
+    },
+    "col_west_QZ11": {
+      "count": 6,
+      "donor_group": "col_west_QZ11",
+      "homologous_donor": false
+    }
+  },
+  "exterior_candidate_views": 869,
+  "sampling_gap_note": "Median nearest-neighbor spacing is measured after exterior visibility filtering. The total point budget governs sampling density.",
+  "input_points": 752038,
+  "removed_points": 40851,
+  "retained_source_points": 711187,
+  "cad_points": 471000,
+  "fused_points": 1182187,
+  "distance_band_m": 0.07,
+  "removed_distance_quantiles_m": [
+    2.699732564170887e-07,
+    0.008650921136108124,
+    0.02207628085680021,
+    0.04096203208491764,
+    0.06999990091356656
+  ],
+  "directly_colored_points": 468060,
+  "observation_counts": {
+    "radial_removed_observations": 203634,
+    "training_cropped_observations": 137466,
+    "pinhole_resolution_px": [
+      2640,
+      1978
+    ],
+    "pinhole_inverse_max_px": 1.0913936421275139e-11
+  },
+  "distinct_rgb_views_histogram": {
+    "5": 417782,
+    "3": 11037,
+    "1": 13748,
+    "2": 15310,
+    "4": 10183,
+    "0": 2940
+  },
+  "original_cameras_preserved": true,
+  "cadastral_transform": "identity",
+  "source_normals": "unavailable, recorded as (0,0,0)",
+  "sources": {
+    "dougong": {
+      "count": 280000,
+      "median_nearest_neighbor_mm": 9.859051733120749,
+      "visible_mesh_face_area_m2": 192.45795277166027,
+      "equivalent_area_spacing_mm": 26.21735744363566,
+      "photo_color_rate": 0.9907178571428571,
+      "requested_nominal_spacing_mm": [
+        4,
+        5
+      ],
+      "achieved_requested_spacing": false
+    },
+    "columns": {
+      "count": 115000,
+      "median_nearest_neighbor_mm": 19.27088762489639,
+      "visible_mesh_face_area_m2": 197.12686336962992,
+      "equivalent_area_spacing_mm": 41.402254020726716,
+      "photo_color_rate": 0.9997304347826087,
+      "requested_nominal_spacing_mm": [
+        10,
+        12
+      ],
+      "achieved_requested_spacing": false
+    },
+    "openings": {
+      "count": 76000,
+      "median_nearest_neighbor_mm": 34.39721386878012,
+      "visible_mesh_face_area_m2": 470.3838196649547,
+      "equivalent_area_spacing_mm": 78.67185510120625,
+      "photo_color_rate": 0.9959210526315789,
+      "requested_nominal_spacing_mm": [
+        6,
+        8
+      ],
+      "achieved_requested_spacing": false
+    }
+  },
+  "raw_photo_color_rate": 0.9937579617834394,
+  "validation": {
+    "images": 1110,
+    "radial_tracked_observations": 3917500,
+    "pinhole_tracked_observations": 3780034,
+    "removed_observations_reset": 203634,
+    "pinhole_outside_crop_reset": 137466,
+    "dangling_references": 0,
+    "tracks_round_trip": true,
+    "rigs_frames_preserved": true,
+    "nonfinite_values": 0,
+    "retained_records_identical": 711187,
+    "consecutive_cad_ids": [
+      848905,
+      1319904
+    ],
+    "display_ply_roundtrip": true,
+    "training_ply_roundtrip": true,
+    "diagnostic_pngs_verified": 3,
+    "protected_sha256_paths_checked": 2929,
+    "existing_unit_tests_passed": 19,
+    "independent_nearest_triangle_reference_checks": 303,
+    "source_integrity_manifest": "source_integrity.sha256",
+    "radial_input_cameras_sha256": "dee814464f57ac9af0d704c19084ffdc1969c5b69074b8adb02aef41160c599e"
+  },
+  "mixgs_smoke_test": {
+    "source_checkout": "/home/ctq/work/MixGS",
+    "actual_mixgs_dataset_loader_passed": true,
+    "actual_mixgs_cuda_gaussian_initialization_passed": true,
+    "initialized_gaussians": 1182187,
+    "read_cameras": 1110,
+    "radial_binary_read_by_mixgs_colmap_reader": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "visual_reprojection": [
+    {
+      "case": "抱厦东 17／19 · 昂嘴与檐梁",
+      "image": "DJI_20260417090449_0171_V.JPG",
+      "cam_id": 1095,
+      "reprojected_visible_cad_points": 4497
+    },
+    {
+      "case": "抱厦东南角 · 梁端与柱头",
+      "image": "DJI_20260417090839_0499_V.JPG",
+      "cam_id": 875,
+      "reprojected_visible_cad_points": 2234
+    },
+    {
+      "case": "前殿东北角 · 梁柱交接",
+      "image": "DJI_20260417090626_0309_V.JPG",
+      "cam_id": 1010,
+      "reprojected_visible_cad_points": 1118
+    },
+    {
+      "case": "南披水 · 接墙与木撑",
+      "image": "DJI_20260417090834_0492_V.JPG",
+      "cam_id": 873,
+      "reprojected_visible_cad_points": 542
+    }
+  ],
+  "deliverables": {
+    "display": "facade_fused_colored.ply",
+    "unchanged_radial_colmap_root": "colmap_fused_enu",
+    "mixgs_and_standard_3dgs_source_path_absolute": "/home/ctq/下载/work/stage3_refinement/experiments/pointcloud_fusion_enu/mixgs_pinhole_enu",
+    "training_camera": "SIMPLE_PINHOLE (2640 x 1978); same ENU poses and 3D point IDs, 2D observations remapped to the valid undistorted crop",
+    "training_point_mask": "mixgs_pinhole_enu/cad_point_mask.npy",
+    "raw_radial_point_mask": "colmap_fused_enu/cad_point_mask.npy"
+  }
+}

@@ -1,0 +1,227 @@
+SJ-21_east_03 CAD 1.927 surveyed 1.844 previous 1.823 Δ +2.2 cm
+SJ-21_east_04 CAD 1.927 surveyed 1.826 previous 1.935 Δ -10.9 cm
+SJ-23_north_01 CAD 4.377 surveyed 4.492 previous 4.545 Δ -5.3 cm
+SJ-23_north_04 CAD 4.377 surveyed 4.456 previous 4.507 Δ -5.2 cm
+SJ-23_south_01 CAD 15.303 surveyed 15.229 previous 15.278 Δ -4.9 cm
+SJ-23_south_02 CAD 15.303 surveyed 15.194 previous 15.228 Δ -3.4 cm
+SJ-24_north_00 CAD 4.377 surveyed 4.464 previous 4.504 Δ -4.0 cm
+SJ-24_south_00 CAD 15.303 surveyed 15.211 previous 15.237 Δ -2.6 cm
+SJ-25_north_03 CAD 4.377 surveyed 4.445 previous 4.544 Δ -9.8 cm
+SJ-25_south_04 CAD 15.303 surveyed 15.241 previous 15.299 Δ -5.8 cm
+SJ-26_north_06 CAD 4.377 surveyed 4.367 previous 4.434 Δ -6.6 cm
+SJ-26_north_07 CAD 4.377 surveyed 4.410 previous 4.472 Δ -6.1 cm
+SJ-26_south_06 CAD 15.303 surveyed 15.251 previous 15.304 Δ -5.3 cm
+SJ-26_south_07 CAD 15.303 surveyed 15.324 previous 15.352 Δ -2.8 cm
+SJ-28_north_02 CAD 4.377 surveyed 4.404 previous 4.472 Δ -6.9 cm
+SJ-28_south_05 CAD 15.303 surveyed 15.283 previous 15.337 Δ -5.4 cm
+SJ-39_north_05 CAD 4.377 surveyed 4.501 previous 4.564 Δ -6.3 cm
+SJ-39_south_03 CAD 15.303 surveyed 15.218 previous 15.525 Δ -30.7 cm
+SJ-21_east_03 in-wall cm [0.05, 8.34] views 4 2
+SJ-21_east_04 in-wall cm [-0.74, 0.46] views 4 1
+SJ-23_north_01 in-wall cm [4.75, 6.59] views 4 2
+SJ-23_north_04 in-wall cm [-2.81, 3.73] views 4 2
+SJ-23_south_01 in-wall cm [-0.43, 6.54] views 4 2
+SJ-23_south_02 in-wall cm [5.94, -3.08] views 4 2
+SJ-24_north_00 in-wall cm [0.0, 0.0] views 4 2
+SJ-24_south_00 in-wall cm [1.57, -0.49] views 4 2
+SJ-25_north_03 in-wall cm [0.0, 0.0] views 4 2
+SJ-25_south_04 in-wall cm [0.92, -0.11] views 4 2
+SJ-26_north_06 in-wall cm [-4.5, 13.5] views 4 2
+SJ-26_north_07 in-wall cm [-0.97, 1.07] views 4 2
+SJ-26_south_06 in-wall cm [1.28, 1.57] views 4 2
+SJ-26_south_07 in-wall cm [0.78, 4.74] views 4 2
+SJ-28_north_02 in-wall cm [0.0, 0.0] views 3 2
+SJ-28_south_05 in-wall cm [-6.55, 12.09] views 4 2
+SJ-39_north_05 in-wall cm [-7.12, 14.9] views 4 2
+SJ-39_south_03 in-wall cm [-3.34, 5.03] views 4 2
+[openings 1/18] SJ-21_east_03
+[openings 2/18] SJ-21_east_04
+[openings 3/18] SJ-23_north_01
+[openings 4/18] SJ-23_north_04
+[openings 5/18] SJ-23_south_01
+[openings 6/18] SJ-23_south_02
+[openings 7/18] SJ-24_north_00
+[openings 8/18] SJ-24_south_00
+[openings 9/18] SJ-25_north_03
+[openings 10/18] SJ-25_south_04
+[openings 11/18] SJ-26_north_06
+[openings 12/18] SJ-26_north_07
+[openings 13/18] SJ-26_south_06
+[openings 14/18] SJ-26_south_07
+[openings 15/18] SJ-28_north_02
+[openings 16/18] SJ-28_south_05
+[openings 17/18] SJ-39_north_05
+[openings 18/18] SJ-39_south_03
+[dougong 1/63] SJ-30_east_12
+[dougong 2/63] SJ-30_east_18
+[dougong 3/63] SJ-30_east_23
+[dougong 4/63] SJ-30_east_25
+[dougong 5/63] SJ-31_east_05
+[dougong 6/63] SJ-31_east_06
+[dougong 7/63] SJ-31_east_07
+[dougong 8/63] SJ-31_east_08
+[dougong 9/63] SJ-31_east_09
+[dougong 10/63] SJ-31_east_10
+[dougong 11/63] SJ-31_east_11
+[dougong 12/63] SJ-31_east_13
+[dougong 13/63] SJ-31_east_14
+[dougong 14/63] SJ-31_east_15
+[dougong 15/63] SJ-31_east_16
+[dougong 16/63] SJ-31_east_17
+[dougong 17/63] SJ-31_east_19
+[dougong 18/63] SJ-31_east_20
+[dougong 19/63] SJ-31_east_22
+[dougong 20/63] SJ-31_east_24
+[dougong 21/63] SJ-31_north_11
+[dougong 22/63] SJ-31_north_15
+[dougong 23/63] SJ-31_north_18
+[dougong 24/63] SJ-31_south_10
+[dougong 25/63] SJ-31_south_13
+[dougong 26/63] SJ-31_south_14
+[dougong 27/63] SJ-32_east_21
+[dougong 28/63] SJ-32_east_26
+[dougong 29/63] SJ-33_north_08
+[dougong 30/63] SJ-33_north_09
+[dougong 31/63] SJ-33_north_10
+[dougong 32/63] SJ-33_north_12
+[dougong 33/63] SJ-33_south_08
+[dougong 34/63] SJ-33_south_09
+[dougong 35/63] SJ-33_south_11
+[dougong 36/63] SJ-33_south_12
+[dougong 37/63] SJ-34_north_13
+[dougong 38/63] SJ-34_north_14
+[dougong 39/63] SJ-34_north_16
+[dougong 40/63] SJ-34_north_17
+[dougong 41/63] SJ-34_north_19
+[openings 1/18] SJ-21_east_03
+[openings 2/18] SJ-21_east_04
+[openings 3/18] SJ-23_north_01
+[openings 4/18] SJ-23_north_04
+[openings 5/18] SJ-23_south_01
+[openings 6/18] SJ-23_south_02
+[openings 7/18] SJ-24_north_00
+[openings 8/18] SJ-24_south_00
+[openings 9/18] SJ-25_north_03
+[openings 10/18] SJ-25_south_04
+[openings 11/18] SJ-26_north_06
+[openings 12/18] SJ-26_north_07
+[openings 13/18] SJ-26_south_06
+[openings 14/18] SJ-26_south_07
+[openings 15/18] SJ-28_north_02
+[openings 16/18] SJ-28_south_05
+[openings 17/18] SJ-39_north_05
+[openings 18/18] SJ-39_south_03
+[dougong 1/63] SJ-30_east_12
+[dougong 2/63] SJ-30_east_18
+[dougong 3/63] SJ-30_east_23
+[dougong 4/63] SJ-30_east_25
+[dougong 5/63] SJ-31_east_05
+[dougong 6/63] SJ-31_east_06
+[dougong 7/63] SJ-31_east_07
+[dougong 8/63] SJ-31_east_08
+[dougong 9/63] SJ-31_east_09
+[dougong 10/63] SJ-31_east_10
+[dougong 11/63] SJ-31_east_11
+[dougong 12/63] SJ-31_east_13
+[dougong 13/63] SJ-31_east_14
+[dougong 14/63] SJ-31_east_15
+[dougong 15/63] SJ-31_east_16
+[dougong 16/63] SJ-31_east_17
+[dougong 17/63] SJ-31_east_19
+[dougong 18/63] SJ-31_east_20
+[dougong 19/63] SJ-31_east_22
+[dougong 20/63] SJ-31_east_24
+[dougong 21/63] SJ-31_north_11
+[dougong 22/63] SJ-31_north_15
+[dougong 23/63] SJ-31_north_18
+[dougong 24/63] SJ-31_south_10
+[dougong 25/63] SJ-31_south_13
+[dougong 26/63] SJ-31_south_14
+[dougong 27/63] SJ-32_east_21
+[dougong 28/63] SJ-32_east_26
+[dougong 29/63] SJ-33_north_08
+[dougong 30/63] SJ-33_north_09
+[dougong 31/63] SJ-33_north_10
+[dougong 32/63] SJ-33_north_12
+[dougong 33/63] SJ-33_south_08
+[dougong 34/63] SJ-33_south_09
+[dougong 35/63] SJ-33_south_11
+[dougong 36/63] SJ-33_south_12
+[dougong 37/63] SJ-34_north_13
+[dougong 38/63] SJ-34_north_14
+[dougong 39/63] SJ-34_north_16
+[dougong 40/63] SJ-34_north_17
+[dougong 41/63] SJ-34_north_19
+[dougong 42/63] SJ-34_north_20
+[dougong 43/63] SJ-34_north_21
+[dougong 44/63] SJ-34_north_22
+[dougong 45/63] SJ-34_north_23
+[dougong 46/63] SJ-34_north_24
+[dougong 47/63] SJ-34_north_25
+[dougong 48/63] SJ-34_south_15
+[dougong 49/63] SJ-34_south_16
+[dougong 50/63] SJ-34_south_17
+[dougong 51/63] SJ-34_south_18
+[dougong 52/63] SJ-34_south_19
+[dougong 53/63] SJ-34_south_20
+[dougong 54/63] SJ-34_south_21
+[dougong 55/63] SJ-34_south_22
+[dougong 56/63] SJ-34_south_23
+[dougong 57/63] SJ-34_south_24
+[dougong 58/63] SJ-34_south_25
+[dougong 59/63] SJ-34_south_26
+[dougong 60/63] SJ-35_north_27
+[dougong 61/63] SJ-35_north_28
+[dougong 62/63] SJ-35_south_27
+[dougong 63/63] SJ-35_south_29
+[square 1/23] col_north_QZ19
+[square 2/23] col_north_QZ20
+[square 3/23] col_north_QZ21
+[square 4/23] col_north_QZ22
+[square 5/23] col_north_QZ23
+[square 6/23] col_north_QZ24
+[square 7/23] col_north_QZ25
+[square 8/23] col_north_QZ26
+[square 9/23] col_north_QZ27
+[square 10/23] col_north_QZ28
+[square 11/23] col_south_QZ01
+[square 12/23] col_south_QZ02
+[square 13/23] col_south_QZ03
+[square 14/23] col_south_QZ04
+[square 15/23] col_south_QZ05
+[square 16/23] col_south_QZ06
+[square 17/23] col_south_QZ07
+[square 18/23] col_south_QZ08
+[square 19/23] col_south_QZ09
+[square 20/23] col_south_QZ10
+[square 21/23] col_west_QZ13
+[square 22/23] col_west_QZ14
+[square 23/23] col_west_QZ15
+[round 1/27] col_baoxia_e11_01
+[round 2/27] col_baoxia_e11_02
+[round 3/27] col_baoxia_e11_03
+[round 4/27] col_baoxia_e11_04
+[round 5/27] col_baoxia_e12_01
+[round 6/27] col_baoxia_e12_02
+[round 7/27] col_baoxia_e12_03
+[round 8/27] col_baoxia_e12_04
+[round 9/27] col_baoxia_e12_05
+[round 10/27] col_baoxia_e12_06
+[round 11/27] col_front_north_01
+[round 12/27] col_front_north_02
+[round 13/27] col_front_north_03
+[round 14/27] col_front_north_04
+[round 15/27] col_front_north_05
+[round 16/27] col_front_north_06
+[round 17/27] col_front_south_01
+[round 18/27] col_front_south_02
+[round 19/27] col_front_south_03
+[round 20/27] col_front_south_04
+[round 21/27] col_front_south_05
+[round 22/27] col_front_south_06
+[round 23/27] col_west_QZ11
+[round 24/27] col_west_QZ12
+[round 25/27] col_west_QZ16
+[round 26/27] col_west_QZ17
+[round 27/27] col_west_QZ18
+Verified 131 individual PNGs, three overviews, links, and both 131-group OBJs.

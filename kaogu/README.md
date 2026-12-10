@@ -6,6 +6,15 @@
 - [118.2 万点展示 PLY](stage3_refinement/experiments/pointcloud_fusion_enu/facade_fused_colored.ply) · [四视角渲染](stage3_refinement/experiments/pointcloud_fusion_enu/fusion_overview_renders.png) · [融合报告](stage3_refinement/experiments/pointcloud_fusion_enu/pointcloud_fusion_report.json)
 - [131 件立面本体 OBJ](stage3_refinement/experiments/facade_131_lineart_review/stage3_ba_facade_refined.obj) · [含上下文 OBJ](stage3_refinement/experiments/facade_131_lineart_review/stage3_ba_facade_with_ctx.obj) · [逐件总检索引](stage3_refinement/experiments/facade_131_lineart_review/index.html)
 
+## 早期建模与配准
+
+- [CAD 三维建模](cad_to_3d/) 包含线稿升维脚本、V4 先验、点云和核验图。[V4 输出](cad_to_3d/output_v4/)
+- [CAD 与 3DGS 配准](cad_pgsr_matching/) 包含礼拜殿表面点云、相机和预览帧，以及 5-DoF 局部配准和 TPS 的脚本、配准参数与对照图。求解从人工 CAD→ENU 初值起步。[配准输出](cad_pgsr_matching/output/)
+- [CAD 几何先验与 SfM 验证](cad_to_3d_paradigm/README_ZH.md) 包含场景配置、运行脚本、核验照片和带置信度的先验点云。[验证输出](cad_to_3d_paradigm/output/)
+- [立面模板匹配](cad_3view_demo/) 和 [Stage 2 剖面约束](stage2_assembly/section_constraints/) 保存了匹配脚本、模板对照、报告和剖面量读产物。已在数据附件里的 CAD 大样、立面图、模板及 Stage 2 固定基线可从下方的 01、02 号分包还原。[标定与构件建模流程图](docs/figures/calibration_component_modeling.pdf)
+
+历史脚本与数字配置保留原参数和路径。运行这批历史脚本前，把图纸和原始 SfM 路径指向 `cad_to_3d/data/`，把 3DGS 表面和样例相机路径指向 `cad_pgsr_matching/data/`，并设置本机输出目录。历史代码中命名为 `media_1796196734422_4e51a91f.ply` 的 SfM 输入对应归档的 `cad_to_3d/data/sparse_points_enu.ply`。
+
 ## 数据下载
 
 共 20 份分包、11,251 个数据与产物文件，压缩后约 8.30 GiB。每份分包可独立解压。[下载全部附件](https://github.com/abstractunm-jpg/research-result/releases/tag/kaogu-dataset-2026-12-10) · [分包 SHA-256](data/ARCHIVES.sha256) · [文件 SHA-256](data/FILES.sha256)

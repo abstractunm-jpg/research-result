@@ -1,0 +1,1748 @@
+{
+  "global_5dof_rtk": {
+    "pivot_x": 8.155,
+    "pivot_y": 0.0,
+    "tx": -30.65,
+    "ty": -6.22,
+    "tz": -0.9667968153953552,
+    "yaw": 1.45,
+    "scale": 1.0
+  },
+  "detected_facade_layers": {
+    "y_wall_s": -9.8,
+    "y_wall_n": 9.92,
+    "x_wall_w": -0.56,
+    "y_fen_s": -9.51,
+    "y_fen_n": 9.51,
+    "x_fen_w": -0.21000000000000008,
+    "y_col_rs": -10.88,
+    "y_col_rn": 10.84,
+    "y_col_fs": -10.84,
+    "y_col_fn": 10.96,
+    "x_col_w": -1.68,
+    "x_col_e": 40.84,
+    "rear_col_xs": [
+      0.1,
+      1.8,
+      3.6,
+      5.4,
+      7.3,
+      9.3,
+      11.2,
+      13.0,
+      14.8,
+      16.5
+    ],
+    "front_col_xs": [
+      19.8,
+      22.3,
+      24.9,
+      28.9,
+      31.4,
+      34.2
+    ],
+    "west_col_ys": [
+      -11.1,
+      -5.0,
+      -1.8,
+      1.4,
+      4.7,
+      8.1,
+      10.7
+    ]
+  },
+  "overall_raw_sfm": {
+    "retained_pts": 359626,
+    "raw_sfm_median_cm": 13.0,
+    "raw_sfm_p90_cm": 29.0,
+    "raw_sfm_pct_5cm": 10.0,
+    "raw_sfm_pct_10cm": 35.4,
+    "raw_sfm_pct_22cm": 79.3
+  },
+  "component_verification_raw_sfm": {
+    "exterior_columns": {
+      "total_pts": 67176,
+      "raw_sfm_median_cm": 14.4,
+      "raw_sfm_p90_cm": 31.8,
+      "raw_sfm_pct_5cm": 8.3,
+      "raw_sfm_pct_10cm": 30.8,
+      "raw_sfm_pct_22cm": 74.4,
+      "occluded_completion_pct": 5.0,
+      "conflict_pruned_pct": 0.0
+    },
+    "brick_walls_outer": {
+      "total_pts": 27072,
+      "raw_sfm_median_cm": 8.0,
+      "raw_sfm_p90_cm": 26.7,
+      "raw_sfm_pct_5cm": 25.4,
+      "raw_sfm_pct_10cm": 60.2,
+      "raw_sfm_pct_22cm": 84.8,
+      "occluded_completion_pct": 2.3,
+      "conflict_pruned_pct": 0.0
+    },
+    "recessed_doors_windows": {
+      "total_pts": 22695,
+      "raw_sfm_median_cm": 8.4,
+      "raw_sfm_p90_cm": 23.7,
+      "raw_sfm_pct_5cm": 22.2,
+      "raw_sfm_pct_10cm": 59.7,
+      "raw_sfm_pct_22cm": 88.6,
+      "occluded_completion_pct": 1.0,
+      "conflict_pruned_pct": 0.0
+    },
+    "under_eave_brackets": {
+      "total_pts": 63957,
+      "raw_sfm_median_cm": 12.2,
+      "raw_sfm_p90_cm": 25.6,
+      "raw_sfm_pct_5cm": 12.1,
+      "raw_sfm_pct_10cm": 39.1,
+      "raw_sfm_pct_22cm": 84.4,
+      "occluded_completion_pct": 5.1,
+      "conflict_pruned_pct": 0.0
+    },
+    "baoxia_3d_dougong": {
+      "total_pts": 64250,
+      "raw_sfm_median_cm": 14.2,
+      "raw_sfm_p90_cm": 32.1,
+      "raw_sfm_pct_5cm": 7.5,
+      "raw_sfm_pct_10cm": 31.5,
+      "raw_sfm_pct_22cm": 74.5,
+      "occluded_completion_pct": 8.0,
+      "conflict_pruned_pct": 0.0
+    },
+    "rear_3d_baoding": {
+      "total_pts": 3900,
+      "raw_sfm_median_cm": 27.2,
+      "raw_sfm_p90_cm": 42.8,
+      "raw_sfm_pct_5cm": 1.8,
+      "raw_sfm_pct_10cm": 11.1,
+      "raw_sfm_pct_22cm": 37.2,
+      "occluded_completion_pct": 6.7,
+      "conflict_pruned_pct": 0.0
+    },
+    "rear_3d_chiwen": {
+      "total_pts": 26717,
+      "raw_sfm_median_cm": 15.4,
+      "raw_sfm_p90_cm": 27.7,
+      "raw_sfm_pct_5cm": 3.6,
+      "raw_sfm_pct_10cm": 21.1,
+      "raw_sfm_pct_22cm": 77.3,
+      "occluded_completion_pct": 2.1,
+      "conflict_pruned_pct": 0.0
+    },
+    "diagonal_ridge_beasts": {
+      "total_pts": 48025,
+      "raw_sfm_median_cm": 13.6,
+      "raw_sfm_p90_cm": 26.8,
+      "raw_sfm_pct_5cm": 5.8,
+      "raw_sfm_pct_10cm": 29.5,
+      "raw_sfm_pct_22cm": 81.8,
+      "occluded_completion_pct": 3.3,
+      "conflict_pruned_pct": 0.0
+    },
+    "roof_ridges_and_eaves": {
+      "total_pts": 7773,
+      "raw_sfm_median_cm": 13.7,
+      "raw_sfm_p90_cm": 29.7,
+      "raw_sfm_pct_5cm": 7.5,
+      "raw_sfm_pct_10cm": 33.1,
+      "raw_sfm_pct_22cm": 76.4,
+      "occluded_completion_pct": 7.0,
+      "conflict_pruned_pct": 0.0
+    },
+    "front_3d_chiwen": {
+      "total_pts": 23166,
+      "raw_sfm_median_cm": 12.0,
+      "raw_sfm_p90_cm": 21.3,
+      "raw_sfm_pct_5cm": 6.7,
+      "raw_sfm_pct_10cm": 35.7,
+      "raw_sfm_pct_22cm": 91.4,
+      "occluded_completion_pct": 0.0,
+      "conflict_pruned_pct": 0.0
+    },
+    "under_eave_soffit": {
+      "total_pts": 4900,
+      "raw_sfm_median_cm": 28.7,
+      "raw_sfm_p90_cm": 76.3,
+      "raw_sfm_pct_5cm": 2.5,
+      "raw_sfm_pct_10cm": 11.0,
+      "raw_sfm_pct_22cm": 35.2,
+      "occluded_completion_pct": 38.4,
+      "conflict_pruned_pct": 0.1
+    }
+  },
+  "photo_edge_gate": [
+    {
+      "part_id": "opening_south_00",
+      "action": "PHOTO_REFINED",
+      "score_cad": 0.0,
+      "score_sfm": 0.0,
+      "score_final": 0.0,
+      "final_shift_cm": [
+        -8.3,
+        3.8,
+        15.0
+      ]
+    },
+    {
+      "part_id": "opening_south_02",
+      "action": "PHOTO_REFINED",
+      "score_cad": 0.824,
+      "score_sfm": 0.824,
+      "score_final": 0.952,
+      "final_shift_cm": [
+        6.0,
+        -9.0,
+        6.0
+      ]
+    },
+    {
+      "part_id": "rear_baoding",
+      "action": "ROLLBACK_AND_PHOTO_REFINED",
+      "score_cad": 0.411,
+      "score_sfm": 0.139,
+      "score_final": 0.732,
+      "final_shift_cm": [
+        13.0,
+        8.0,
+        12.0
+      ]
+    },
+    {
+      "part_id": "rear_chiwen_S",
+      "action": "PHOTO_REFINED",
+      "score_cad": 0.598,
+      "score_sfm": 0.74,
+      "score_final": 0.831,
+      "final_shift_cm": [
+        -4.5,
+        25.0,
+        -25.8
+      ]
+    },
+    {
+      "part_id": "rear_chiwen_N",
+      "action": "ROLLBACK_AND_PHOTO_REFINED",
+      "score_cad": 1.059,
+      "score_sfm": 0.844,
+      "score_final": 1.296,
+      "final_shift_cm": [
+        18.0,
+        -13.0,
+        0.0
+      ]
+    }
+  ],
+  "part_level_registration": [
+    {
+      "part_id": "col_rear_S_00",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -13.5,
+        1.5,
+        -1.5
+      ],
+      "before_sfm_med_cm": 10.8,
+      "after_sfm_med_cm": 9.4
+    },
+    {
+      "part_id": "col_rear_N_00",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -16.5,
+        -9.0,
+        6.0
+      ],
+      "before_sfm_med_cm": 12.7,
+      "after_sfm_med_cm": 9.0
+    },
+    {
+      "part_id": "col_rear_S_01",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -3.0,
+        9.0,
+        10.0
+      ],
+      "before_sfm_med_cm": 11.3,
+      "after_sfm_med_cm": 11.7
+    },
+    {
+      "part_id": "col_rear_N_01",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -10.5,
+        -2.2,
+        -3.0
+      ],
+      "before_sfm_med_cm": 20.1,
+      "after_sfm_med_cm": 18.6
+    },
+    {
+      "part_id": "col_rear_S_02",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -6.7,
+        6.0,
+        0.8
+      ],
+      "before_sfm_med_cm": 11.0,
+      "after_sfm_med_cm": 10.4
+    },
+    {
+      "part_id": "col_rear_N_02",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -11.2,
+        3.0,
+        -5.5
+      ],
+      "before_sfm_med_cm": 21.0,
+      "after_sfm_med_cm": 21.1
+    },
+    {
+      "part_id": "col_rear_S_03",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -6.0,
+        6.0,
+        6.0
+      ],
+      "before_sfm_med_cm": 10.8,
+      "after_sfm_med_cm": 9.9
+    },
+    {
+      "part_id": "col_rear_N_03",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -15.8,
+        1.5,
+        6.8
+      ],
+      "before_sfm_med_cm": 18.2,
+      "after_sfm_med_cm": 18.0
+    },
+    {
+      "part_id": "col_rear_S_04",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -15.0,
+        -0.8,
+        0.0
+      ],
+      "before_sfm_med_cm": 13.6,
+      "after_sfm_med_cm": 13.2
+    },
+    {
+      "part_id": "col_rear_N_04",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "KEPT_CAD_REF",
+      "shift_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "before_sfm_med_cm": 17.2,
+      "after_sfm_med_cm": 17.2
+    },
+    {
+      "part_id": "col_rear_S_05",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -9.0,
+        11.3,
+        9.3
+      ],
+      "before_sfm_med_cm": 14.5,
+      "after_sfm_med_cm": 10.9
+    },
+    {
+      "part_id": "col_rear_N_05",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -16.7,
+        -3.0,
+        -6.2
+      ],
+      "before_sfm_med_cm": 15.2,
+      "after_sfm_med_cm": 13.8
+    },
+    {
+      "part_id": "col_rear_S_06",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -9.0,
+        10.5,
+        0.0
+      ],
+      "before_sfm_med_cm": 13.2,
+      "after_sfm_med_cm": 10.7
+    },
+    {
+      "part_id": "col_rear_N_06",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -7.5,
+        -5.3,
+        -0.7
+      ],
+      "before_sfm_med_cm": 15.4,
+      "after_sfm_med_cm": 15.7
+    },
+    {
+      "part_id": "col_rear_S_07",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -7.5,
+        15.0,
+        -2.2
+      ],
+      "before_sfm_med_cm": 13.9,
+      "after_sfm_med_cm": 11.2
+    },
+    {
+      "part_id": "col_rear_N_07",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -9.0,
+        2.3,
+        -6.0
+      ],
+      "before_sfm_med_cm": 16.6,
+      "after_sfm_med_cm": 15.4
+    },
+    {
+      "part_id": "col_rear_S_08",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -9.0,
+        15.0,
+        7.8
+      ],
+      "before_sfm_med_cm": 13.0,
+      "after_sfm_med_cm": 10.0
+    },
+    {
+      "part_id": "col_rear_N_08",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -17.5,
+        10.5,
+        4.0
+      ],
+      "before_sfm_med_cm": 16.9,
+      "after_sfm_med_cm": 16.1
+    },
+    {
+      "part_id": "col_rear_S_09",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -8.3,
+        6.7,
+        -6.7
+      ],
+      "before_sfm_med_cm": 14.1,
+      "after_sfm_med_cm": 12.6
+    },
+    {
+      "part_id": "col_rear_N_09",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -8.3,
+        9.7,
+        -7.5
+      ],
+      "before_sfm_med_cm": 17.9,
+      "after_sfm_med_cm": 17.6
+    },
+    {
+      "part_id": "col_front_S_00",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -19.5,
+        9.0,
+        10.0
+      ],
+      "before_sfm_med_cm": 14.4,
+      "after_sfm_med_cm": 10.8
+    },
+    {
+      "part_id": "col_front_N_00",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -1.5,
+        -8.2,
+        10.0
+      ],
+      "before_sfm_med_cm": 11.8,
+      "after_sfm_med_cm": 10.2
+    },
+    {
+      "part_id": "col_front_S_01",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -6.0,
+        12.8,
+        4.5
+      ],
+      "before_sfm_med_cm": 15.2,
+      "after_sfm_med_cm": 13.4
+    },
+    {
+      "part_id": "col_front_N_01",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        6.0,
+        -10.5,
+        9.3
+      ],
+      "before_sfm_med_cm": 13.9,
+      "after_sfm_med_cm": 12.7
+    },
+    {
+      "part_id": "col_front_S_02",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        16.5,
+        -3.0
+      ],
+      "before_sfm_med_cm": 14.5,
+      "after_sfm_med_cm": 12.4
+    },
+    {
+      "part_id": "col_front_N_02",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -1.5,
+        -10.5,
+        0.0
+      ],
+      "before_sfm_med_cm": 23.2,
+      "after_sfm_med_cm": 21.6
+    },
+    {
+      "part_id": "col_front_S_03",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        15.7,
+        0.0
+      ],
+      "before_sfm_med_cm": 15.9,
+      "after_sfm_med_cm": 13.6
+    },
+    {
+      "part_id": "col_front_N_03",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "KEPT_CAD_REF",
+      "shift_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "before_sfm_med_cm": 18.3,
+      "after_sfm_med_cm": 18.3
+    },
+    {
+      "part_id": "col_front_S_04",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        9.0,
+        22.0,
+        6.0
+      ],
+      "before_sfm_med_cm": 18.3,
+      "after_sfm_med_cm": 12.7
+    },
+    {
+      "part_id": "col_front_N_04",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        15.0,
+        -1.5,
+        8.5
+      ],
+      "before_sfm_med_cm": 22.2,
+      "after_sfm_med_cm": 19.2
+    },
+    {
+      "part_id": "col_front_S_05",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -7.5,
+        12.8,
+        5.5
+      ],
+      "before_sfm_med_cm": 11.2,
+      "after_sfm_med_cm": 9.2
+    },
+    {
+      "part_id": "col_front_N_05",
+      "group": "exterior_columns",
+      "n_pts": 1332,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        -3.0,
+        10.0
+      ],
+      "before_sfm_med_cm": 13.5,
+      "after_sfm_med_cm": 13.2
+    },
+    {
+      "part_id": "col_west_00",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        13.5,
+        -2.3
+      ],
+      "before_sfm_med_cm": 8.3,
+      "after_sfm_med_cm": 5.5
+    },
+    {
+      "part_id": "col_west_01",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        10.5,
+        6.7,
+        10.0
+      ],
+      "before_sfm_med_cm": 16.2,
+      "after_sfm_med_cm": 12.3
+    },
+    {
+      "part_id": "col_west_02",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        10.5,
+        6.0,
+        10.0
+      ],
+      "before_sfm_med_cm": 15.3,
+      "after_sfm_med_cm": 10.7
+    },
+    {
+      "part_id": "col_west_03",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        9.0,
+        10.5,
+        10.0
+      ],
+      "before_sfm_med_cm": 14.4,
+      "after_sfm_med_cm": 9.9
+    },
+    {
+      "part_id": "col_west_04",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        22.0,
+        13.5,
+        10.0
+      ],
+      "before_sfm_med_cm": 16.9,
+      "after_sfm_med_cm": 11.3
+    },
+    {
+      "part_id": "col_west_05",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        22.0,
+        -6.0,
+        10.0
+      ],
+      "before_sfm_med_cm": 19.0,
+      "after_sfm_med_cm": 11.8
+    },
+    {
+      "part_id": "col_west_06",
+      "group": "exterior_columns",
+      "n_pts": 1440,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -3.0,
+        -12.0,
+        -6.2
+      ],
+      "before_sfm_med_cm": 14.0,
+      "after_sfm_med_cm": 11.3
+    },
+    {
+      "part_id": "col_east_out_00",
+      "group": "exterior_columns",
+      "n_pts": 990,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        22.0,
+        -22.0,
+        10.0
+      ],
+      "before_sfm_med_cm": 16.1,
+      "after_sfm_med_cm": 13.6
+    },
+    {
+      "part_id": "col_east_in_00",
+      "group": "exterior_columns",
+      "n_pts": 1062,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -22.0,
+        -22.0,
+        10.0
+      ],
+      "before_sfm_med_cm": 32.9,
+      "after_sfm_med_cm": 19.4
+    },
+    {
+      "part_id": "col_east_out_01",
+      "group": "exterior_columns",
+      "n_pts": 990,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        12.8,
+        1.5,
+        10.0
+      ],
+      "before_sfm_med_cm": 23.2,
+      "after_sfm_med_cm": 20.0
+    },
+    {
+      "part_id": "col_east_in_01",
+      "group": "exterior_columns",
+      "n_pts": 1062,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        20.5,
+        22.0,
+        -8.5
+      ],
+      "before_sfm_med_cm": 36.8,
+      "after_sfm_med_cm": 21.6
+    },
+    {
+      "part_id": "col_east_out_02",
+      "group": "exterior_columns",
+      "n_pts": 990,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -3.0,
+        10.5,
+        4.7
+      ],
+      "before_sfm_med_cm": 22.1,
+      "after_sfm_med_cm": 21.0
+    },
+    {
+      "part_id": "col_east_in_02",
+      "group": "exterior_columns",
+      "n_pts": 1062,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        22.0,
+        4.5,
+        -10.0
+      ],
+      "before_sfm_med_cm": 33.9,
+      "after_sfm_med_cm": 20.7
+    },
+    {
+      "part_id": "col_east_out_03",
+      "group": "exterior_columns",
+      "n_pts": 990,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        -2.2,
+        5.5
+      ],
+      "before_sfm_med_cm": 23.3,
+      "after_sfm_med_cm": 23.3
+    },
+    {
+      "part_id": "col_east_in_03",
+      "group": "exterior_columns",
+      "n_pts": 1062,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        22.0,
+        -9.0,
+        -10.0
+      ],
+      "before_sfm_med_cm": 38.1,
+      "after_sfm_med_cm": 21.3
+    },
+    {
+      "part_id": "col_east_out_04",
+      "group": "exterior_columns",
+      "n_pts": 990,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -1.5,
+        3.0,
+        10.0
+      ],
+      "before_sfm_med_cm": 21.8,
+      "after_sfm_med_cm": 21.3
+    },
+    {
+      "part_id": "col_east_in_04",
+      "group": "exterior_columns",
+      "n_pts": 1062,
+      "status": "KEPT_CAD_REF_OCCLUDED",
+      "shift_cm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "part_id": "col_east_out_05",
+      "group": "exterior_columns",
+      "n_pts": 990,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        13.5,
+        20.5,
+        10.0
+      ],
+      "before_sfm_med_cm": 20.8,
+      "after_sfm_med_cm": 16.8
+    },
+    {
+      "part_id": "col_east_in_05",
+      "group": "exterior_columns",
+      "n_pts": 1062,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        22.0,
+        22.0,
+        9.2
+      ],
+      "before_sfm_med_cm": 80.0,
+      "after_sfm_med_cm": 38.8
+    },
+    {
+      "part_id": "wall_south_rear",
+      "group": "brick_walls_outer",
+      "n_pts": 4188,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        8.2,
+        -1.5,
+        -15.0
+      ],
+      "before_sfm_med_cm": 12.0,
+      "after_sfm_med_cm": 11.8
+    },
+    {
+      "part_id": "wall_south_front",
+      "group": "brick_walls_outer",
+      "n_pts": 4734,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        15.0,
+        1.5,
+        0.7
+      ],
+      "before_sfm_med_cm": 8.4,
+      "after_sfm_med_cm": 7.4
+    },
+    {
+      "part_id": "wall_north_rear",
+      "group": "brick_walls_outer",
+      "n_pts": 4959,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        4.5,
+        -9.0,
+        15.0
+      ],
+      "before_sfm_med_cm": 16.5,
+      "after_sfm_med_cm": 11.2
+    },
+    {
+      "part_id": "wall_north_front",
+      "group": "brick_walls_outer",
+      "n_pts": 5661,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        15.0,
+        0.8,
+        -8.2
+      ],
+      "before_sfm_med_cm": 9.7,
+      "after_sfm_med_cm": 8.4
+    },
+    {
+      "part_id": "wall_west",
+      "group": "brick_walls_outer",
+      "n_pts": 7530,
+      "status": "KEPT_CAD_REF",
+      "shift_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "before_sfm_med_cm": 5.9,
+      "after_sfm_med_cm": 5.9
+    },
+    {
+      "part_id": "opening_south_00",
+      "group": "recessed_doors_windows",
+      "n_pts": 1446,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -8.3,
+        3.8,
+        15.0
+      ],
+      "before_sfm_med_cm": 5.3,
+      "after_sfm_med_cm": 3.3,
+      "photo_gate": "PHOTO_REFINED",
+      "final_shift_cm": [
+        -8.3,
+        3.8,
+        15.0
+      ]
+    },
+    {
+      "part_id": "opening_north_00",
+      "group": "recessed_doors_windows",
+      "n_pts": 1308,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -20.0,
+        0.0,
+        20.0
+      ],
+      "before_sfm_med_cm": 8.8,
+      "after_sfm_med_cm": 7.3
+    },
+    {
+      "part_id": "opening_south_01",
+      "group": "recessed_doors_windows",
+      "n_pts": 1485,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        3.0,
+        4.5,
+        18.5
+      ],
+      "before_sfm_med_cm": 8.4,
+      "after_sfm_med_cm": 6.3
+    },
+    {
+      "part_id": "opening_north_01",
+      "group": "recessed_doors_windows",
+      "n_pts": 1899,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -6.0,
+        -2.3,
+        -0.7
+      ],
+      "before_sfm_med_cm": 9.3,
+      "after_sfm_med_cm": 8.7
+    },
+    {
+      "part_id": "opening_south_02",
+      "group": "recessed_doors_windows",
+      "n_pts": 1734,
+      "status": "KEPT_CAD_REF",
+      "shift_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "before_sfm_med_cm": 4.8,
+      "after_sfm_med_cm": 4.8,
+      "photo_gate": "PHOTO_REFINED",
+      "final_shift_cm": [
+        6.0,
+        -9.0,
+        6.0
+      ]
+    },
+    {
+      "part_id": "opening_north_02",
+      "group": "recessed_doors_windows",
+      "n_pts": 1710,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -20.0,
+        0.7,
+        2.3
+      ],
+      "before_sfm_med_cm": 5.6,
+      "after_sfm_med_cm": 5.1
+    },
+    {
+      "part_id": "opening_south_03",
+      "group": "recessed_doors_windows",
+      "n_pts": 711,
+      "status": "KEPT_CAD_REF",
+      "shift_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "before_sfm_med_cm": 7.1,
+      "after_sfm_med_cm": 7.1
+    },
+    {
+      "part_id": "opening_north_03",
+      "group": "recessed_doors_windows",
+      "n_pts": 984,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        1.5,
+        3.0,
+        20.0
+      ],
+      "before_sfm_med_cm": 15.3,
+      "after_sfm_med_cm": 12.7
+    },
+    {
+      "part_id": "opening_south_04",
+      "group": "recessed_doors_windows",
+      "n_pts": 1008,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -1.5,
+        -0.7,
+        20.0
+      ],
+      "before_sfm_med_cm": 10.9,
+      "after_sfm_med_cm": 9.8
+    },
+    {
+      "part_id": "opening_north_04",
+      "group": "recessed_doors_windows",
+      "n_pts": 1026,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -11.3,
+        3.7,
+        -2.3
+      ],
+      "before_sfm_med_cm": 14.6,
+      "after_sfm_med_cm": 13.0
+    },
+    {
+      "part_id": "opening_south_05",
+      "group": "recessed_doors_windows",
+      "n_pts": 1956,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -2.2,
+        0.7,
+        -14.3
+      ],
+      "before_sfm_med_cm": 8.7,
+      "after_sfm_med_cm": 7.4
+    },
+    {
+      "part_id": "opening_north_05",
+      "group": "recessed_doors_windows",
+      "n_pts": 1830,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        11.2,
+        0.0,
+        19.2
+      ],
+      "before_sfm_med_cm": 8.6,
+      "after_sfm_med_cm": 6.8
+    },
+    {
+      "part_id": "opening_south_06",
+      "group": "recessed_doors_windows",
+      "n_pts": 1104,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -20.0,
+        0.8,
+        3.8
+      ],
+      "before_sfm_med_cm": 13.8,
+      "after_sfm_med_cm": 12.6
+    },
+    {
+      "part_id": "opening_north_06",
+      "group": "recessed_doors_windows",
+      "n_pts": 1032,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        12.0,
+        0.7,
+        15.0
+      ],
+      "before_sfm_med_cm": 14.2,
+      "after_sfm_med_cm": 11.2
+    },
+    {
+      "part_id": "opening_south_07",
+      "group": "recessed_doors_windows",
+      "n_pts": 510,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        8.2,
+        -9.7,
+        19.3
+      ],
+      "before_sfm_med_cm": 6.9,
+      "after_sfm_med_cm": 3.9
+    },
+    {
+      "part_id": "opening_north_07",
+      "group": "recessed_doors_windows",
+      "n_pts": 609,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.8,
+        25.0,
+        17.3
+      ],
+      "before_sfm_med_cm": 37.6,
+      "after_sfm_med_cm": 13.7
+    },
+    {
+      "part_id": "opening_west_00",
+      "group": "recessed_doors_windows",
+      "n_pts": 2343,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -25.0,
+        -3.0,
+        11.3
+      ],
+      "before_sfm_med_cm": 29.2,
+      "after_sfm_med_cm": 6.1
+    },
+    {
+      "part_id": "brk_rear_S",
+      "group": "under_eave_brackets",
+      "n_pts": 10134,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -11.3,
+        9.0,
+        -6.7
+      ],
+      "before_sfm_med_cm": 10.9,
+      "after_sfm_med_cm": 6.9
+    },
+    {
+      "part_id": "brk_rear_N",
+      "group": "under_eave_brackets",
+      "n_pts": 11226,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -5.3,
+        9.7,
+        17.7
+      ],
+      "before_sfm_med_cm": 14.4,
+      "after_sfm_med_cm": 11.0
+    },
+    {
+      "part_id": "brk_front_S",
+      "group": "under_eave_brackets",
+      "n_pts": 4353,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        12.7,
+        9.0,
+        20.0
+      ],
+      "before_sfm_med_cm": 13.8,
+      "after_sfm_med_cm": 7.5
+    },
+    {
+      "part_id": "brk_front_N",
+      "group": "under_eave_brackets",
+      "n_pts": 4257,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -8.3,
+        0.0,
+        20.0
+      ],
+      "before_sfm_med_cm": 16.9,
+      "after_sfm_med_cm": 14.2
+    },
+    {
+      "part_id": "brk_baoxia_S",
+      "group": "under_eave_brackets",
+      "n_pts": 3576,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        18.0,
+        3.7,
+        0.0
+      ],
+      "before_sfm_med_cm": 13.7,
+      "after_sfm_med_cm": 12.5
+    },
+    {
+      "part_id": "brk_baoxia_N",
+      "group": "under_eave_brackets",
+      "n_pts": 3525,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        18.0,
+        -3.0,
+        -20.0
+      ],
+      "before_sfm_med_cm": 17.9,
+      "after_sfm_med_cm": 16.1
+    },
+    {
+      "part_id": "brk_west",
+      "group": "under_eave_brackets",
+      "n_pts": 21036,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        19.7,
+        -3.7,
+        19.2
+      ],
+      "before_sfm_med_cm": 18.7,
+      "after_sfm_med_cm": 7.2
+    },
+    {
+      "part_id": "brk_east",
+      "group": "under_eave_brackets",
+      "n_pts": 5850,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        11.2,
+        -18.0,
+        20.0
+      ],
+      "before_sfm_med_cm": 24.4,
+      "after_sfm_med_cm": 14.5
+    },
+    {
+      "part_id": "baoxia_dougong_bay_0",
+      "group": "baoxia_3d_dougong",
+      "n_pts": 6984,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        6.0,
+        -6.0,
+        4.5
+      ],
+      "before_sfm_med_cm": 15.2,
+      "after_sfm_med_cm": 15.0
+    },
+    {
+      "part_id": "baoxia_dougong_bay_1",
+      "group": "baoxia_3d_dougong",
+      "n_pts": 11665,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        6.8,
+        -7.5,
+        12.0
+      ],
+      "before_sfm_med_cm": 13.4,
+      "after_sfm_med_cm": 12.7
+    },
+    {
+      "part_id": "baoxia_dougong_bay_2",
+      "group": "baoxia_3d_dougong",
+      "n_pts": 10905,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -4.5,
+        18.0,
+        1.5
+      ],
+      "before_sfm_med_cm": 11.6,
+      "after_sfm_med_cm": 10.9
+    },
+    {
+      "part_id": "baoxia_dougong_bay_3",
+      "group": "baoxia_3d_dougong",
+      "n_pts": 9665,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -7.5,
+        -18.0,
+        4.5
+      ],
+      "before_sfm_med_cm": 11.0,
+      "after_sfm_med_cm": 9.6
+    },
+    {
+      "part_id": "baoxia_dougong_bay_4",
+      "group": "baoxia_3d_dougong",
+      "n_pts": 9177,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -9.7,
+        -18.0,
+        -22.0
+      ],
+      "before_sfm_med_cm": 24.3,
+      "after_sfm_med_cm": 18.2
+    },
+    {
+      "part_id": "baoxia_dougong_bay_5",
+      "group": "baoxia_3d_dougong",
+      "n_pts": 9064,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -19.8,
+        10.5,
+        -9.8
+      ],
+      "before_sfm_med_cm": 18.1,
+      "after_sfm_med_cm": 15.1
+    },
+    {
+      "part_id": "baoxia_dougong_bay_6",
+      "group": "baoxia_3d_dougong",
+      "n_pts": 6790,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -9.0,
+        -17.9,
+        -7.4
+      ],
+      "before_sfm_med_cm": 22.6,
+      "after_sfm_med_cm": 21.2
+    },
+    {
+      "part_id": "rear_baoding",
+      "group": "rear_3d_baoding",
+      "n_pts": 3900,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        1.4,
+        19.3,
+        -15.0
+      ],
+      "before_sfm_med_cm": 25.8,
+      "after_sfm_med_cm": 22.3,
+      "photo_gate": "ROLLBACK_AND_PHOTO_REFINED",
+      "final_shift_cm": [
+        13.0,
+        8.0,
+        12.0
+      ]
+    },
+    {
+      "part_id": "rear_chiwen_S",
+      "group": "rear_3d_chiwen",
+      "n_pts": 10029,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -4.5,
+        20.0,
+        -9.8
+      ],
+      "before_sfm_med_cm": 18.8,
+      "after_sfm_med_cm": 15.9,
+      "photo_gate": "PHOTO_REFINED",
+      "final_shift_cm": [
+        -4.5,
+        25.0,
+        -25.8
+      ]
+    },
+    {
+      "part_id": "rear_chiwen_N",
+      "group": "rear_3d_chiwen",
+      "n_pts": 9654,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -3.8,
+        -17.2,
+        -16.5
+      ],
+      "before_sfm_med_cm": 16.1,
+      "after_sfm_med_cm": 14.1,
+      "photo_gate": "ROLLBACK_AND_PHOTO_REFINED",
+      "final_shift_cm": [
+        18.0,
+        -13.0,
+        0.0
+      ]
+    },
+    {
+      "part_id": "rear_ridge_body",
+      "group": "rear_3d_chiwen",
+      "n_pts": 7034,
+      "status": "KEPT_CAD_REF",
+      "shift_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "before_sfm_med_cm": 13.4,
+      "after_sfm_med_cm": 13.4
+    },
+    {
+      "part_id": "beasts_rear_SW",
+      "group": "diagonal_ridge_beasts",
+      "n_pts": 5755,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -19.5,
+        12.0,
+        -35.0
+      ],
+      "before_sfm_med_cm": 21.0,
+      "after_sfm_med_cm": 12.3
+    },
+    {
+      "part_id": "beasts_rear_NW",
+      "group": "diagonal_ridge_beasts",
+      "n_pts": 4605,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -17.3,
+        3.0,
+        -34.2
+      ],
+      "before_sfm_med_cm": 14.0,
+      "after_sfm_med_cm": 9.8
+    },
+    {
+      "part_id": "beasts_rear_SE",
+      "group": "diagonal_ridge_beasts",
+      "n_pts": 3117,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        16.5,
+        17.3,
+        -29.7
+      ],
+      "before_sfm_med_cm": 21.3,
+      "after_sfm_med_cm": 11.7
+    },
+    {
+      "part_id": "beasts_rear_NE",
+      "group": "diagonal_ridge_beasts",
+      "n_pts": 3142,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        10.5,
+        1.5,
+        -35.0
+      ],
+      "before_sfm_med_cm": 18.0,
+      "after_sfm_med_cm": 11.6
+    },
+    {
+      "part_id": "roof_wire_rear",
+      "group": "roof_ridges_and_eaves",
+      "n_pts": 3933,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        14.2,
+        5.2,
+        6.0
+      ],
+      "before_sfm_med_cm": 15.5,
+      "after_sfm_med_cm": 15.3
+    },
+    {
+      "part_id": "front_chiwen_S",
+      "group": "front_3d_chiwen",
+      "n_pts": 4506,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        7.5,
+        11.3,
+        10.0
+      ],
+      "before_sfm_med_cm": 13.8,
+      "after_sfm_med_cm": 11.2
+    },
+    {
+      "part_id": "front_chiwen_mid",
+      "group": "front_3d_chiwen",
+      "n_pts": 14210,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        4.5,
+        0.8,
+        8.0
+      ],
+      "before_sfm_med_cm": 11.9,
+      "after_sfm_med_cm": 11.3
+    },
+    {
+      "part_id": "front_chiwen_N",
+      "group": "front_3d_chiwen",
+      "n_pts": 4450,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        -8.9,
+        21.0
+      ],
+      "before_sfm_med_cm": 15.0,
+      "after_sfm_med_cm": 14.2
+    },
+    {
+      "part_id": "beasts_front_SE",
+      "group": "diagonal_ridge_beasts",
+      "n_pts": 2244,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        25.0,
+        25.0,
+        -35.0
+      ],
+      "before_sfm_med_cm": 30.3,
+      "after_sfm_med_cm": 12.9
+    },
+    {
+      "part_id": "beasts_front_NE",
+      "group": "diagonal_ridge_beasts",
+      "n_pts": 2376,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        25.0,
+        -25.0,
+        -35.0
+      ],
+      "before_sfm_med_cm": 26.8,
+      "after_sfm_med_cm": 16.8
+    },
+    {
+      "part_id": "beasts_front_SW",
+      "group": "diagonal_ridge_beasts",
+      "n_pts": 2244,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -25.0,
+        21.0,
+        -35.0
+      ],
+      "before_sfm_med_cm": 21.4,
+      "after_sfm_med_cm": 14.1
+    },
+    {
+      "part_id": "beasts_front_NW",
+      "group": "diagonal_ridge_beasts",
+      "n_pts": 2376,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -18.0,
+        -25.0,
+        -35.0
+      ],
+      "before_sfm_med_cm": 24.7,
+      "after_sfm_med_cm": 15.7
+    },
+    {
+      "part_id": "roof_wire_front",
+      "group": "roof_ridges_and_eaves",
+      "n_pts": 2687,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        13.5,
+        1.5,
+        3.7
+      ],
+      "before_sfm_med_cm": 11.9,
+      "after_sfm_med_cm": 11.2
+    },
+    {
+      "part_id": "beasts_baoxia_SE",
+      "group": "diagonal_ridge_beasts",
+      "n_pts": 11083,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -17.2,
+        -7.5,
+        -35.0
+      ],
+      "before_sfm_med_cm": 18.0,
+      "after_sfm_med_cm": 13.7
+    },
+    {
+      "part_id": "beasts_baoxia_NE",
+      "group": "diagonal_ridge_beasts",
+      "n_pts": 11083,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        3.0,
+        -6.0,
+        -16.0
+      ],
+      "before_sfm_med_cm": 15.4,
+      "after_sfm_med_cm": 14.2
+    },
+    {
+      "part_id": "roof_wire_baoxia",
+      "group": "roof_ridges_and_eaves",
+      "n_pts": 1153,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        -15.0,
+        0.0,
+        4.5
+      ],
+      "before_sfm_med_cm": 19.0,
+      "after_sfm_med_cm": 13.0
+    },
+    {
+      "part_id": "soffit_rear_S",
+      "group": "under_eave_soffit",
+      "n_pts": 900,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        0.0,
+        15.0
+      ],
+      "before_sfm_med_cm": 34.1,
+      "after_sfm_med_cm": 28.3
+    },
+    {
+      "part_id": "soffit_rear_N",
+      "group": "under_eave_soffit",
+      "n_pts": 900,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        0.0,
+        15.0
+      ],
+      "before_sfm_med_cm": 35.6,
+      "after_sfm_med_cm": 29.3
+    },
+    {
+      "part_id": "soffit_rear_W",
+      "group": "under_eave_soffit",
+      "n_pts": 900,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        0.0,
+        15.0
+      ],
+      "before_sfm_med_cm": 40.3,
+      "after_sfm_med_cm": 35.7
+    },
+    {
+      "part_id": "soffit_front_S",
+      "group": "under_eave_soffit",
+      "n_pts": 700,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        0.0,
+        15.0
+      ],
+      "before_sfm_med_cm": 24.4,
+      "after_sfm_med_cm": 21.2
+    },
+    {
+      "part_id": "soffit_front_N",
+      "group": "under_eave_soffit",
+      "n_pts": 700,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        0.0,
+        14.3
+      ],
+      "before_sfm_med_cm": 28.3,
+      "after_sfm_med_cm": 25.0
+    },
+    {
+      "part_id": "soffit_baoxia_E",
+      "group": "under_eave_soffit",
+      "n_pts": 800,
+      "status": "SNAPPED_TO_SFM",
+      "shift_cm": [
+        0.0,
+        0.0,
+        14.3
+      ],
+      "before_sfm_med_cm": 38.2,
+      "after_sfm_med_cm": 33.0
+    }
+  ]
+}

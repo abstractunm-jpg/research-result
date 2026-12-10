@@ -1,0 +1,164 @@
+[
+  {
+    "page": 1,
+    "id": "SJ-21",
+    "scale_denom": 20,
+    "raw_titles": [
+      "抱厦栏杆大样图"
+    ]
+  },
+  {
+    "page": 2,
+    "id": "SJ-22",
+    "scale_denom": 40,
+    "raw_titles": [
+      "礼拜殿抱厦门大样图"
+    ]
+  },
+  {
+    "page": 3,
+    "id": "SJ-23",
+    "scale_denom": 30,
+    "raw_titles": [
+      "礼拜殿前殿",
+      "窗大样图"
+    ]
+  },
+  {
+    "page": 4,
+    "id": "SJ-24",
+    "scale_denom": 50,
+    "raw_titles": [
+      "礼拜殿前殿",
+      "门大样图"
+    ]
+  },
+  {
+    "page": 5,
+    "id": "SJ-25",
+    "scale_denom": 30,
+    "raw_titles": [
+      "礼拜殿后殿",
+      "单扇平开门大样图"
+    ]
+  },
+  {
+    "page": 6,
+    "id": "SJ-26",
+    "scale_denom": 30,
+    "raw_titles": [
+      "礼拜殿后殿",
+      "窗1大样图"
+    ]
+  },
+  {
+    "page": 7,
+    "id": "SJ-27",
+    "scale_denom": 30,
+    "raw_titles": [
+      "礼拜殿后殿",
+      "窗2大样图"
+    ]
+  },
+  {
+    "page": 8,
+    "id": "SJ-28",
+    "scale_denom": 50,
+    "raw_titles": [
+      "礼拜殿后殿",
+      "门大样图"
+    ]
+  },
+  {
+    "page": 9,
+    "id": "SJ-29",
+    "scale_denom": 40,
+    "raw_titles": [
+      "礼拜殿后殿",
+      "门罩大样图"
+    ]
+  },
+  {
+    "page": 10,
+    "id": "SJ-30",
+    "scale_denom": 10,
+    "raw_titles": [
+      "抱厦柱头科大样图"
+    ]
+  },
+  {
+    "page": 11,
+    "id": "SJ-31",
+    "scale_denom": 20,
+    "raw_titles": [
+      "抱厦平身科大样图"
+    ]
+  },
+  {
+    "page": 12,
+    "id": "SJ-32",
+    "scale_denom": 15,
+    "raw_titles": [
+      "抱厦角科大样图"
+    ]
+  },
+  {
+    "page": 13,
+    "id": "SJ-33",
+    "scale_denom": 10,
+    "raw_titles": [
+      "前殿柱头科大样图"
+    ]
+  },
+  {
+    "page": 14,
+    "id": "SJ-34",
+    "scale_denom": 10,
+    "raw_titles": [
+      "前殿平身科大样图"
+    ]
+  },
+  {
+    "page": 15,
+    "id": "SJ-35",
+    "scale_denom": 10,
+    "raw_titles": [
+      "前殿角科大样图"
+    ]
+  },
+  {
+    "page": 16,
+    "id": "SJ-36",
+    "scale_denom": 20,
+    "raw_titles": [
+      "南大寺前殿",
+      "脊大样图"
+    ]
+  },
+  {
+    "page": 17,
+    "id": "SJ-37",
+    "scale_denom": 30,
+    "raw_titles": [
+      "南大寺后殿",
+      "正脊大样图"
+    ]
+  },
+  {
+    "page": 18,
+    "id": "SJ-38",
+    "scale_denom": 40,
+    "raw_titles": [
+      "南大寺后殿",
+      "垂脊大样图"
+    ]
+  },
+  {
+    "page": 19,
+    "id": "SJ-39",
+    "scale_denom": 20,
+    "raw_titles": [
+      "南大寺披水大样图"
+    ]
+  }
+]

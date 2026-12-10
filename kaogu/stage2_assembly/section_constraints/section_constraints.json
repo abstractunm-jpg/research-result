@@ -1,0 +1,272 @@
+{
+  "sections": [
+    {
+      "section": "sec22_hou",
+      "source": "/home/ctq/下载/考古/济南清真南大寺_SfM交接/大殿平立剖图纸/截屏2026-12-01 13.14.15.png",
+      "scan_registration_ncc": 0.8739,
+      "section_horizontal_axis": "X",
+      "section_plane_m": null,
+      "axes": [
+        {
+          "id": "A1",
+          "axis_h_m": 0.096,
+          "marker_px": [
+            522.6,
+            1139.3
+          ],
+          "support": null
+        },
+        {
+          "id": "A2",
+          "axis_h_m": 5.331,
+          "marker_px": [
+            770.9,
+            1139.3
+          ],
+          "support": {
+            "h_m": 5.344,
+            "width_m": 0.485,
+            "upper_edge_z_m": [
+              9.348,
+              9.813
+            ],
+            "flanks_px": [
+              [
+                760,
+                477,
+                927
+              ],
+              [
+                783,
+                455,
+                927
+              ]
+            ]
+          }
+        },
+        {
+          "id": "A3",
+          "axis_h_m": 11.14,
+          "marker_px": [
+            1046.4,
+            1139.3
+          ],
+          "support": {
+            "h_m": 11.142,
+            "width_m": 0.485,
+            "upper_edge_z_m": [
+              9.348,
+              9.792
+            ],
+            "flanks_px": [
+              [
+                1035,
+                456,
+                927
+              ],
+              [
+                1058,
+                477,
+                927
+              ]
+            ]
+          }
+        },
+        {
+          "id": "A4",
+          "axis_h_m": 16.337,
+          "marker_px": [
+            1292.9,
+            1139.3
+          ],
+          "support": {
+            "h_m": 16.36,
+            "width_m": 0.422,
+            "upper_edge_z_m": [
+              5.902,
+              5.902
+            ],
+            "flanks_px": [
+              [
+                1284,
+                640,
+                927
+              ],
+              [
+                1304,
+                640,
+                927
+              ]
+            ]
+          }
+        }
+      ],
+      "support_pairs": [
+        {
+          "axis_ids": [
+            "A2",
+            "A3"
+          ],
+          "separation_in_section_m": 5.798,
+          "level_relation": "compatible",
+          "vertical_interval_gap_m": 0.0,
+          "validates_transfer": false
+        },
+        {
+          "axis_ids": [
+            "A2",
+            "A4"
+          ],
+          "separation_in_section_m": 11.016,
+          "level_relation": "different",
+          "vertical_interval_gap_m": 3.446,
+          "validates_transfer": false
+        },
+        {
+          "axis_ids": [
+            "A3",
+            "A4"
+          ],
+          "separation_in_section_m": 5.218,
+          "level_relation": "different",
+          "vertical_interval_gap_m": 3.446,
+          "validates_transfer": false
+        }
+      ]
+    },
+    {
+      "section": "sec22_baoxia",
+      "source": "/home/ctq/下载/考古/济南清真南大寺_SfM交接/大殿平立剖图纸/截屏2026-12-01 13.14.32.png",
+      "scan_registration_ncc": 0.8849,
+      "section_horizontal_axis": "X",
+      "section_plane_m": null,
+      "axes": [
+        {
+          "id": "A1",
+          "axis_h_m": 34.114,
+          "marker_px": [
+            399.6,
+            1195.4
+          ],
+          "support": null
+        },
+        {
+          "id": "A2",
+          "axis_h_m": 35.283,
+          "marker_px": [
+            507.9,
+            1195.4
+          ],
+          "support": {
+            "h_m": 35.327,
+            "width_m": 0.388,
+            "upper_edge_z_m": [
+              4.845,
+              5.018
+            ],
+            "flanks_px": [
+              [
+                494,
+                386,
+                855
+              ],
+              [
+                530,
+                402,
+                855
+              ]
+            ]
+          }
+        },
+        {
+          "id": "A3",
+          "axis_h_m": 39.586,
+          "marker_px": [
+            906.7,
+            1195.4
+          ],
+          "support": {
+            "h_m": 39.594,
+            "width_m": 0.356,
+            "upper_edge_z_m": [
+              4.845,
+              4.845
+            ],
+            "flanks_px": [
+              [
+                891,
+                402,
+                826
+              ],
+              [
+                924,
+                402,
+                826
+              ]
+            ]
+          }
+        },
+        {
+          "id": "A4",
+          "axis_h_m": 40.968,
+          "marker_px": [
+            1034.9,
+            1195.4
+          ],
+          "support": {
+            "h_m": 40.981,
+            "width_m": 0.324,
+            "upper_edge_z_m": [
+              4.134,
+              4.134
+            ],
+            "flanks_px": [
+              [
+                1021,
+                468,
+                829
+              ],
+              [
+                1051,
+                468,
+                829
+              ]
+            ]
+          }
+        }
+      ],
+      "support_pairs": [
+        {
+          "axis_ids": [
+            "A2",
+            "A3"
+          ],
+          "separation_in_section_m": 4.267,
+          "level_relation": "compatible",
+          "vertical_interval_gap_m": 0.0,
+          "validates_transfer": false
+        },
+        {
+          "axis_ids": [
+            "A2",
+            "A4"
+          ],
+          "separation_in_section_m": 5.654,
+          "level_relation": "different",
+          "vertical_interval_gap_m": 0.711,
+          "validates_transfer": false
+        },
+        {
+          "axis_ids": [
+            "A3",
+            "A4"
+          ],
+          "separation_in_section_m": 1.387,
+          "level_relation": "different",
+          "vertical_interval_gap_m": 0.711,
+          "validates_transfer": false
+        }
+      ]
+    }
+  ]
+}

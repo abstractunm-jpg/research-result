@@ -1,0 +1,3827 @@
+{
+  "SJ-21": {
+    "id": "SJ-21",
+    "name": "抱厦栏杆",
+    "scale": "1:20",
+    "size_m": [
+      3.21,
+      1.54
+    ],
+    "expected_elevs": [
+      "east"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          84,
+          40
+        ],
+        "top1_ncc": 0.266,
+        "count_ge_0.25": 1,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.266,
+            "u": 260,
+            "v": 448,
+            "flip": false
+          },
+          {
+            "ncc": 0.234,
+            "u": 558,
+            "v": 446,
+            "flip": false
+          },
+          {
+            "ncc": 0.228,
+            "u": 672,
+            "v": 436,
+            "flip": false
+          },
+          {
+            "ncc": 0.225,
+            "u": 746,
+            "v": 446,
+            "flip": false
+          },
+          {
+            "ncc": 0.214,
+            "u": 454,
+            "v": 446,
+            "flip": false
+          },
+          {
+            "ncc": 0.208,
+            "u": 260,
+            "v": 418,
+            "flip": false
+          },
+          {
+            "ncc": 0.192,
+            "u": 340,
+            "v": 446,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          84,
+          40
+        ],
+        "top1_ncc": 0.228,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.228,
+            "u": 542,
+            "v": 440,
+            "flip": false
+          },
+          {
+            "ncc": 0.226,
+            "u": 250,
+            "v": 471,
+            "flip": false
+          },
+          {
+            "ncc": 0.215,
+            "u": 748,
+            "v": 471,
+            "flip": false
+          },
+          {
+            "ncc": 0.21,
+            "u": 542,
+            "v": 471,
+            "flip": false
+          },
+          {
+            "ncc": 0.207,
+            "u": 664,
+            "v": 442,
+            "flip": false
+          },
+          {
+            "ncc": 0.205,
+            "u": 664,
+            "v": 471,
+            "flip": false
+          },
+          {
+            "ncc": 0.201,
+            "u": 452,
+            "v": 471,
+            "flip": false
+          },
+          {
+            "ncc": 0.199,
+            "u": 362,
+            "v": 471,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          55,
+          26
+        ],
+        "top1_ncc": 0.247,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.247,
+            "u": 269,
+            "v": 303,
+            "flip": false
+          },
+          {
+            "ncc": 0.243,
+            "u": 836,
+            "v": 299,
+            "flip": false
+          },
+          {
+            "ncc": 0.212,
+            "u": 596,
+            "v": 279,
+            "flip": false
+          },
+          {
+            "ncc": 0.211,
+            "u": 308,
+            "v": 303,
+            "flip": false
+          },
+          {
+            "ncc": 0.173,
+            "u": 284,
+            "v": 283,
+            "flip": false
+          },
+          {
+            "ncc": 0.165,
+            "u": 758,
+            "v": 281,
+            "flip": false
+          },
+          {
+            "ncc": 0.164,
+            "u": 544,
+            "v": 307,
+            "flip": false
+          },
+          {
+            "ncc": 0.152,
+            "u": 790,
+            "v": 303,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          55,
+          26
+        ],
+        "top1_ncc": 0.254,
+        "count_ge_0.25": 1,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.254,
+            "u": 126,
+            "v": 298,
+            "flip": false
+          },
+          {
+            "ncc": 0.23,
+            "u": 704,
+            "v": 300,
+            "flip": false
+          },
+          {
+            "ncc": 0.196,
+            "u": 358,
+            "v": 304,
+            "flip": false
+          },
+          {
+            "ncc": 0.182,
+            "u": 184,
+            "v": 314,
+            "flip": false
+          },
+          {
+            "ncc": 0.159,
+            "u": 658,
+            "v": 300,
+            "flip": false
+          },
+          {
+            "ncc": 0.154,
+            "u": 316,
+            "v": 300,
+            "flip": false
+          },
+          {
+            "ncc": 0.151,
+            "u": 224,
+            "v": 285,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-22": {
+    "id": "SJ-22",
+    "name": "抱厦门(室内)",
+    "scale": "1:40",
+    "size_m": [
+      4.27,
+      5.37
+    ],
+    "expected_elevs": [],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          112,
+          140
+        ],
+        "top1_ncc": 0.0,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": []
+      },
+      "west": {
+        "tmpl_px": [
+          112,
+          140
+        ],
+        "top1_ncc": 0.144,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.144,
+            "u": 395,
+            "v": 366,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          73,
+          91
+        ],
+        "top1_ncc": 0.326,
+        "count_ge_0.25": 4,
+        "count_ge_0.30": 2,
+        "top_dets": [
+          {
+            "ncc": 0.326,
+            "u": 337,
+            "v": 230,
+            "flip": false
+          },
+          {
+            "ncc": 0.311,
+            "u": 156,
+            "v": 230,
+            "flip": false
+          },
+          {
+            "ncc": 0.255,
+            "u": 209,
+            "v": 230,
+            "flip": false
+          },
+          {
+            "ncc": 0.25,
+            "u": 399,
+            "v": 230,
+            "flip": false
+          },
+          {
+            "ncc": 0.223,
+            "u": 470,
+            "v": 241,
+            "flip": false
+          },
+          {
+            "ncc": 0.213,
+            "u": 538,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "ncc": 0.211,
+            "u": 591,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "ncc": 0.183,
+            "u": 650,
+            "v": 240,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          73,
+          91
+        ],
+        "top1_ncc": 0.29,
+        "count_ge_0.25": 3,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.29,
+            "u": 546,
+            "v": 233,
+            "flip": false
+          },
+          {
+            "ncc": 0.276,
+            "u": 747,
+            "v": 233,
+            "flip": false
+          },
+          {
+            "ncc": 0.275,
+            "u": 607,
+            "v": 233,
+            "flip": false
+          },
+          {
+            "ncc": 0.215,
+            "u": 302,
+            "v": 241,
+            "flip": false
+          },
+          {
+            "ncc": 0.213,
+            "u": 804,
+            "v": 234,
+            "flip": false
+          },
+          {
+            "ncc": 0.211,
+            "u": 471,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "ncc": 0.207,
+            "u": 356,
+            "v": 241,
+            "flip": false
+          },
+          {
+            "ncc": 0.162,
+            "u": 411,
+            "v": 240,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-23": {
+    "id": "SJ-23",
+    "name": "前殿窗",
+    "scale": "1:30",
+    "size_m": [
+      2.9,
+      2.88
+    ],
+    "expected_elevs": [
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          76,
+          75
+        ],
+        "top1_ncc": 0.28,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.28,
+            "u": 208,
+            "v": 388,
+            "flip": false
+          },
+          {
+            "ncc": 0.263,
+            "u": 689,
+            "v": 385,
+            "flip": false
+          },
+          {
+            "ncc": 0.228,
+            "u": 284,
+            "v": 385,
+            "flip": false
+          },
+          {
+            "ncc": 0.176,
+            "u": 530,
+            "v": 387,
+            "flip": false
+          },
+          {
+            "ncc": 0.163,
+            "u": 428,
+            "v": 387,
+            "flip": false
+          },
+          {
+            "ncc": 0.155,
+            "u": 773,
+            "v": 381,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          76,
+          75
+        ],
+        "top1_ncc": 0.288,
+        "count_ge_0.25": 4,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.288,
+            "u": 677,
+            "v": 412,
+            "flip": false
+          },
+          {
+            "ncc": 0.28,
+            "u": 617,
+            "v": 412,
+            "flip": false
+          },
+          {
+            "ncc": 0.267,
+            "u": 263,
+            "v": 412,
+            "flip": false
+          },
+          {
+            "ncc": 0.263,
+            "u": 401,
+            "v": 412,
+            "flip": false
+          },
+          {
+            "ncc": 0.244,
+            "u": 347,
+            "v": 412,
+            "flip": false
+          },
+          {
+            "ncc": 0.237,
+            "u": 524,
+            "v": 412,
+            "flip": false
+          },
+          {
+            "ncc": 0.224,
+            "u": 776,
+            "v": 406,
+            "flip": false
+          },
+          {
+            "ncc": 0.177,
+            "u": 170,
+            "v": 361,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          50,
+          49
+        ],
+        "top1_ncc": 0.487,
+        "count_ge_0.25": 9,
+        "count_ge_0.30": 1,
+        "top_dets": [
+          {
+            "ncc": 0.487,
+            "u": 512,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "ncc": 0.296,
+            "u": 838,
+            "v": 266,
+            "flip": false
+          },
+          {
+            "ncc": 0.284,
+            "u": 252,
+            "v": 245,
+            "flip": false
+          },
+          {
+            "ncc": 0.283,
+            "u": 386,
+            "v": 245,
+            "flip": false
+          },
+          {
+            "ncc": 0.278,
+            "u": 438,
+            "v": 267,
+            "flip": false
+          },
+          {
+            "ncc": 0.275,
+            "u": 188,
+            "v": 235,
+            "flip": false
+          },
+          {
+            "ncc": 0.27,
+            "u": 686,
+            "v": 250,
+            "flip": false
+          },
+          {
+            "ncc": 0.269,
+            "u": 766,
+            "v": 268,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          50,
+          49
+        ],
+        "top1_ncc": 0.544,
+        "count_ge_0.25": 6,
+        "count_ge_0.30": 3,
+        "top_dets": [
+          {
+            "ncc": 0.544,
+            "u": 463,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "ncc": 0.537,
+            "u": 276,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "ncc": 0.318,
+            "u": 137,
+            "v": 271,
+            "flip": false
+          },
+          {
+            "ncc": 0.252,
+            "u": 208,
+            "v": 275,
+            "flip": false
+          },
+          {
+            "ncc": 0.252,
+            "u": 776,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "ncc": 0.25,
+            "u": 374,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "ncc": 0.233,
+            "u": 840,
+            "v": 263,
+            "flip": false
+          },
+          {
+            "ncc": 0.229,
+            "u": 592,
+            "v": 252,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-24": {
+    "id": "SJ-24",
+    "name": "前殿门",
+    "scale": "1:50",
+    "size_m": [
+      5.34,
+      5.88
+    ],
+    "expected_elevs": [
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          140,
+          153
+        ],
+        "top1_ncc": 0.0,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": []
+      },
+      "west": {
+        "tmpl_px": [
+          140,
+          154
+        ],
+        "top1_ncc": 0.201,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.201,
+            "u": 181,
+            "v": 351,
+            "flip": false
+          },
+          {
+            "ncc": 0.156,
+            "u": 413,
+            "v": 351,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          91,
+          100
+        ],
+        "top1_ncc": 0.294,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.294,
+            "u": 584,
+            "v": 233,
+            "flip": false
+          },
+          {
+            "ncc": 0.256,
+            "u": 377,
+            "v": 235,
+            "flip": false
+          },
+          {
+            "ncc": 0.229,
+            "u": 239,
+            "v": 235,
+            "flip": false
+          },
+          {
+            "ncc": 0.21,
+            "u": 167,
+            "v": 235,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          91,
+          100
+        ],
+        "top1_ncc": 0.259,
+        "count_ge_0.25": 1,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.259,
+            "u": 359,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "ncc": 0.23,
+            "u": 581,
+            "v": 239,
+            "flip": false
+          },
+          {
+            "ncc": 0.226,
+            "u": 771,
+            "v": 239,
+            "flip": false
+          },
+          {
+            "ncc": 0.198,
+            "u": 497,
+            "v": 240,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-25": {
+    "id": "SJ-25",
+    "name": "后殿单扇门",
+    "scale": "1:30",
+    "size_m": [
+      2.23,
+      3.79
+    ],
+    "expected_elevs": [
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          58,
+          99
+        ],
+        "top1_ncc": 0.354,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 1,
+        "top_dets": [
+          {
+            "ncc": 0.354,
+            "u": 728,
+            "v": 377,
+            "flip": false
+          },
+          {
+            "ncc": 0.273,
+            "u": 662,
+            "v": 371,
+            "flip": false
+          },
+          {
+            "ncc": 0.241,
+            "u": 228,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "ncc": 0.215,
+            "u": 440,
+            "v": 389,
+            "flip": false
+          },
+          {
+            "ncc": 0.149,
+            "u": 333,
+            "v": 389,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          58,
+          99
+        ],
+        "top1_ncc": 0.331,
+        "count_ge_0.25": 4,
+        "count_ge_0.30": 3,
+        "top_dets": [
+          {
+            "ncc": 0.331,
+            "u": 215,
+            "v": 383,
+            "flip": false
+          },
+          {
+            "ncc": 0.306,
+            "u": 287,
+            "v": 389,
+            "flip": false
+          },
+          {
+            "ncc": 0.302,
+            "u": 626,
+            "v": 391,
+            "flip": false
+          },
+          {
+            "ncc": 0.263,
+            "u": 371,
+            "v": 374,
+            "flip": false
+          },
+          {
+            "ncc": 0.249,
+            "u": 773,
+            "v": 371,
+            "flip": false
+          },
+          {
+            "ncc": 0.207,
+            "u": 701,
+            "v": 395,
+            "flip": false
+          },
+          {
+            "ncc": 0.173,
+            "u": 536,
+            "v": 398,
+            "flip": false
+          },
+          {
+            "ncc": 0.146,
+            "u": 428,
+            "v": 398,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          38,
+          64
+        ],
+        "top1_ncc": 0.481,
+        "count_ge_0.25": 14,
+        "count_ge_0.30": 7,
+        "top_dets": [
+          {
+            "ncc": 0.481,
+            "u": 464,
+            "v": 264,
+            "flip": false
+          },
+          {
+            "ncc": 0.391,
+            "u": 846,
+            "v": 267,
+            "flip": false
+          },
+          {
+            "ncc": 0.362,
+            "u": 638,
+            "v": 247,
+            "flip": false
+          },
+          {
+            "ncc": 0.359,
+            "u": 256,
+            "v": 243,
+            "flip": false
+          },
+          {
+            "ncc": 0.347,
+            "u": 602,
+            "v": 255,
+            "flip": false
+          },
+          {
+            "ncc": 0.334,
+            "u": 116,
+            "v": 257,
+            "flip": false
+          },
+          {
+            "ncc": 0.303,
+            "u": 526,
+            "v": 243,
+            "flip": false
+          },
+          {
+            "ncc": 0.282,
+            "u": 394,
+            "v": 243,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          38,
+          64
+        ],
+        "top1_ncc": 0.606,
+        "count_ge_0.25": 10,
+        "count_ge_0.30": 7,
+        "top_dets": [
+          {
+            "ncc": 0.606,
+            "u": 524,
+            "v": 268,
+            "flip": false
+          },
+          {
+            "ncc": 0.375,
+            "u": 732,
+            "v": 266,
+            "flip": false
+          },
+          {
+            "ncc": 0.35,
+            "u": 344,
+            "v": 259,
+            "flip": false
+          },
+          {
+            "ncc": 0.342,
+            "u": 848,
+            "v": 258,
+            "flip": false
+          },
+          {
+            "ncc": 0.328,
+            "u": 376,
+            "v": 254,
+            "flip": false
+          },
+          {
+            "ncc": 0.319,
+            "u": 488,
+            "v": 258,
+            "flip": false
+          },
+          {
+            "ncc": 0.307,
+            "u": 668,
+            "v": 249,
+            "flip": false
+          },
+          {
+            "ncc": 0.285,
+            "u": 278,
+            "v": 260,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-26": {
+    "id": "SJ-26",
+    "name": "后殿圆窗1(直棂)",
+    "scale": "1:30",
+    "size_m": [
+      3.24,
+      3.5
+    ],
+    "expected_elevs": [
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1_ncc": 0.0,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": []
+      },
+      "west": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1_ncc": 0.232,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.232,
+            "u": 461,
+            "v": 405,
+            "flip": false
+          },
+          {
+            "ncc": 0.183,
+            "u": 185,
+            "v": 358,
+            "flip": false
+          },
+          {
+            "ncc": 0.177,
+            "u": 749,
+            "v": 358,
+            "flip": false
+          },
+          {
+            "ncc": 0.165,
+            "u": 593,
+            "v": 358,
+            "flip": false
+          },
+          {
+            "ncc": 0.159,
+            "u": 336,
+            "v": 358,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1_ncc": 0.617,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 2,
+        "top_dets": [
+          {
+            "ncc": 0.617,
+            "u": 379,
+            "v": 254,
+            "flip": false
+          },
+          {
+            "ncc": 0.591,
+            "u": 189,
+            "v": 254,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1_ncc": 0.593,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 2,
+        "top_dets": [
+          {
+            "ncc": 0.593,
+            "u": 778,
+            "v": 258,
+            "flip": false
+          },
+          {
+            "ncc": 0.57,
+            "u": 587,
+            "v": 258,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-27": {
+    "id": "SJ-27",
+    "name": "后殿圆窗2(卷草)",
+    "scale": "1:30",
+    "size_m": [
+      3.24,
+      3.5
+    ],
+    "expected_elevs": [
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1_ncc": 0.0,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": []
+      },
+      "west": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1_ncc": 0.19,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.19,
+            "u": 467,
+            "v": 403,
+            "flip": false
+          },
+          {
+            "ncc": 0.17,
+            "u": 677,
+            "v": 406,
+            "flip": false
+          },
+          {
+            "ncc": 0.17,
+            "u": 329,
+            "v": 406,
+            "flip": false
+          },
+          {
+            "ncc": 0.159,
+            "u": 593,
+            "v": 406,
+            "flip": false
+          },
+          {
+            "ncc": 0.149,
+            "u": 245,
+            "v": 406,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1_ncc": 0.433,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 2,
+        "top_dets": [
+          {
+            "ncc": 0.433,
+            "u": 379,
+            "v": 253,
+            "flip": false
+          },
+          {
+            "ncc": 0.428,
+            "u": 189,
+            "v": 253,
+            "flip": false
+          },
+          {
+            "ncc": 0.224,
+            "u": 694,
+            "v": 255,
+            "flip": false
+          },
+          {
+            "ncc": 0.208,
+            "u": 514,
+            "v": 243,
+            "flip": false
+          },
+          {
+            "ncc": 0.206,
+            "u": 586,
+            "v": 243,
+            "flip": false
+          },
+          {
+            "ncc": 0.18,
+            "u": 460,
+            "v": 267,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1_ncc": 0.436,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 2,
+        "top_dets": [
+          {
+            "ncc": 0.436,
+            "u": 588,
+            "v": 257,
+            "flip": false
+          },
+          {
+            "ncc": 0.435,
+            "u": 778,
+            "v": 257,
+            "flip": false
+          },
+          {
+            "ncc": 0.2,
+            "u": 382,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "ncc": 0.182,
+            "u": 674,
+            "v": 242,
+            "flip": false
+          },
+          {
+            "ncc": 0.176,
+            "u": 458,
+            "v": 258,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-28": {
+    "id": "SJ-28",
+    "name": "后殿门",
+    "scale": "1:50",
+    "size_m": [
+      5.47,
+      6.14
+    ],
+    "expected_elevs": [
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          143,
+          160
+        ],
+        "top1_ncc": 0.0,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": []
+      },
+      "west": {
+        "tmpl_px": [
+          143,
+          160
+        ],
+        "top1_ncc": 0.156,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.156,
+            "u": 458,
+            "v": 328,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          93,
+          104
+        ],
+        "top1_ncc": 0.422,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 1,
+        "top_dets": [
+          {
+            "ncc": 0.422,
+            "u": 266,
+            "v": 223,
+            "flip": false
+          },
+          {
+            "ncc": 0.252,
+            "u": 380,
+            "v": 218,
+            "flip": false
+          },
+          {
+            "ncc": 0.21,
+            "u": 191,
+            "v": 229,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          93,
+          104
+        ],
+        "top1_ncc": 0.232,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.232,
+            "u": 791,
+            "v": 224,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-29": {
+    "id": "SJ-29",
+    "name": "后殿门罩(室内)",
+    "scale": "1:40",
+    "size_m": [
+      5.33,
+      4.67
+    ],
+    "expected_elevs": [],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          140,
+          122
+        ],
+        "top1_ncc": 0.445,
+        "count_ge_0.25": 3,
+        "count_ge_0.30": 3,
+        "top_dets": [
+          {
+            "ncc": 0.445,
+            "u": 323,
+            "v": 351,
+            "flip": false
+          },
+          {
+            "ncc": 0.423,
+            "u": 635,
+            "v": 350,
+            "flip": false
+          },
+          {
+            "ncc": 0.411,
+            "u": 455,
+            "v": 350,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          139,
+          122
+        ],
+        "top1_ncc": 0.284,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.284,
+            "u": 629,
+            "v": 374,
+            "flip": false
+          },
+          {
+            "ncc": 0.264,
+            "u": 215,
+            "v": 374,
+            "flip": false
+          },
+          {
+            "ncc": 0.198,
+            "u": 527,
+            "v": 381,
+            "flip": false
+          },
+          {
+            "ncc": 0.193,
+            "u": 326,
+            "v": 381,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          91,
+          79
+        ],
+        "top1_ncc": 0.327,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 1,
+        "top_dets": [
+          {
+            "ncc": 0.327,
+            "u": 793,
+            "v": 247,
+            "flip": false
+          },
+          {
+            "ncc": 0.269,
+            "u": 596,
+            "v": 255,
+            "flip": false
+          },
+          {
+            "ncc": 0.202,
+            "u": 233,
+            "v": 255,
+            "flip": false
+          },
+          {
+            "ncc": 0.198,
+            "u": 725,
+            "v": 242,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          91,
+          79
+        ],
+        "top1_ncc": 0.395,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 1,
+        "top_dets": [
+          {
+            "ncc": 0.395,
+            "u": 149,
+            "v": 249,
+            "flip": false
+          },
+          {
+            "ncc": 0.274,
+            "u": 665,
+            "v": 255,
+            "flip": false
+          },
+          {
+            "ncc": 0.173,
+            "u": 425,
+            "v": 254,
+            "flip": false
+          },
+          {
+            "ncc": 0.171,
+            "u": 266,
+            "v": 239,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-30": {
+    "id": "SJ-30",
+    "name": "抱厦柱头科",
+    "scale": "1:10",
+    "size_m": [
+      0.83,
+      0.59
+    ],
+    "expected_elevs": [
+      "east",
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          22,
+          15
+        ],
+        "top1_ncc": 0.572,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 25,
+        "top_dets": [
+          {
+            "ncc": 0.572,
+            "u": 514,
+            "v": 358,
+            "flip": false
+          },
+          {
+            "ncc": 0.549,
+            "u": 418,
+            "v": 358,
+            "flip": false
+          },
+          {
+            "ncc": 0.526,
+            "u": 612,
+            "v": 358,
+            "flip": false
+          },
+          {
+            "ncc": 0.52,
+            "u": 586,
+            "v": 358,
+            "flip": false
+          },
+          {
+            "ncc": 0.477,
+            "u": 368,
+            "v": 358,
+            "flip": false
+          },
+          {
+            "ncc": 0.442,
+            "u": 322,
+            "v": 358,
+            "flip": false
+          },
+          {
+            "ncc": 0.438,
+            "u": 728,
+            "v": 358,
+            "flip": false
+          },
+          {
+            "ncc": 0.432,
+            "u": 748,
+            "v": 358,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          22,
+          16
+        ],
+        "top1_ncc": 0.382,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 23,
+        "top_dets": [
+          {
+            "ncc": 0.382,
+            "u": 756,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "ncc": 0.36,
+            "u": 733,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "ncc": 0.348,
+            "u": 402,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "ncc": 0.346,
+            "u": 318,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "ncc": 0.344,
+            "u": 240,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "ncc": 0.339,
+            "u": 594,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "ncc": 0.336,
+            "u": 678,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "ncc": 0.335,
+            "u": 572,
+            "v": 352,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          14,
+          10
+        ],
+        "top1_ncc": 0.678,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 25,
+        "top_dets": [
+          {
+            "ncc": 0.678,
+            "u": 790,
+            "v": 251,
+            "flip": false
+          },
+          {
+            "ncc": 0.643,
+            "u": 814,
+            "v": 251,
+            "flip": false
+          },
+          {
+            "ncc": 0.602,
+            "u": 647,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "ncc": 0.598,
+            "u": 626,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "ncc": 0.536,
+            "u": 837,
+            "v": 251,
+            "flip": false
+          },
+          {
+            "ncc": 0.487,
+            "u": 690,
+            "v": 243,
+            "flip": false
+          },
+          {
+            "ncc": 0.487,
+            "u": 634,
+            "v": 243,
+            "flip": false
+          },
+          {
+            "ncc": 0.487,
+            "u": 620,
+            "v": 243,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          14,
+          10
+        ],
+        "top1_ncc": 0.796,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 25,
+        "top_dets": [
+          {
+            "ncc": 0.796,
+            "u": 222,
+            "v": 254,
+            "flip": false
+          },
+          {
+            "ncc": 0.717,
+            "u": 198,
+            "v": 254,
+            "flip": false
+          },
+          {
+            "ncc": 0.596,
+            "u": 174,
+            "v": 254,
+            "flip": false
+          },
+          {
+            "ncc": 0.519,
+            "u": 388,
+            "v": 263,
+            "flip": false
+          },
+          {
+            "ncc": 0.508,
+            "u": 690,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "ncc": 0.5,
+            "u": 848,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "ncc": 0.498,
+            "u": 562,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "ncc": 0.497,
+            "u": 814,
+            "v": 236,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-31": {
+    "id": "SJ-31",
+    "name": "抱厦平身科",
+    "scale": "1:10",
+    "size_m": [
+      0.91,
+      0.59
+    ],
+    "expected_elevs": [
+      "east",
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          24,
+          15
+        ],
+        "top1_ncc": 0.482,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 24,
+        "top_dets": [
+          {
+            "ncc": 0.482,
+            "u": 341,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.481,
+            "u": 661,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.48,
+            "u": 443,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.479,
+            "u": 685,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.441,
+            "u": 297,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.43,
+            "u": 416,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.426,
+            "u": 584,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.425,
+            "u": 321,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          24,
+          16
+        ],
+        "top1_ncc": 0.379,
+        "count_ge_0.25": 24,
+        "count_ge_0.30": 13,
+        "top_dets": [
+          {
+            "ncc": 0.379,
+            "u": 707,
+            "v": 378,
+            "flip": false
+          },
+          {
+            "ncc": 0.354,
+            "u": 369,
+            "v": 379,
+            "flip": false
+          },
+          {
+            "ncc": 0.34,
+            "u": 622,
+            "v": 379,
+            "flip": false
+          },
+          {
+            "ncc": 0.321,
+            "u": 220,
+            "v": 377,
+            "flip": false
+          },
+          {
+            "ncc": 0.319,
+            "u": 297,
+            "v": 378,
+            "flip": false
+          },
+          {
+            "ncc": 0.319,
+            "u": 456,
+            "v": 379,
+            "flip": false
+          },
+          {
+            "ncc": 0.314,
+            "u": 537,
+            "v": 379,
+            "flip": false
+          },
+          {
+            "ncc": 0.308,
+            "u": 498,
+            "v": 374,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          15,
+          10
+        ],
+        "top1_ncc": 0.562,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 25,
+        "top_dets": [
+          {
+            "ncc": 0.562,
+            "u": 837,
+            "v": 249,
+            "flip": false
+          },
+          {
+            "ncc": 0.521,
+            "u": 813,
+            "v": 249,
+            "flip": false
+          },
+          {
+            "ncc": 0.501,
+            "u": 602,
+            "v": 259,
+            "flip": false
+          },
+          {
+            "ncc": 0.498,
+            "u": 790,
+            "v": 249,
+            "flip": false
+          },
+          {
+            "ncc": 0.491,
+            "u": 702,
+            "v": 238,
+            "flip": false
+          },
+          {
+            "ncc": 0.469,
+            "u": 624,
+            "v": 259,
+            "flip": false
+          },
+          {
+            "ncc": 0.466,
+            "u": 647,
+            "v": 259,
+            "flip": false
+          },
+          {
+            "ncc": 0.458,
+            "u": 356,
+            "v": 249,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          15,
+          10
+        ],
+        "top1_ncc": 0.579,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 25,
+        "top_dets": [
+          {
+            "ncc": 0.579,
+            "u": 221,
+            "v": 253,
+            "flip": false
+          },
+          {
+            "ncc": 0.52,
+            "u": 349,
+            "v": 242,
+            "flip": false
+          },
+          {
+            "ncc": 0.516,
+            "u": 273,
+            "v": 245,
+            "flip": false
+          },
+          {
+            "ncc": 0.508,
+            "u": 815,
+            "v": 250,
+            "flip": false
+          },
+          {
+            "ncc": 0.507,
+            "u": 304,
+            "v": 242,
+            "flip": false
+          },
+          {
+            "ncc": 0.504,
+            "u": 784,
+            "v": 250,
+            "flip": false
+          },
+          {
+            "ncc": 0.493,
+            "u": 593,
+            "v": 250,
+            "flip": false
+          },
+          {
+            "ncc": 0.49,
+            "u": 688,
+            "v": 250,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-32": {
+    "id": "SJ-32",
+    "name": "抱厦角科",
+    "scale": "1:15",
+    "size_m": [
+      1.14,
+      1.14
+    ],
+    "expected_elevs": [
+      "east",
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          30,
+          30
+        ],
+        "top1_ncc": 0.33,
+        "count_ge_0.25": 22,
+        "count_ge_0.30": 6,
+        "top_dets": [
+          {
+            "ncc": 0.33,
+            "u": 462,
+            "v": 343,
+            "flip": true
+          },
+          {
+            "ncc": 0.328,
+            "u": 388,
+            "v": 343,
+            "flip": true
+          },
+          {
+            "ncc": 0.316,
+            "u": 609,
+            "v": 343,
+            "flip": false
+          },
+          {
+            "ncc": 0.309,
+            "u": 413,
+            "v": 343,
+            "flip": true
+          },
+          {
+            "ncc": 0.306,
+            "u": 581,
+            "v": 343,
+            "flip": true
+          },
+          {
+            "ncc": 0.306,
+            "u": 784,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "ncc": 0.299,
+            "u": 677,
+            "v": 343,
+            "flip": true
+          },
+          {
+            "ncc": 0.299,
+            "u": 509,
+            "v": 343,
+            "flip": true
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          30,
+          30
+        ],
+        "top1_ncc": 0.275,
+        "count_ge_0.25": 5,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.275,
+            "u": 234,
+            "v": 371,
+            "flip": false
+          },
+          {
+            "ncc": 0.265,
+            "u": 282,
+            "v": 374,
+            "flip": false
+          },
+          {
+            "ncc": 0.264,
+            "u": 717,
+            "v": 373,
+            "flip": true
+          },
+          {
+            "ncc": 0.254,
+            "u": 366,
+            "v": 375,
+            "flip": false
+          },
+          {
+            "ncc": 0.251,
+            "u": 498,
+            "v": 368,
+            "flip": true
+          },
+          {
+            "ncc": 0.246,
+            "u": 320,
+            "v": 368,
+            "flip": false
+          },
+          {
+            "ncc": 0.241,
+            "u": 404,
+            "v": 368,
+            "flip": false
+          },
+          {
+            "ncc": 0.241,
+            "u": 574,
+            "v": 368,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          19,
+          19
+        ],
+        "top1_ncc": 0.474,
+        "count_ge_0.25": 21,
+        "count_ge_0.30": 13,
+        "top_dets": [
+          {
+            "ncc": 0.474,
+            "u": 303,
+            "v": 251,
+            "flip": true
+          },
+          {
+            "ncc": 0.468,
+            "u": 275,
+            "v": 251,
+            "flip": false
+          },
+          {
+            "ncc": 0.402,
+            "u": 343,
+            "v": 251,
+            "flip": false
+          },
+          {
+            "ncc": 0.379,
+            "u": 812,
+            "v": 242,
+            "flip": false
+          },
+          {
+            "ncc": 0.363,
+            "u": 724,
+            "v": 237,
+            "flip": true
+          },
+          {
+            "ncc": 0.354,
+            "u": 836,
+            "v": 241,
+            "flip": false
+          },
+          {
+            "ncc": 0.353,
+            "u": 789,
+            "v": 241,
+            "flip": false
+          },
+          {
+            "ncc": 0.347,
+            "u": 864,
+            "v": 240,
+            "flip": true
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          19,
+          19
+        ],
+        "top1_ncc": 0.481,
+        "count_ge_0.25": 22,
+        "count_ge_0.30": 13,
+        "top_dets": [
+          {
+            "ncc": 0.481,
+            "u": 704,
+            "v": 254,
+            "flip": false
+          },
+          {
+            "ncc": 0.447,
+            "u": 733,
+            "v": 254,
+            "flip": true
+          },
+          {
+            "ncc": 0.379,
+            "u": 220,
+            "v": 245,
+            "flip": false
+          },
+          {
+            "ncc": 0.366,
+            "u": 284,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "ncc": 0.345,
+            "u": 122,
+            "v": 238,
+            "flip": true
+          },
+          {
+            "ncc": 0.335,
+            "u": 195,
+            "v": 245,
+            "flip": true
+          },
+          {
+            "ncc": 0.331,
+            "u": 524,
+            "v": 243,
+            "flip": true
+          },
+          {
+            "ncc": 0.329,
+            "u": 667,
+            "v": 254,
+            "flip": true
+          }
+        ]
+      }
+    }
+  },
+  "SJ-33": {
+    "id": "SJ-33",
+    "name": "前殿柱头科",
+    "scale": "1:10",
+    "size_m": [
+      0.69,
+      0.36
+    ],
+    "expected_elevs": [
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1_ncc": 0.323,
+        "count_ge_0.25": 12,
+        "count_ge_0.30": 4,
+        "top_dets": [
+          {
+            "ncc": 0.323,
+            "u": 420,
+            "v": 303,
+            "flip": false
+          },
+          {
+            "ncc": 0.307,
+            "u": 544,
+            "v": 298,
+            "flip": false
+          },
+          {
+            "ncc": 0.306,
+            "u": 484,
+            "v": 317,
+            "flip": false
+          },
+          {
+            "ncc": 0.302,
+            "u": 442,
+            "v": 298,
+            "flip": false
+          },
+          {
+            "ncc": 0.296,
+            "u": 594,
+            "v": 316,
+            "flip": false
+          },
+          {
+            "ncc": 0.284,
+            "u": 630,
+            "v": 325,
+            "flip": false
+          },
+          {
+            "ncc": 0.282,
+            "u": 376,
+            "v": 326,
+            "flip": false
+          },
+          {
+            "ncc": 0.281,
+            "u": 580,
+            "v": 324,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1_ncc": 0.355,
+        "count_ge_0.25": 19,
+        "count_ge_0.30": 4,
+        "top_dets": [
+          {
+            "ncc": 0.355,
+            "u": 374,
+            "v": 382,
+            "flip": false
+          },
+          {
+            "ncc": 0.343,
+            "u": 288,
+            "v": 382,
+            "flip": false
+          },
+          {
+            "ncc": 0.329,
+            "u": 336,
+            "v": 338,
+            "flip": false
+          },
+          {
+            "ncc": 0.327,
+            "u": 711,
+            "v": 383,
+            "flip": false
+          },
+          {
+            "ncc": 0.299,
+            "u": 292,
+            "v": 338,
+            "flip": false
+          },
+          {
+            "ncc": 0.292,
+            "u": 676,
+            "v": 344,
+            "flip": false
+          },
+          {
+            "ncc": 0.279,
+            "u": 242,
+            "v": 344,
+            "flip": false
+          },
+          {
+            "ncc": 0.278,
+            "u": 542,
+            "v": 382,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          12,
+          6
+        ],
+        "top1_ncc": 0.565,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 25,
+        "top_dets": [
+          {
+            "ncc": 0.565,
+            "u": 749,
+            "v": 246,
+            "flip": false
+          },
+          {
+            "ncc": 0.548,
+            "u": 168,
+            "v": 233,
+            "flip": false
+          },
+          {
+            "ncc": 0.502,
+            "u": 802,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "ncc": 0.472,
+            "u": 388,
+            "v": 233,
+            "flip": false
+          },
+          {
+            "ncc": 0.467,
+            "u": 474,
+            "v": 250,
+            "flip": false
+          },
+          {
+            "ncc": 0.457,
+            "u": 357,
+            "v": 250,
+            "flip": false
+          },
+          {
+            "ncc": 0.451,
+            "u": 146,
+            "v": 214,
+            "flip": false
+          },
+          {
+            "ncc": 0.441,
+            "u": 292,
+            "v": 233,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          12,
+          6
+        ],
+        "top1_ncc": 0.626,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 25,
+        "top_dets": [
+          {
+            "ncc": 0.626,
+            "u": 350,
+            "v": 235,
+            "flip": false
+          },
+          {
+            "ncc": 0.592,
+            "u": 468,
+            "v": 234,
+            "flip": false
+          },
+          {
+            "ncc": 0.56,
+            "u": 306,
+            "v": 235,
+            "flip": false
+          },
+          {
+            "ncc": 0.538,
+            "u": 424,
+            "v": 234,
+            "flip": false
+          },
+          {
+            "ncc": 0.508,
+            "u": 540,
+            "v": 254,
+            "flip": false
+          },
+          {
+            "ncc": 0.469,
+            "u": 267,
+            "v": 249,
+            "flip": false
+          },
+          {
+            "ncc": 0.452,
+            "u": 493,
+            "v": 245,
+            "flip": false
+          },
+          {
+            "ncc": 0.411,
+            "u": 210,
+            "v": 235,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-34": {
+    "id": "SJ-34",
+    "name": "前殿平身科",
+    "scale": "1:10",
+    "size_m": [
+      0.71,
+      0.36
+    ],
+    "expected_elevs": [
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1_ncc": 0.449,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 21,
+        "top_dets": [
+          {
+            "ncc": 0.449,
+            "u": 322,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.402,
+            "u": 728,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.399,
+            "u": 685,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.388,
+            "u": 393,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.385,
+            "u": 613,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.384,
+            "u": 637,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.383,
+            "u": 467,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "ncc": 0.377,
+            "u": 539,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1_ncc": 0.401,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 14,
+        "top_dets": [
+          {
+            "ncc": 0.401,
+            "u": 507,
+            "v": 378,
+            "flip": false
+          },
+          {
+            "ncc": 0.392,
+            "u": 592,
+            "v": 378,
+            "flip": false
+          },
+          {
+            "ncc": 0.392,
+            "u": 423,
+            "v": 378,
+            "flip": false
+          },
+          {
+            "ncc": 0.39,
+            "u": 338,
+            "v": 378,
+            "flip": false
+          },
+          {
+            "ncc": 0.388,
+            "u": 676,
+            "v": 378,
+            "flip": false
+          },
+          {
+            "ncc": 0.375,
+            "u": 407,
+            "v": 378,
+            "flip": false
+          },
+          {
+            "ncc": 0.371,
+            "u": 493,
+            "v": 378,
+            "flip": false
+          },
+          {
+            "ncc": 0.37,
+            "u": 323,
+            "v": 378,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          12,
+          6
+        ],
+        "top1_ncc": 0.596,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 25,
+        "top_dets": [
+          {
+            "ncc": 0.596,
+            "u": 790,
+            "v": 250,
+            "flip": false
+          },
+          {
+            "ncc": 0.578,
+            "u": 815,
+            "v": 250,
+            "flip": false
+          },
+          {
+            "ncc": 0.557,
+            "u": 602,
+            "v": 238,
+            "flip": false
+          },
+          {
+            "ncc": 0.54,
+            "u": 548,
+            "v": 238,
+            "flip": false
+          },
+          {
+            "ncc": 0.532,
+            "u": 649,
+            "v": 238,
+            "flip": false
+          },
+          {
+            "ncc": 0.524,
+            "u": 439,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "ncc": 0.517,
+            "u": 302,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "ncc": 0.516,
+            "u": 158,
+            "v": 232,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          12,
+          6
+        ],
+        "top1_ncc": 0.611,
+        "count_ge_0.25": 25,
+        "count_ge_0.30": 25,
+        "top_dets": [
+          {
+            "ncc": 0.611,
+            "u": 690,
+            "v": 235,
+            "flip": false
+          },
+          {
+            "ncc": 0.602,
+            "u": 624,
+            "v": 253,
+            "flip": false
+          },
+          {
+            "ncc": 0.585,
+            "u": 690,
+            "v": 253,
+            "flip": false
+          },
+          {
+            "ncc": 0.575,
+            "u": 596,
+            "v": 253,
+            "flip": false
+          },
+          {
+            "ncc": 0.575,
+            "u": 818,
+            "v": 253,
+            "flip": false
+          },
+          {
+            "ncc": 0.572,
+            "u": 848,
+            "v": 253,
+            "flip": false
+          },
+          {
+            "ncc": 0.569,
+            "u": 848,
+            "v": 235,
+            "flip": false
+          },
+          {
+            "ncc": 0.559,
+            "u": 754,
+            "v": 235,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-35": {
+    "id": "SJ-35",
+    "name": "前殿角科",
+    "scale": "1:10",
+    "size_m": [
+      0.67,
+      0.49
+    ],
+    "expected_elevs": [
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          18,
+          13
+        ],
+        "top1_ncc": 0.44,
+        "count_ge_0.25": 41,
+        "count_ge_0.30": 34,
+        "top_dets": [
+          {
+            "ncc": 0.44,
+            "u": 829,
+            "v": 312,
+            "flip": true
+          },
+          {
+            "ncc": 0.437,
+            "u": 179,
+            "v": 312,
+            "flip": false
+          },
+          {
+            "ncc": 0.413,
+            "u": 819,
+            "v": 293,
+            "flip": true
+          },
+          {
+            "ncc": 0.401,
+            "u": 799,
+            "v": 340,
+            "flip": true
+          },
+          {
+            "ncc": 0.398,
+            "u": 211,
+            "v": 340,
+            "flip": false
+          },
+          {
+            "ncc": 0.394,
+            "u": 188,
+            "v": 293,
+            "flip": false
+          },
+          {
+            "ncc": 0.381,
+            "u": 780,
+            "v": 324,
+            "flip": true
+          },
+          {
+            "ncc": 0.372,
+            "u": 254,
+            "v": 301,
+            "flip": true
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          18,
+          13
+        ],
+        "top1_ncc": 0.462,
+        "count_ge_0.25": 40,
+        "count_ge_0.30": 38,
+        "top_dets": [
+          {
+            "ncc": 0.462,
+            "u": 282,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "ncc": 0.44,
+            "u": 717,
+            "v": 336,
+            "flip": true
+          },
+          {
+            "ncc": 0.434,
+            "u": 182,
+            "v": 316,
+            "flip": false
+          },
+          {
+            "ncc": 0.43,
+            "u": 818,
+            "v": 316,
+            "flip": true
+          },
+          {
+            "ncc": 0.37,
+            "u": 244,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "ncc": 0.36,
+            "u": 312,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "ncc": 0.36,
+            "u": 564,
+            "v": 380,
+            "flip": true
+          },
+          {
+            "ncc": 0.358,
+            "u": 648,
+            "v": 380,
+            "flip": true
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          11,
+          8
+        ],
+        "top1_ncc": 0.563,
+        "count_ge_0.25": 35,
+        "count_ge_0.30": 35,
+        "top_dets": [
+          {
+            "ncc": 0.563,
+            "u": 857,
+            "v": 246,
+            "flip": false
+          },
+          {
+            "ncc": 0.545,
+            "u": 776,
+            "v": 221,
+            "flip": true
+          },
+          {
+            "ncc": 0.528,
+            "u": 810,
+            "v": 246,
+            "flip": false
+          },
+          {
+            "ncc": 0.521,
+            "u": 121,
+            "v": 208,
+            "flip": false
+          },
+          {
+            "ncc": 0.517,
+            "u": 794,
+            "v": 246,
+            "flip": true
+          },
+          {
+            "ncc": 0.517,
+            "u": 836,
+            "v": 246,
+            "flip": false
+          },
+          {
+            "ncc": 0.503,
+            "u": 376,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "ncc": 0.503,
+            "u": 357,
+            "v": 250,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          11,
+          8
+        ],
+        "top1_ncc": 0.577,
+        "count_ge_0.25": 33,
+        "count_ge_0.30": 33,
+        "top_dets": [
+          {
+            "ncc": 0.577,
+            "u": 238,
+            "v": 225,
+            "flip": false
+          },
+          {
+            "ncc": 0.571,
+            "u": 264,
+            "v": 250,
+            "flip": true
+          },
+          {
+            "ncc": 0.558,
+            "u": 120,
+            "v": 243,
+            "flip": false
+          },
+          {
+            "ncc": 0.536,
+            "u": 539,
+            "v": 225,
+            "flip": true
+          },
+          {
+            "ncc": 0.53,
+            "u": 530,
+            "v": 248,
+            "flip": true
+          },
+          {
+            "ncc": 0.489,
+            "u": 150,
+            "v": 233,
+            "flip": false
+          },
+          {
+            "ncc": 0.486,
+            "u": 279,
+            "v": 233,
+            "flip": false
+          },
+          {
+            "ncc": 0.47,
+            "u": 496,
+            "v": 233,
+            "flip": true
+          }
+        ]
+      }
+    }
+  },
+  "SJ-36": {
+    "id": "SJ-36",
+    "name": "前殿脊(鸱吻)",
+    "scale": "1:20",
+    "size_m": [
+      1.22,
+      1.56
+    ],
+    "expected_elevs": [
+      "east",
+      "west",
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          32,
+          41
+        ],
+        "top1_ncc": 0.738,
+        "count_ge_0.25": 17,
+        "count_ge_0.30": 7,
+        "top_dets": [
+          {
+            "ncc": 0.738,
+            "u": 245,
+            "v": 152,
+            "flip": true
+          },
+          {
+            "ncc": 0.721,
+            "u": 748,
+            "v": 152,
+            "flip": false
+          },
+          {
+            "ncc": 0.349,
+            "u": 302,
+            "v": 150,
+            "flip": false
+          },
+          {
+            "ncc": 0.342,
+            "u": 683,
+            "v": 149,
+            "flip": false
+          },
+          {
+            "ncc": 0.332,
+            "u": 656,
+            "v": 150,
+            "flip": false
+          },
+          {
+            "ncc": 0.328,
+            "u": 339,
+            "v": 149,
+            "flip": true
+          },
+          {
+            "ncc": 0.311,
+            "u": 713,
+            "v": 150,
+            "flip": true
+          },
+          {
+            "ncc": 0.3,
+            "u": 548,
+            "v": 149,
+            "flip": true
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          32,
+          41
+        ],
+        "top1_ncc": 0.31,
+        "count_ge_0.25": 2,
+        "count_ge_0.30": 1,
+        "top_dets": [
+          {
+            "ncc": 0.31,
+            "u": 714,
+            "v": 194,
+            "flip": true
+          },
+          {
+            "ncc": 0.3,
+            "u": 272,
+            "v": 194,
+            "flip": false
+          },
+          {
+            "ncc": 0.249,
+            "u": 301,
+            "v": 191,
+            "flip": false
+          },
+          {
+            "ncc": 0.248,
+            "u": 684,
+            "v": 191,
+            "flip": true
+          },
+          {
+            "ncc": 0.244,
+            "u": 352,
+            "v": 141,
+            "flip": false
+          },
+          {
+            "ncc": 0.243,
+            "u": 639,
+            "v": 148,
+            "flip": true
+          },
+          {
+            "ncc": 0.235,
+            "u": 324,
+            "v": 169,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          21,
+          27
+        ],
+        "top1_ncc": 0.38,
+        "count_ge_0.25": 12,
+        "count_ge_0.30": 12,
+        "top_dets": [
+          {
+            "ncc": 0.38,
+            "u": 200,
+            "v": 129,
+            "flip": false
+          },
+          {
+            "ncc": 0.378,
+            "u": 411,
+            "v": 129,
+            "flip": true
+          },
+          {
+            "ncc": 0.366,
+            "u": 616,
+            "v": 97,
+            "flip": false
+          },
+          {
+            "ncc": 0.355,
+            "u": 218,
+            "v": 129,
+            "flip": false
+          },
+          {
+            "ncc": 0.351,
+            "u": 390,
+            "v": 127,
+            "flip": true
+          },
+          {
+            "ncc": 0.348,
+            "u": 244,
+            "v": 109,
+            "flip": false
+          },
+          {
+            "ncc": 0.346,
+            "u": 374,
+            "v": 115,
+            "flip": true
+          },
+          {
+            "ncc": 0.336,
+            "u": 642,
+            "v": 121,
+            "flip": true
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          21,
+          27
+        ],
+        "top1_ncc": 0.42,
+        "count_ge_0.25": 13,
+        "count_ge_0.30": 12,
+        "top_dets": [
+          {
+            "ncc": 0.42,
+            "u": 595,
+            "v": 132,
+            "flip": false
+          },
+          {
+            "ncc": 0.411,
+            "u": 806,
+            "v": 132,
+            "flip": true
+          },
+          {
+            "ncc": 0.374,
+            "u": 388,
+            "v": 100,
+            "flip": true
+          },
+          {
+            "ncc": 0.353,
+            "u": 764,
+            "v": 114,
+            "flip": true
+          },
+          {
+            "ncc": 0.35,
+            "u": 622,
+            "v": 126,
+            "flip": false
+          },
+          {
+            "ncc": 0.35,
+            "u": 788,
+            "v": 132,
+            "flip": true
+          },
+          {
+            "ncc": 0.34,
+            "u": 644,
+            "v": 108,
+            "flip": false
+          },
+          {
+            "ncc": 0.338,
+            "u": 412,
+            "v": 130,
+            "flip": true
+          }
+        ]
+      }
+    }
+  },
+  "SJ-37": {
+    "id": "SJ-37",
+    "name": "后殿正脊(全脊)",
+    "scale": "1:30",
+    "size_m": [
+      8.13,
+      3.24
+    ],
+    "expected_elevs": [
+      "east",
+      "west"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          213,
+          84
+        ],
+        "top1_ncc": 0.764,
+        "count_ge_0.25": 1,
+        "count_ge_0.30": 1,
+        "top_dets": [
+          {
+            "ncc": 0.764,
+            "u": 407,
+            "v": 25,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          213,
+          84
+        ],
+        "top1_ncc": 0.809,
+        "count_ge_0.25": 1,
+        "count_ge_0.30": 1,
+        "top_dets": [
+          {
+            "ncc": 0.809,
+            "u": 402,
+            "v": 48,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          139,
+          55
+        ],
+        "top1_ncc": 0.157,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.157,
+            "u": 243,
+            "v": 19,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          139,
+          55
+        ],
+        "top1_ncc": 0.169,
+        "count_ge_0.25": 0,
+        "count_ge_0.30": 0,
+        "top_dets": [
+          {
+            "ncc": 0.169,
+            "u": 639,
+            "v": 22,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-38": {
+    "id": "SJ-38",
+    "name": "后殿垂脊(垂兽)",
+    "scale": "1:40",
+    "size_m": [
+      1.6,
+      1.78
+    ],
+    "expected_elevs": [
+      "south",
+      "north"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          42,
+          46
+        ],
+        "top1_ncc": 0.421,
+        "count_ge_0.25": 15,
+        "count_ge_0.30": 12,
+        "top_dets": [
+          {
+            "ncc": 0.421,
+            "u": 338,
+            "v": 159,
+            "flip": false
+          },
+          {
+            "ncc": 0.396,
+            "u": 289,
+            "v": 159,
+            "flip": true
+          },
+          {
+            "ncc": 0.383,
+            "u": 648,
+            "v": 159,
+            "flip": true
+          },
+          {
+            "ncc": 0.369,
+            "u": 497,
+            "v": 59,
+            "flip": true
+          },
+          {
+            "ncc": 0.355,
+            "u": 705,
+            "v": 159,
+            "flip": false
+          },
+          {
+            "ncc": 0.348,
+            "u": 412,
+            "v": 159,
+            "flip": false
+          },
+          {
+            "ncc": 0.339,
+            "u": 369,
+            "v": 159,
+            "flip": false
+          },
+          {
+            "ncc": 0.329,
+            "u": 492,
+            "v": 159,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          42,
+          46
+        ],
+        "top1_ncc": 0.353,
+        "count_ge_0.25": 19,
+        "count_ge_0.30": 1,
+        "top_dets": [
+          {
+            "ncc": 0.353,
+            "u": 491,
+            "v": 83,
+            "flip": true
+          },
+          {
+            "ncc": 0.298,
+            "u": 548,
+            "v": 315,
+            "flip": true
+          },
+          {
+            "ncc": 0.296,
+            "u": 186,
+            "v": 294,
+            "flip": true
+          },
+          {
+            "ncc": 0.295,
+            "u": 790,
+            "v": 294,
+            "flip": false
+          },
+          {
+            "ncc": 0.291,
+            "u": 271,
+            "v": 310,
+            "flip": true
+          },
+          {
+            "ncc": 0.29,
+            "u": 416,
+            "v": 315,
+            "flip": true
+          },
+          {
+            "ncc": 0.287,
+            "u": 458,
+            "v": 85,
+            "flip": true
+          },
+          {
+            "ncc": 0.286,
+            "u": 446,
+            "v": 315,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          27,
+          30
+        ],
+        "top1_ncc": 0.428,
+        "count_ge_0.25": 31,
+        "count_ge_0.30": 25,
+        "top_dets": [
+          {
+            "ncc": 0.428,
+            "u": 736,
+            "v": 190,
+            "flip": true
+          },
+          {
+            "ncc": 0.389,
+            "u": 836,
+            "v": 211,
+            "flip": true
+          },
+          {
+            "ncc": 0.382,
+            "u": 397,
+            "v": 208,
+            "flip": false
+          },
+          {
+            "ncc": 0.374,
+            "u": 120,
+            "v": 188,
+            "flip": false
+          },
+          {
+            "ncc": 0.373,
+            "u": 206,
+            "v": 208,
+            "flip": true
+          },
+          {
+            "ncc": 0.359,
+            "u": 356,
+            "v": 208,
+            "flip": false
+          },
+          {
+            "ncc": 0.355,
+            "u": 300,
+            "v": 208,
+            "flip": true
+          },
+          {
+            "ncc": 0.349,
+            "u": 266,
+            "v": 208,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          27,
+          30
+        ],
+        "top1_ncc": 0.424,
+        "count_ge_0.25": 31,
+        "count_ge_0.30": 29,
+        "top_dets": [
+          {
+            "ncc": 0.424,
+            "u": 261,
+            "v": 194,
+            "flip": false
+          },
+          {
+            "ncc": 0.401,
+            "u": 399,
+            "v": 217,
+            "flip": true
+          },
+          {
+            "ncc": 0.4,
+            "u": 480,
+            "v": 217,
+            "flip": false
+          },
+          {
+            "ncc": 0.4,
+            "u": 317,
+            "v": 217,
+            "flip": true
+          },
+          {
+            "ncc": 0.398,
+            "u": 164,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "ncc": 0.394,
+            "u": 442,
+            "v": 217,
+            "flip": true
+          },
+          {
+            "ncc": 0.391,
+            "u": 380,
+            "v": 217,
+            "flip": true
+          },
+          {
+            "ncc": 0.361,
+            "u": 296,
+            "v": 197,
+            "flip": false
+          }
+        ]
+      }
+    }
+  },
+  "SJ-39": {
+    "id": "SJ-39",
+    "name": "南大寺披水",
+    "scale": "1:20",
+    "size_m": [
+      1.68,
+      1.84
+    ],
+    "expected_elevs": [
+      "east"
+    ],
+    "matches": {
+      "east": {
+        "tmpl_px": [
+          44,
+          48
+        ],
+        "top1_ncc": 0.38,
+        "count_ge_0.25": 10,
+        "count_ge_0.30": 7,
+        "top_dets": [
+          {
+            "ncc": 0.38,
+            "u": 722,
+            "v": 337,
+            "flip": true
+          },
+          {
+            "ncc": 0.359,
+            "u": 412,
+            "v": 337,
+            "flip": true
+          },
+          {
+            "ncc": 0.354,
+            "u": 276,
+            "v": 337,
+            "flip": true
+          },
+          {
+            "ncc": 0.329,
+            "u": 542,
+            "v": 337,
+            "flip": true
+          },
+          {
+            "ncc": 0.32,
+            "u": 360,
+            "v": 337,
+            "flip": true
+          },
+          {
+            "ncc": 0.319,
+            "u": 318,
+            "v": 337,
+            "flip": true
+          },
+          {
+            "ncc": 0.308,
+            "u": 506,
+            "v": 337,
+            "flip": true
+          },
+          {
+            "ncc": 0.289,
+            "u": 667,
+            "v": 337,
+            "flip": true
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          44,
+          48
+        ],
+        "top1_ncc": 0.316,
+        "count_ge_0.25": 14,
+        "count_ge_0.30": 3,
+        "top_dets": [
+          {
+            "ncc": 0.316,
+            "u": 464,
+            "v": 388,
+            "flip": false
+          },
+          {
+            "ncc": 0.307,
+            "u": 372,
+            "v": 367,
+            "flip": false
+          },
+          {
+            "ncc": 0.302,
+            "u": 540,
+            "v": 388,
+            "flip": false
+          },
+          {
+            "ncc": 0.299,
+            "u": 608,
+            "v": 368,
+            "flip": true
+          },
+          {
+            "ncc": 0.292,
+            "u": 288,
+            "v": 367,
+            "flip": false
+          },
+          {
+            "ncc": 0.286,
+            "u": 244,
+            "v": 365,
+            "flip": false
+          },
+          {
+            "ncc": 0.275,
+            "u": 729,
+            "v": 366,
+            "flip": true
+          },
+          {
+            "ncc": 0.275,
+            "u": 793,
+            "v": 407,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          29,
+          31
+        ],
+        "top1_ncc": 0.443,
+        "count_ge_0.25": 10,
+        "count_ge_0.30": 4,
+        "top_dets": [
+          {
+            "ncc": 0.443,
+            "u": 752,
+            "v": 251,
+            "flip": false
+          },
+          {
+            "ncc": 0.341,
+            "u": 334,
+            "v": 239,
+            "flip": false
+          },
+          {
+            "ncc": 0.329,
+            "u": 302,
+            "v": 239,
+            "flip": false
+          },
+          {
+            "ncc": 0.31,
+            "u": 269,
+            "v": 239,
+            "flip": false
+          },
+          {
+            "ncc": 0.285,
+            "u": 398,
+            "v": 267,
+            "flip": true
+          },
+          {
+            "ncc": 0.27,
+            "u": 832,
+            "v": 237,
+            "flip": true
+          },
+          {
+            "ncc": 0.266,
+            "u": 208,
+            "v": 267,
+            "flip": true
+          },
+          {
+            "ncc": 0.265,
+            "u": 808,
+            "v": 237,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          29,
+          31
+        ],
+        "top1_ncc": 0.511,
+        "count_ge_0.25": 9,
+        "count_ge_0.30": 4,
+        "top_dets": [
+          {
+            "ncc": 0.511,
+            "u": 246,
+            "v": 254,
+            "flip": true
+          },
+          {
+            "ncc": 0.352,
+            "u": 730,
+            "v": 242,
+            "flip": true
+          },
+          {
+            "ncc": 0.332,
+            "u": 698,
+            "v": 242,
+            "flip": false
+          },
+          {
+            "ncc": 0.319,
+            "u": 664,
+            "v": 242,
+            "flip": true
+          },
+          {
+            "ncc": 0.26,
+            "u": 756,
+            "v": 241,
+            "flip": false
+          },
+          {
+            "ncc": 0.256,
+            "u": 145,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "ncc": 0.256,
+            "u": 565,
+            "v": 241,
+            "flip": false
+          },
+          {
+            "ncc": 0.251,
+            "u": 167,
+            "v": 240,
+            "flip": false
+          }
+        ]
+      }
+    }
+  }
+}

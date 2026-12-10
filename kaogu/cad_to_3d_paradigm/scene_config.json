@@ -1,0 +1,78 @@
+{
+  "scene_name": "Jinan_Southern_Great_Mosque_Main_Hall",
+  "paths": {
+    "drawings_dir": "/home/ctq/.gemini/antigravity/brain/872d00ec-1c95-41c4-ae19-bf4a5bc9a535/.user_uploaded",
+    "sfm_ply": "/home/ctq/.gemini/antigravity/brain/872d00ec-1c95-41c4-ae19-bf4a5bc9a535/.user_uploaded/media_1796196734422_4e51a91f.ply",
+    "gs_ply": "/home/ctq/下载/work/cad_pgsr_matching/data/hall_3dgs_surface.ply",
+    "photo_ref_dir": "/home/ctq/下载/work/cad_to_3d_paradigm/photo_ref",
+    "output_dir": "/home/ctq/下载/work/cad_to_3d_paradigm/output"
+  },
+  "hall_enu_bbox": {
+    "xmin": -46.0, "xmax": 10.0,
+    "ymin": -20.0, "ymax": 8.0,
+    "zmin": -3.0,  "zmax": 18.5
+  },
+  "initial_cad_to_enu": {
+    "pivot_x": 8.155,
+    "pivot_y": 0.0,
+    "tx": -30.65,
+    "ty": -6.22,
+    "tz": -0.78,
+    "yaw": 1.45,
+    "scale": 1.000
+  },
+  "drawings": {
+    "south": {
+      "file": "media_1796195936599_2463fddb.jpg",
+      "axis": "X", "sign_h": 1.0, "u0": 173.5, "scale_h": 17.075, "v0": 327.0, "scale_v": 16.988,
+      "text_boxes": [[4.0, 12.6, 10.2, 11.4], [23.5, 30.8, 7.2, 8.6], [35.0, 41.2, 5.4, 6.4]]
+    },
+    "north": {
+      "file": "media_1796195936602_e72f55cd.jpg",
+      "axis": "X", "sign_h": -1.0, "u0": 852.5, "scale_h": 17.075, "v0": 332.0, "scale_v": 16.988,
+      "text_boxes": [[2.2, 14.0, 9.8, 11.2], [22.5, 30.5, 7.0, 8.8], [35.0, 40.5, 5.2, 6.2]]
+    },
+    "east": {
+      "file": "media_1796195936597_abc29a00.jpg",
+      "axis": "Y", "sign_h": 1.0, "u0": 512.25, "scale_h": 26.184, "v0": 475.0, "scale_v": 26.036,
+      "text_boxes": [[-6.5, 6.5, 7.6, 10.6], [-5.0, 5.5, 4.9, 6.9], [-7.8, -1.5, 4.75, 5.25], [1.2, 7.8, 4.75, 5.25]]
+    },
+    "west": {
+      "file": "media_1796195936603_5b1f48d4.jpg",
+      "axis": "Y", "sign_h": -1.0, "u0": 507.0, "scale_h": 26.157, "v0": 499.0, "scale_v": 26.095,
+      "text_boxes": [[-6.5, 6.5, 8.6, 10.3], [-6.5, 5.5, 7.2, 8.2], [-6.5, 1.5, 6.3, 7.1], [-4.2, 4.2, 3.0, 3.85]]
+    },
+    "sec22_hou": {
+      "file": "media_1796195936578_f9219e75.jpg",
+      "axis": "X", "sign_h": 1.0, "u0": 286.0, "scale_h": 26.167, "v0": 507.0, "scale_v": 26.095,
+      "text_boxes": [[-2.5, 6.0, 10.2, 14.8], [4.8, 12.2, 3.0, 5.0], [-4.5, -1.2, 2.8, 5.0]]
+    },
+    "sec22_baoxia": {
+      "file": "media_1796195936586_9344ffa3.jpg",
+      "axis": "X", "sign_h": 1.0, "u0": -1530.474, "scale_h": 51.356, "v0": 472.0, "scale_v": 51.420,
+      "text_boxes": [[37.5, 44.5, 6.6, 7.9], [41.8, 46.5, 3.5, 5.0]]
+    }
+  },
+  "fenestration_openings_cad": {
+    "south_north_x_bands": [
+      [1.8, 5.1, 1.10, 3.7, 3.55, 2.50, 1.16],
+      [5.5, 10.8, 0.0, 3.8],
+      [11.2, 14.5, 1.10, 3.7, 13.27, 2.50, 1.16],
+      [16.3, 18.2, 0.0, 3.2],
+      [19.9, 23.2, 0.9, 3.6],
+      [24.9, 28.7, 0.0, 4.1],
+      [30.5, 33.8, 0.9, 3.6],
+      [35.2, 37.3, 0.0, 2.5]
+    ],
+    "west_y_bands": [
+      [-1.5, 1.5, 0.0, 2.4]
+    ],
+    "recess_depth_m": 0.35
+  },
+  "sfm_verification": {
+    "inlier_thresh_m": 0.22,
+    "conflict_thresh_m": 0.38,
+    "occlusion_radius_m": 0.40,
+    "occlusion_min_real_pts": 6
+  }
+}

@@ -1,0 +1,6713 @@
+{
+  "sift": {
+    "SJ-21": {
+      "east": {
+        "good_matches": 2,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 6,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-22": {
+      "east": {
+        "good_matches": 33,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 16,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 16,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 17,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-23": {
+      "east": {
+        "good_matches": 6,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 8,
+        "inliers": 4,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 8,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 3,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-24": {
+      "east": {
+        "good_matches": 23,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 26,
+        "inliers": 5,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 21,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 4,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-25": {
+      "east": {
+        "good_matches": 5,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 5,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 4,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 2,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-26": {
+      "east": {
+        "good_matches": 6,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 14,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 16,
+        "inliers": 4,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 3,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-27": {
+      "east": {
+        "good_matches": 5,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 6,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 4,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 7,
+        "inliers": 4,
+        "bbox": null
+      }
+    },
+    "SJ-28": {
+      "east": {
+        "good_matches": 23,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 12,
+        "inliers": 5,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 4,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 9,
+        "inliers": 4,
+        "bbox": null
+      }
+    },
+    "SJ-29": {
+      "east": {
+        "good_matches": 23,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 16,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 2,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 7,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-30": {
+      "east": {
+        "good_matches": 1,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-31": {
+      "east": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-32": {
+      "east": {
+        "good_matches": 2,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 1,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-33": {
+      "east": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-34": {
+      "east": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-35": {
+      "east": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-36": {
+      "east": {
+        "good_matches": 2,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-37": {
+      "east": {
+        "good_matches": 12,
+        "inliers": 5,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 13,
+        "inliers": 5,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 12,
+        "inliers": 5,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 14,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-38": {
+      "east": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 2,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      }
+    },
+    "SJ-39": {
+      "east": {
+        "good_matches": 1,
+        "inliers": 0,
+        "bbox": null
+      },
+      "west": {
+        "good_matches": 0,
+        "inliers": 0,
+        "bbox": null
+      },
+      "south": {
+        "good_matches": 3,
+        "inliers": 0,
+        "bbox": null
+      },
+      "north": {
+        "good_matches": 3,
+        "inliers": 0,
+        "bbox": null
+      }
+    }
+  },
+  "hog": {
+    "SJ-21": {
+      "east": {
+        "tmpl_px": [
+          84,
+          40
+        ],
+        "top1": 0.622,
+        "dets": [
+          {
+            "score": 0.622,
+            "u": 672,
+            "v": 436,
+            "flip": false
+          },
+          {
+            "score": 0.607,
+            "u": 272,
+            "v": 436,
+            "flip": false
+          },
+          {
+            "score": 0.606,
+            "u": 672,
+            "v": 440,
+            "flip": false
+          },
+          {
+            "score": 0.603,
+            "u": 268,
+            "v": 436,
+            "flip": false
+          },
+          {
+            "score": 0.6,
+            "u": 676,
+            "v": 436,
+            "flip": false
+          },
+          {
+            "score": 0.595,
+            "u": 668,
+            "v": 436,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          84,
+          40
+        ],
+        "top1": 0.595,
+        "dets": [
+          {
+            "score": 0.595,
+            "u": 468,
+            "v": 436,
+            "flip": false
+          },
+          {
+            "score": 0.583,
+            "u": 464,
+            "v": 424,
+            "flip": false
+          },
+          {
+            "score": 0.582,
+            "u": 472,
+            "v": 424,
+            "flip": false
+          },
+          {
+            "score": 0.581,
+            "u": 468,
+            "v": 432,
+            "flip": false
+          },
+          {
+            "score": 0.581,
+            "u": 476,
+            "v": 424,
+            "flip": false
+          },
+          {
+            "score": 0.581,
+            "u": 468,
+            "v": 424,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          55,
+          26
+        ],
+        "top1": 0.665,
+        "dets": [
+          {
+            "score": 0.665,
+            "u": 796,
+            "v": 316,
+            "flip": false
+          },
+          {
+            "score": 0.66,
+            "u": 792,
+            "v": 316,
+            "flip": false
+          },
+          {
+            "score": 0.642,
+            "u": 800,
+            "v": 316,
+            "flip": false
+          },
+          {
+            "score": 0.642,
+            "u": 812,
+            "v": 316,
+            "flip": false
+          },
+          {
+            "score": 0.638,
+            "u": 380,
+            "v": 288,
+            "flip": false
+          },
+          {
+            "score": 0.636,
+            "u": 380,
+            "v": 276,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          55,
+          26
+        ],
+        "top1": 0.681,
+        "dets": [
+          {
+            "score": 0.681,
+            "u": 176,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.669,
+            "u": 172,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.647,
+            "u": 180,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.646,
+            "u": 168,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.645,
+            "u": 164,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.641,
+            "u": 184,
+            "v": 320,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-22": {
+      "east": {
+        "tmpl_px": [
+          112,
+          140
+        ],
+        "top1": 0.487,
+        "dets": [
+          {
+            "score": 0.487,
+            "u": 216,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "score": 0.487,
+            "u": 216,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.484,
+            "u": 664,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.483,
+            "u": 664,
+            "v": 328,
+            "flip": false
+          },
+          {
+            "score": 0.481,
+            "u": 220,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "score": 0.477,
+            "u": 664,
+            "v": 324,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          112,
+          140
+        ],
+        "top1": 0.542,
+        "dets": [
+          {
+            "score": 0.542,
+            "u": 440,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.542,
+            "u": 460,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.541,
+            "u": 456,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.536,
+            "u": 444,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.532,
+            "u": 464,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.531,
+            "u": 440,
+            "v": 376,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          73,
+          91
+        ],
+        "top1": 0.607,
+        "dets": [
+          {
+            "score": 0.607,
+            "u": 596,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.603,
+            "u": 596,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.595,
+            "u": 596,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.594,
+            "u": 164,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.591,
+            "u": 176,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.589,
+            "u": 596,
+            "v": 228,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          73,
+          91
+        ],
+        "top1": 0.604,
+        "dets": [
+          {
+            "score": 0.604,
+            "u": 356,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.586,
+            "u": 356,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.586,
+            "u": 356,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.582,
+            "u": 360,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.58,
+            "u": 356,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.568,
+            "u": 360,
+            "v": 240,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-23": {
+      "east": {
+        "tmpl_px": [
+          76,
+          75
+        ],
+        "top1": 0.528,
+        "dets": [
+          {
+            "score": 0.528,
+            "u": 208,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.526,
+            "u": 208,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.523,
+            "u": 740,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.517,
+            "u": 208,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "score": 0.515,
+            "u": 740,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.511,
+            "u": 512,
+            "v": 348,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          76,
+          75
+        ],
+        "top1": 0.514,
+        "dets": [
+          {
+            "score": 0.514,
+            "u": 468,
+            "v": 400,
+            "flip": false
+          },
+          {
+            "score": 0.511,
+            "u": 480,
+            "v": 400,
+            "flip": false
+          },
+          {
+            "score": 0.51,
+            "u": 480,
+            "v": 396,
+            "flip": false
+          },
+          {
+            "score": 0.508,
+            "u": 484,
+            "v": 400,
+            "flip": false
+          },
+          {
+            "score": 0.506,
+            "u": 488,
+            "v": 376,
+            "flip": false
+          },
+          {
+            "score": 0.505,
+            "u": 472,
+            "v": 400,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          50,
+          49
+        ],
+        "top1": 0.673,
+        "dets": [
+          {
+            "score": 0.673,
+            "u": 512,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.658,
+            "u": 700,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.641,
+            "u": 704,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.628,
+            "u": 700,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.628,
+            "u": 512,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.624,
+            "u": 508,
+            "v": 256,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          50,
+          49
+        ],
+        "top1": 0.672,
+        "dets": [
+          {
+            "score": 0.672,
+            "u": 276,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.653,
+            "u": 464,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.626,
+            "u": 464,
+            "v": 264,
+            "flip": false
+          },
+          {
+            "score": 0.625,
+            "u": 272,
+            "v": 264,
+            "flip": false
+          },
+          {
+            "score": 0.621,
+            "u": 280,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.611,
+            "u": 272,
+            "v": 260,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-24": {
+      "east": {
+        "tmpl_px": [
+          140,
+          153
+        ],
+        "top1": 0.47,
+        "dets": [
+          {
+            "score": 0.47,
+            "u": 652,
+            "v": 328,
+            "flip": false
+          },
+          {
+            "score": 0.464,
+            "u": 652,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.458,
+            "u": 648,
+            "v": 328,
+            "flip": false
+          },
+          {
+            "score": 0.453,
+            "u": 652,
+            "v": 324,
+            "flip": false
+          },
+          {
+            "score": 0.451,
+            "u": 648,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.446,
+            "u": 232,
+            "v": 328,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          140,
+          154
+        ],
+        "top1": 0.43,
+        "dets": [
+          {
+            "score": 0.43,
+            "u": 440,
+            "v": 348,
+            "flip": false
+          },
+          {
+            "score": 0.428,
+            "u": 444,
+            "v": 348,
+            "flip": false
+          },
+          {
+            "score": 0.427,
+            "u": 444,
+            "v": 328,
+            "flip": false
+          },
+          {
+            "score": 0.427,
+            "u": 440,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.427,
+            "u": 440,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.426,
+            "u": 444,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          91,
+          100
+        ],
+        "top1": 0.643,
+        "dets": [
+          {
+            "score": 0.643,
+            "u": 584,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.602,
+            "u": 588,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.572,
+            "u": 576,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.562,
+            "u": 596,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.561,
+            "u": 580,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.559,
+            "u": 584,
+            "v": 228,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          91,
+          100
+        ],
+        "top1": 0.669,
+        "dets": [
+          {
+            "score": 0.669,
+            "u": 348,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.589,
+            "u": 344,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.576,
+            "u": 348,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.576,
+            "u": 336,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.575,
+            "u": 340,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.57,
+            "u": 352,
+            "v": 228,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-25": {
+      "east": {
+        "tmpl_px": [
+          58,
+          99
+        ],
+        "top1": 0.56,
+        "dets": [
+          {
+            "score": 0.56,
+            "u": 760,
+            "v": 368,
+            "flip": false
+          },
+          {
+            "score": 0.557,
+            "u": 760,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.552,
+            "u": 760,
+            "v": 364,
+            "flip": false
+          },
+          {
+            "score": 0.552,
+            "u": 760,
+            "v": 376,
+            "flip": false
+          },
+          {
+            "score": 0.55,
+            "u": 744,
+            "v": 364,
+            "flip": false
+          },
+          {
+            "score": 0.54,
+            "u": 208,
+            "v": 344,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          58,
+          99
+        ],
+        "top1": 0.519,
+        "dets": [
+          {
+            "score": 0.519,
+            "u": 700,
+            "v": 368,
+            "flip": false
+          },
+          {
+            "score": 0.516,
+            "u": 700,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.5,
+            "u": 716,
+            "v": 368,
+            "flip": false
+          },
+          {
+            "score": 0.499,
+            "u": 256,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.497,
+            "u": 752,
+            "v": 368,
+            "flip": false
+          },
+          {
+            "score": 0.496,
+            "u": 752,
+            "v": 372,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          38,
+          64
+        ],
+        "top1": 0.641,
+        "dets": [
+          {
+            "score": 0.641,
+            "u": 464,
+            "v": 264,
+            "flip": false
+          },
+          {
+            "score": 0.628,
+            "u": 636,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.605,
+            "u": 588,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.602,
+            "u": 636,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.597,
+            "u": 324,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.596,
+            "u": 228,
+            "v": 248,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          38,
+          64
+        ],
+        "top1": 0.652,
+        "dets": [
+          {
+            "score": 0.652,
+            "u": 524,
+            "v": 268,
+            "flip": false
+          },
+          {
+            "score": 0.603,
+            "u": 668,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.602,
+            "u": 660,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.598,
+            "u": 664,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.597,
+            "u": 352,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.596,
+            "u": 524,
+            "v": 264,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-26": {
+      "east": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1": 0.487,
+        "dets": [
+          {
+            "score": 0.487,
+            "u": 436,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.487,
+            "u": 208,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.487,
+            "u": 212,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.484,
+            "u": 724,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.484,
+            "u": 216,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.484,
+            "u": 720,
+            "v": 332,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1": 0.522,
+        "dets": [
+          {
+            "score": 0.522,
+            "u": 456,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.521,
+            "u": 464,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.515,
+            "u": 464,
+            "v": 368,
+            "flip": false
+          },
+          {
+            "score": 0.514,
+            "u": 460,
+            "v": 392,
+            "flip": false
+          },
+          {
+            "score": 0.514,
+            "u": 468,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.513,
+            "u": 460,
+            "v": 372,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1": 0.701,
+        "dets": [
+          {
+            "score": 0.701,
+            "u": 380,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.695,
+            "u": 376,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.69,
+            "u": 376,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.686,
+            "u": 380,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.682,
+            "u": 192,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.678,
+            "u": 188,
+            "v": 252,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1": 0.693,
+        "dets": [
+          {
+            "score": 0.693,
+            "u": 588,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.688,
+            "u": 776,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.687,
+            "u": 780,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.682,
+            "u": 776,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.677,
+            "u": 780,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.673,
+            "u": 588,
+            "v": 256,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-27": {
+      "east": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1": 0.496,
+        "dets": [
+          {
+            "score": 0.496,
+            "u": 216,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.487,
+            "u": 220,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.486,
+            "u": 212,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.485,
+            "u": 208,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.485,
+            "u": 224,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.483,
+            "u": 724,
+            "v": 332,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1": 0.52,
+        "dets": [
+          {
+            "score": 0.52,
+            "u": 464,
+            "v": 396,
+            "flip": false
+          },
+          {
+            "score": 0.515,
+            "u": 460,
+            "v": 400,
+            "flip": false
+          },
+          {
+            "score": 0.513,
+            "u": 460,
+            "v": 396,
+            "flip": false
+          },
+          {
+            "score": 0.513,
+            "u": 460,
+            "v": 392,
+            "flip": false
+          },
+          {
+            "score": 0.512,
+            "u": 464,
+            "v": 392,
+            "flip": false
+          },
+          {
+            "score": 0.511,
+            "u": 460,
+            "v": 380,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1": 0.709,
+        "dets": [
+          {
+            "score": 0.709,
+            "u": 380,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.7,
+            "u": 384,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.698,
+            "u": 380,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.696,
+            "u": 376,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.695,
+            "u": 376,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.695,
+            "u": 188,
+            "v": 252,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1": 0.697,
+        "dets": [
+          {
+            "score": 0.697,
+            "u": 780,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.696,
+            "u": 588,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.694,
+            "u": 784,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.694,
+            "u": 776,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.694,
+            "u": 780,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.689,
+            "u": 776,
+            "v": 260,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-28": {
+      "east": {
+        "tmpl_px": [
+          143,
+          160
+        ],
+        "top1": 0.432,
+        "dets": [
+          {
+            "score": 0.432,
+            "u": 224,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.431,
+            "u": 220,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.424,
+            "u": 224,
+            "v": 328,
+            "flip": false
+          },
+          {
+            "score": 0.419,
+            "u": 244,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.416,
+            "u": 216,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.416,
+            "u": 228,
+            "v": 332,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          143,
+          160
+        ],
+        "top1": 0.442,
+        "dets": [
+          {
+            "score": 0.442,
+            "u": 632,
+            "v": 344,
+            "flip": false
+          },
+          {
+            "score": 0.441,
+            "u": 632,
+            "v": 340,
+            "flip": false
+          },
+          {
+            "score": 0.437,
+            "u": 632,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "score": 0.436,
+            "u": 456,
+            "v": 340,
+            "flip": false
+          },
+          {
+            "score": 0.435,
+            "u": 460,
+            "v": 340,
+            "flip": false
+          },
+          {
+            "score": 0.433,
+            "u": 456,
+            "v": 344,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          93,
+          104
+        ],
+        "top1": 0.624,
+        "dets": [
+          {
+            "score": 0.624,
+            "u": 264,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.607,
+            "u": 264,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.607,
+            "u": 268,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.59,
+            "u": 268,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.567,
+            "u": 236,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.566,
+            "u": 264,
+            "v": 220,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          93,
+          104
+        ],
+        "top1": 0.643,
+        "dets": [
+          {
+            "score": 0.643,
+            "u": 668,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.61,
+            "u": 664,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.594,
+            "u": 696,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.592,
+            "u": 668,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.585,
+            "u": 628,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.585,
+            "u": 680,
+            "v": 228,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-29": {
+      "east": {
+        "tmpl_px": [
+          140,
+          122
+        ],
+        "top1": 0.505,
+        "dets": [
+          {
+            "score": 0.505,
+            "u": 620,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.504,
+            "u": 664,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.5,
+            "u": 668,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.495,
+            "u": 672,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.493,
+            "u": 220,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.492,
+            "u": 624,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          139,
+          122
+        ],
+        "top1": 0.442,
+        "dets": [
+          {
+            "score": 0.442,
+            "u": 460,
+            "v": 392,
+            "flip": false
+          },
+          {
+            "score": 0.442,
+            "u": 464,
+            "v": 392,
+            "flip": false
+          },
+          {
+            "score": 0.442,
+            "u": 460,
+            "v": 388,
+            "flip": false
+          },
+          {
+            "score": 0.44,
+            "u": 456,
+            "v": 392,
+            "flip": false
+          },
+          {
+            "score": 0.44,
+            "u": 464,
+            "v": 388,
+            "flip": false
+          },
+          {
+            "score": 0.439,
+            "u": 464,
+            "v": 396,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          91,
+          79
+        ],
+        "top1": 0.527,
+        "dets": [
+          {
+            "score": 0.527,
+            "u": 268,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.521,
+            "u": 392,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.516,
+            "u": 392,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.513,
+            "u": 364,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.511,
+            "u": 332,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.51,
+            "u": 268,
+            "v": 248,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          91,
+          79
+        ],
+        "top1": 0.518,
+        "dets": [
+          {
+            "score": 0.518,
+            "u": 572,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.512,
+            "u": 760,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.511,
+            "u": 140,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.511,
+            "u": 600,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.51,
+            "u": 148,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.509,
+            "u": 572,
+            "v": 252,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-30": {
+      "east": {
+        "tmpl_px": [
+          22,
+          15
+        ],
+        "top1": 0.8,
+        "dets": [
+          {
+            "score": 0.8,
+            "u": 584,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.796,
+            "u": 244,
+            "v": 344,
+            "flip": false
+          },
+          {
+            "score": 0.795,
+            "u": 748,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.783,
+            "u": 684,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.779,
+            "u": 300,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.779,
+            "u": 468,
+            "v": 360,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          22,
+          16
+        ],
+        "top1": 0.762,
+        "dets": [
+          {
+            "score": 0.762,
+            "u": 524,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.734,
+            "u": 432,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.732,
+            "u": 692,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.729,
+            "u": 520,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.727,
+            "u": 476,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.726,
+            "u": 688,
+            "v": 380,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          14,
+          10
+        ],
+        "top1": 0.848,
+        "dets": [
+          {
+            "score": 0.848,
+            "u": 672,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.846,
+            "u": 624,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.836,
+            "u": 688,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.83,
+            "u": 792,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.828,
+            "u": 732,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.82,
+            "u": 612,
+            "v": 228,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          14,
+          10
+        ],
+        "top1": 0.841,
+        "dets": [
+          {
+            "score": 0.841,
+            "u": 640,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.839,
+            "u": 224,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.837,
+            "u": 832,
+            "v": 264,
+            "flip": false
+          },
+          {
+            "score": 0.835,
+            "u": 832,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.83,
+            "u": 828,
+            "v": 264,
+            "flip": false
+          },
+          {
+            "score": 0.829,
+            "u": 184,
+            "v": 240,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-31": {
+      "east": {
+        "tmpl_px": [
+          24,
+          15
+        ],
+        "top1": 0.805,
+        "dets": [
+          {
+            "score": 0.805,
+            "u": 560,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.805,
+            "u": 704,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.804,
+            "u": 512,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.79,
+            "u": 392,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.78,
+            "u": 700,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.777,
+            "u": 368,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          24,
+          16
+        ],
+        "top1": 0.738,
+        "dets": [
+          {
+            "score": 0.738,
+            "u": 520,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.73,
+            "u": 644,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.724,
+            "u": 352,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.722,
+            "u": 348,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.719,
+            "u": 304,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.719,
+            "u": 436,
+            "v": 404,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          15,
+          10
+        ],
+        "top1": 0.832,
+        "dets": [
+          {
+            "score": 0.832,
+            "u": 836,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.829,
+            "u": 624,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.827,
+            "u": 732,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.826,
+            "u": 752,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.82,
+            "u": 856,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.813,
+            "u": 812,
+            "v": 248,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          15,
+          10
+        ],
+        "top1": 0.825,
+        "dets": [
+          {
+            "score": 0.825,
+            "u": 196,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.822,
+            "u": 220,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.813,
+            "u": 148,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.812,
+            "u": 244,
+            "v": 268,
+            "flip": false
+          },
+          {
+            "score": 0.804,
+            "u": 224,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.802,
+            "u": 832,
+            "v": 260,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-32": {
+      "east": {
+        "tmpl_px": [
+          30,
+          30
+        ],
+        "top1": 0.7,
+        "dets": [
+          {
+            "score": 0.7,
+            "u": 752,
+            "v": 348,
+            "flip": false
+          },
+          {
+            "score": 0.692,
+            "u": 660,
+            "v": 344,
+            "flip": false
+          },
+          {
+            "score": 0.69,
+            "u": 468,
+            "v": 328,
+            "flip": false
+          },
+          {
+            "score": 0.689,
+            "u": 344,
+            "v": 344,
+            "flip": false
+          },
+          {
+            "score": 0.688,
+            "u": 252,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "score": 0.685,
+            "u": 504,
+            "v": 348,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          30,
+          30
+        ],
+        "top1": 0.681,
+        "dets": [
+          {
+            "score": 0.681,
+            "u": 448,
+            "v": 392,
+            "flip": true
+          },
+          {
+            "score": 0.671,
+            "u": 372,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.66,
+            "u": 276,
+            "v": 372,
+            "flip": true
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          19,
+          19
+        ],
+        "top1": 0.78,
+        "dets": [
+          {
+            "score": 0.78,
+            "u": 852,
+            "v": 244,
+            "flip": true
+          },
+          {
+            "score": 0.769,
+            "u": 796,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.762,
+            "u": 812,
+            "v": 244,
+            "flip": true
+          },
+          {
+            "score": 0.761,
+            "u": 772,
+            "v": 228,
+            "flip": true
+          },
+          {
+            "score": 0.761,
+            "u": 836,
+            "v": 244,
+            "flip": true
+          },
+          {
+            "score": 0.756,
+            "u": 768,
+            "v": 256,
+            "flip": true
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          19,
+          19
+        ],
+        "top1": 0.784,
+        "dets": [
+          {
+            "score": 0.784,
+            "u": 244,
+            "v": 248,
+            "flip": true
+          },
+          {
+            "score": 0.769,
+            "u": 172,
+            "v": 248,
+            "flip": true
+          },
+          {
+            "score": 0.764,
+            "u": 192,
+            "v": 248,
+            "flip": true
+          },
+          {
+            "score": 0.757,
+            "u": 520,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.755,
+            "u": 216,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.752,
+            "u": 148,
+            "v": 244,
+            "flip": true
+          }
+        ]
+      }
+    },
+    "SJ-33": {
+      "east": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1": 0.851,
+        "dets": [
+          {
+            "score": 0.851,
+            "u": 436,
+            "v": 316,
+            "flip": false
+          },
+          {
+            "score": 0.833,
+            "u": 708,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.82,
+            "u": 280,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.813,
+            "u": 264,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.81,
+            "u": 488,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.804,
+            "u": 640,
+            "v": 360,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1": 0.802,
+        "dets": [
+          {
+            "score": 0.802,
+            "u": 760,
+            "v": 324,
+            "flip": false
+          },
+          {
+            "score": 0.796,
+            "u": 580,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.794,
+            "u": 520,
+            "v": 340,
+            "flip": false
+          },
+          {
+            "score": 0.793,
+            "u": 572,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "score": 0.793,
+            "u": 460,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.792,
+            "u": 284,
+            "v": 328,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          12,
+          8
+        ],
+        "top1": 0.844,
+        "dets": [
+          {
+            "score": 0.844,
+            "u": 812,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.804,
+            "u": 772,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.795,
+            "u": 808,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.786,
+            "u": 820,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.783,
+            "u": 792,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.769,
+            "u": 680,
+            "v": 212,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          12,
+          8
+        ],
+        "top1": 0.821,
+        "dets": [
+          {
+            "score": 0.821,
+            "u": 676,
+            "v": 212,
+            "flip": false
+          },
+          {
+            "score": 0.799,
+            "u": 176,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "score": 0.791,
+            "u": 496,
+            "v": 220,
+            "flip": false
+          },
+          {
+            "score": 0.784,
+            "u": 828,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "score": 0.779,
+            "u": 420,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.773,
+            "u": 544,
+            "v": 216,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-34": {
+      "east": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1": 0.799,
+        "dets": [
+          {
+            "score": 0.799,
+            "u": 588,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.784,
+            "u": 324,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.779,
+            "u": 360,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.77,
+            "u": 808,
+            "v": 300,
+            "flip": false
+          },
+          {
+            "score": 0.768,
+            "u": 420,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.766,
+            "u": 512,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1": 0.767,
+        "dets": [
+          {
+            "score": 0.767,
+            "u": 584,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.766,
+            "u": 224,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.765,
+            "u": 348,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "score": 0.757,
+            "u": 612,
+            "v": 384,
+            "flip": false
+          },
+          {
+            "score": 0.751,
+            "u": 692,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.751,
+            "u": 208,
+            "v": 320,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          12,
+          8
+        ],
+        "top1": 0.811,
+        "dets": [
+          {
+            "score": 0.811,
+            "u": 772,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.806,
+            "u": 396,
+            "v": 220,
+            "flip": false
+          },
+          {
+            "score": 0.798,
+            "u": 400,
+            "v": 220,
+            "flip": false
+          },
+          {
+            "score": 0.798,
+            "u": 540,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.795,
+            "u": 548,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.795,
+            "u": 628,
+            "v": 228,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          12,
+          8
+        ],
+        "top1": 0.83,
+        "dets": [
+          {
+            "score": 0.83,
+            "u": 520,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.804,
+            "u": 448,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.803,
+            "u": 336,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.801,
+            "u": 320,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "score": 0.799,
+            "u": 816,
+            "v": 220,
+            "flip": false
+          },
+          {
+            "score": 0.798,
+            "u": 456,
+            "v": 228,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-35": {
+      "east": {
+        "tmpl_px": [
+          18,
+          13
+        ],
+        "top1": 0.83,
+        "dets": [
+          {
+            "score": 0.83,
+            "u": 208,
+            "v": 300,
+            "flip": true
+          },
+          {
+            "score": 0.829,
+            "u": 664,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.822,
+            "u": 640,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.816,
+            "u": 684,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.812,
+            "u": 260,
+            "v": 324,
+            "flip": true
+          },
+          {
+            "score": 0.811,
+            "u": 468,
+            "v": 360,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          18,
+          13
+        ],
+        "top1": 0.826,
+        "dets": [
+          {
+            "score": 0.826,
+            "u": 760,
+            "v": 324,
+            "flip": true
+          },
+          {
+            "score": 0.824,
+            "u": 772,
+            "v": 320,
+            "flip": true
+          },
+          {
+            "score": 0.822,
+            "u": 228,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.819,
+            "u": 784,
+            "v": 316,
+            "flip": true
+          },
+          {
+            "score": 0.817,
+            "u": 284,
+            "v": 328,
+            "flip": false
+          },
+          {
+            "score": 0.815,
+            "u": 680,
+            "v": 332,
+            "flip": true
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          11,
+          8
+        ],
+        "top1": 0.918,
+        "dets": [
+          {
+            "score": 0.918,
+            "u": 556,
+            "v": 224,
+            "flip": true
+          },
+          {
+            "score": 0.905,
+            "u": 360,
+            "v": 224,
+            "flip": true
+          },
+          {
+            "score": 0.904,
+            "u": 200,
+            "v": 216,
+            "flip": true
+          },
+          {
+            "score": 0.904,
+            "u": 536,
+            "v": 224,
+            "flip": true
+          },
+          {
+            "score": 0.901,
+            "u": 624,
+            "v": 224,
+            "flip": true
+          },
+          {
+            "score": 0.893,
+            "u": 344,
+            "v": 220,
+            "flip": true
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          11,
+          8
+        ],
+        "top1": 0.916,
+        "dets": [
+          {
+            "score": 0.916,
+            "u": 500,
+            "v": 228,
+            "flip": true
+          },
+          {
+            "score": 0.905,
+            "u": 552,
+            "v": 216,
+            "flip": true
+          },
+          {
+            "score": 0.902,
+            "u": 472,
+            "v": 236,
+            "flip": true
+          },
+          {
+            "score": 0.9,
+            "u": 604,
+            "v": 224,
+            "flip": true
+          },
+          {
+            "score": 0.889,
+            "u": 704,
+            "v": 224,
+            "flip": true
+          },
+          {
+            "score": 0.882,
+            "u": 420,
+            "v": 232,
+            "flip": true
+          }
+        ]
+      }
+    },
+    "SJ-36": {
+      "east": {
+        "tmpl_px": [
+          32,
+          41
+        ],
+        "top1": 0.735,
+        "dets": [
+          {
+            "score": 0.735,
+            "u": 748,
+            "v": 152,
+            "flip": false
+          },
+          {
+            "score": 0.682,
+            "u": 244,
+            "v": 152,
+            "flip": true
+          },
+          {
+            "score": 0.628,
+            "u": 548,
+            "v": 156,
+            "flip": true
+          },
+          {
+            "score": 0.627,
+            "u": 512,
+            "v": 156,
+            "flip": false
+          },
+          {
+            "score": 0.627,
+            "u": 376,
+            "v": 172,
+            "flip": true
+          },
+          {
+            "score": 0.621,
+            "u": 572,
+            "v": 156,
+            "flip": true
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          32,
+          41
+        ],
+        "top1": 0.588,
+        "dets": [
+          {
+            "score": 0.588,
+            "u": 596,
+            "v": 204,
+            "flip": true
+          },
+          {
+            "score": 0.586,
+            "u": 548,
+            "v": 204,
+            "flip": false
+          },
+          {
+            "score": 0.579,
+            "u": 432,
+            "v": 204,
+            "flip": false
+          },
+          {
+            "score": 0.578,
+            "u": 572,
+            "v": 204,
+            "flip": false
+          },
+          {
+            "score": 0.571,
+            "u": 504,
+            "v": 128,
+            "flip": false
+          },
+          {
+            "score": 0.569,
+            "u": 608,
+            "v": 140,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          21,
+          27
+        ],
+        "top1": 0.738,
+        "dets": [
+          {
+            "score": 0.738,
+            "u": 304,
+            "v": 108,
+            "flip": true
+          },
+          {
+            "score": 0.737,
+            "u": 336,
+            "v": 132,
+            "flip": true
+          },
+          {
+            "score": 0.717,
+            "u": 308,
+            "v": 88,
+            "flip": false
+          },
+          {
+            "score": 0.711,
+            "u": 276,
+            "v": 124,
+            "flip": true
+          },
+          {
+            "score": 0.708,
+            "u": 320,
+            "v": 120,
+            "flip": false
+          },
+          {
+            "score": 0.706,
+            "u": 292,
+            "v": 136,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          21,
+          27
+        ],
+        "top1": 0.737,
+        "dets": [
+          {
+            "score": 0.737,
+            "u": 676,
+            "v": 124,
+            "flip": true
+          },
+          {
+            "score": 0.716,
+            "u": 708,
+            "v": 112,
+            "flip": false
+          },
+          {
+            "score": 0.714,
+            "u": 704,
+            "v": 92,
+            "flip": false
+          },
+          {
+            "score": 0.713,
+            "u": 704,
+            "v": 140,
+            "flip": false
+          },
+          {
+            "score": 0.71,
+            "u": 692,
+            "v": 120,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-37": {
+      "east": {
+        "tmpl_px": [
+          213,
+          84
+        ],
+        "top1": 0.694,
+        "dets": [
+          {
+            "score": 0.694,
+            "u": 408,
+            "v": 24,
+            "flip": false
+          },
+          {
+            "score": 0.652,
+            "u": 404,
+            "v": 24,
+            "flip": false
+          },
+          {
+            "score": 0.632,
+            "u": 412,
+            "v": 24,
+            "flip": false
+          },
+          {
+            "score": 0.628,
+            "u": 408,
+            "v": 20,
+            "flip": false
+          },
+          {
+            "score": 0.623,
+            "u": 408,
+            "v": 28,
+            "flip": false
+          },
+          {
+            "score": 0.608,
+            "u": 404,
+            "v": 20,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          213,
+          84
+        ],
+        "top1": 0.677,
+        "dets": [
+          {
+            "score": 0.677,
+            "u": 400,
+            "v": 48,
+            "flip": false
+          },
+          {
+            "score": 0.676,
+            "u": 404,
+            "v": 48,
+            "flip": false
+          },
+          {
+            "score": 0.62,
+            "u": 404,
+            "v": 44,
+            "flip": false
+          },
+          {
+            "score": 0.614,
+            "u": 400,
+            "v": 44,
+            "flip": false
+          },
+          {
+            "score": 0.606,
+            "u": 396,
+            "v": 48,
+            "flip": false
+          },
+          {
+            "score": 0.604,
+            "u": 408,
+            "v": 48,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          139,
+          55
+        ],
+        "top1": 0.321,
+        "dets": [
+          {
+            "score": 0.321,
+            "u": 256,
+            "v": 48,
+            "flip": false
+          },
+          {
+            "score": 0.312,
+            "u": 252,
+            "v": 44,
+            "flip": false
+          },
+          {
+            "score": 0.311,
+            "u": 260,
+            "v": 48,
+            "flip": false
+          },
+          {
+            "score": 0.308,
+            "u": 252,
+            "v": 48,
+            "flip": false
+          },
+          {
+            "score": 0.303,
+            "u": 196,
+            "v": 48,
+            "flip": false
+          },
+          {
+            "score": 0.302,
+            "u": 200,
+            "v": 48,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          139,
+          55
+        ],
+        "top1": 0.335,
+        "dets": [
+          {
+            "score": 0.335,
+            "u": 688,
+            "v": 56,
+            "flip": false
+          },
+          {
+            "score": 0.334,
+            "u": 652,
+            "v": 52,
+            "flip": false
+          },
+          {
+            "score": 0.329,
+            "u": 652,
+            "v": 56,
+            "flip": false
+          },
+          {
+            "score": 0.327,
+            "u": 596,
+            "v": 56,
+            "flip": false
+          },
+          {
+            "score": 0.322,
+            "u": 596,
+            "v": 52,
+            "flip": false
+          },
+          {
+            "score": 0.318,
+            "u": 592,
+            "v": 56,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-38": {
+      "east": {
+        "tmpl_px": [
+          42,
+          46
+        ],
+        "top1": 0.622,
+        "dets": [
+          {
+            "score": 0.622,
+            "u": 804,
+            "v": 284,
+            "flip": true
+          },
+          {
+            "score": 0.607,
+            "u": 572,
+            "v": 64,
+            "flip": true
+          },
+          {
+            "score": 0.596,
+            "u": 412,
+            "v": 296,
+            "flip": true
+          },
+          {
+            "score": 0.592,
+            "u": 552,
+            "v": 292,
+            "flip": true
+          },
+          {
+            "score": 0.589,
+            "u": 184,
+            "v": 284,
+            "flip": true
+          },
+          {
+            "score": 0.585,
+            "u": 452,
+            "v": 296,
+            "flip": true
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          42,
+          46
+        ],
+        "top1": 0.623,
+        "dets": [
+          {
+            "score": 0.623,
+            "u": 184,
+            "v": 292,
+            "flip": true
+          },
+          {
+            "score": 0.606,
+            "u": 712,
+            "v": 312,
+            "flip": false
+          },
+          {
+            "score": 0.601,
+            "u": 664,
+            "v": 316,
+            "flip": false
+          },
+          {
+            "score": 0.599,
+            "u": 420,
+            "v": 88,
+            "flip": false
+          },
+          {
+            "score": 0.595,
+            "u": 792,
+            "v": 292,
+            "flip": false
+          },
+          {
+            "score": 0.594,
+            "u": 596,
+            "v": 316,
+            "flip": true
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          27,
+          30
+        ],
+        "top1": 0.714,
+        "dets": [
+          {
+            "score": 0.714,
+            "u": 524,
+            "v": 216,
+            "flip": true
+          },
+          {
+            "score": 0.711,
+            "u": 620,
+            "v": 216,
+            "flip": true
+          },
+          {
+            "score": 0.71,
+            "u": 676,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "score": 0.708,
+            "u": 424,
+            "v": 204,
+            "flip": false
+          },
+          {
+            "score": 0.703,
+            "u": 180,
+            "v": 208,
+            "flip": false
+          },
+          {
+            "score": 0.703,
+            "u": 336,
+            "v": 208,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          27,
+          30
+        ],
+        "top1": 0.732,
+        "dets": [
+          {
+            "score": 0.732,
+            "u": 436,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "score": 0.731,
+            "u": 796,
+            "v": 208,
+            "flip": false
+          },
+          {
+            "score": 0.725,
+            "u": 316,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "score": 0.724,
+            "u": 488,
+            "v": 220,
+            "flip": false
+          },
+          {
+            "score": 0.717,
+            "u": 288,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "score": 0.717,
+            "u": 384,
+            "v": 216,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-39": {
+      "east": {
+        "tmpl_px": [
+          44,
+          48
+        ],
+        "top1": 0.599,
+        "dets": [
+          {
+            "score": 0.599,
+            "u": 760,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.599,
+            "u": 220,
+            "v": 356,
+            "flip": true
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          44,
+          48
+        ],
+        "top1": 0.551,
+        "dets": [
+          {
+            "score": 0.551,
+            "u": 344,
+            "v": 360,
+            "flip": true
+          },
+          {
+            "score": 0.55,
+            "u": 752,
+            "v": 360,
+            "flip": true
+          },
+          {
+            "score": 0.55,
+            "u": 712,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.545,
+            "u": 264,
+            "v": 364,
+            "flip": false
+          },
+          {
+            "score": 0.542,
+            "u": 216,
+            "v": 360,
+            "flip": true
+          },
+          {
+            "score": 0.536,
+            "u": 512,
+            "v": 360,
+            "flip": true
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          29,
+          31
+        ],
+        "top1": 0.698,
+        "dets": [
+          {
+            "score": 0.698,
+            "u": 524,
+            "v": 268,
+            "flip": true
+          },
+          {
+            "score": 0.684,
+            "u": 752,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.668,
+            "u": 392,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.666,
+            "u": 236,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.666,
+            "u": 204,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.666,
+            "u": 708,
+            "v": 252,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          29,
+          31
+        ],
+        "top1": 0.703,
+        "dets": [
+          {
+            "score": 0.703,
+            "u": 244,
+            "v": 252,
+            "flip": true
+          },
+          {
+            "score": 0.701,
+            "u": 280,
+            "v": 272,
+            "flip": false
+          },
+          {
+            "score": 0.681,
+            "u": 792,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.663,
+            "u": 696,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.663,
+            "u": 820,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.659,
+            "u": 668,
+            "v": 248,
+            "flip": true
+          }
+        ]
+      }
+    }
+  },
+  "vgg16": {
+    "SJ-21": {
+      "east": {
+        "tmpl_px": [
+          84,
+          40
+        ],
+        "top1": 0.433,
+        "dets": [
+          {
+            "score": 0.433,
+            "u": 672,
+            "v": 440,
+            "flip": false
+          },
+          {
+            "score": 0.416,
+            "u": 672,
+            "v": 436,
+            "flip": false
+          },
+          {
+            "score": 0.404,
+            "u": 272,
+            "v": 440,
+            "flip": false
+          },
+          {
+            "score": 0.397,
+            "u": 272,
+            "v": 436,
+            "flip": false
+          },
+          {
+            "score": 0.393,
+            "u": 268,
+            "v": 436,
+            "flip": false
+          },
+          {
+            "score": 0.392,
+            "u": 268,
+            "v": 440,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          84,
+          40
+        ],
+        "top1": 0.386,
+        "dets": [
+          {
+            "score": 0.386,
+            "u": 476,
+            "v": 424,
+            "flip": false
+          },
+          {
+            "score": 0.385,
+            "u": 460,
+            "v": 424,
+            "flip": false
+          },
+          {
+            "score": 0.38,
+            "u": 456,
+            "v": 424,
+            "flip": false
+          },
+          {
+            "score": 0.376,
+            "u": 472,
+            "v": 424,
+            "flip": false
+          },
+          {
+            "score": 0.375,
+            "u": 464,
+            "v": 424,
+            "flip": false
+          },
+          {
+            "score": 0.374,
+            "u": 468,
+            "v": 424,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          55,
+          26
+        ],
+        "top1": 0.313,
+        "dets": [
+          {
+            "score": 0.313,
+            "u": 596,
+            "v": 296,
+            "flip": false
+          },
+          {
+            "score": 0.311,
+            "u": 824,
+            "v": 300,
+            "flip": false
+          },
+          {
+            "score": 0.3,
+            "u": 828,
+            "v": 300,
+            "flip": false
+          },
+          {
+            "score": 0.298,
+            "u": 792,
+            "v": 312,
+            "flip": false
+          },
+          {
+            "score": 0.296,
+            "u": 796,
+            "v": 312,
+            "flip": false
+          },
+          {
+            "score": 0.294,
+            "u": 796,
+            "v": 316,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          55,
+          26
+        ],
+        "top1": 0.329,
+        "dets": [
+          {
+            "score": 0.329,
+            "u": 148,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.314,
+            "u": 148,
+            "v": 304,
+            "flip": false
+          },
+          {
+            "score": 0.311,
+            "u": 176,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.308,
+            "u": 160,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.307,
+            "u": 172,
+            "v": 320,
+            "flip": false
+          },
+          {
+            "score": 0.302,
+            "u": 180,
+            "v": 320,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-22": {
+      "east": {
+        "tmpl_px": [
+          112,
+          140
+        ],
+        "top1": 0.0,
+        "dets": []
+      },
+      "west": {
+        "tmpl_px": [
+          112,
+          140
+        ],
+        "top1": 0.0,
+        "dets": []
+      },
+      "south": {
+        "tmpl_px": [
+          73,
+          91
+        ],
+        "top1": 0.383,
+        "dets": [
+          {
+            "score": 0.383,
+            "u": 596,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.371,
+            "u": 596,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.366,
+            "u": 596,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.357,
+            "u": 596,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.351,
+            "u": 596,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.343,
+            "u": 596,
+            "v": 244,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          73,
+          91
+        ],
+        "top1": 0.367,
+        "dets": [
+          {
+            "score": 0.367,
+            "u": 356,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.358,
+            "u": 356,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.353,
+            "u": 356,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.347,
+            "u": 356,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.329,
+            "u": 356,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.316,
+            "u": 368,
+            "v": 236,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-23": {
+      "east": {
+        "tmpl_px": [
+          76,
+          75
+        ],
+        "top1": 0.265,
+        "dets": [
+          {
+            "score": 0.265,
+            "u": 208,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.263,
+            "u": 740,
+            "v": 364,
+            "flip": false
+          },
+          {
+            "score": 0.261,
+            "u": 740,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.26,
+            "u": 744,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.26,
+            "u": 208,
+            "v": 364,
+            "flip": false
+          },
+          {
+            "score": 0.257,
+            "u": 740,
+            "v": 352,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          76,
+          75
+        ],
+        "top1": 0.319,
+        "dets": [
+          {
+            "score": 0.319,
+            "u": 468,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.314,
+            "u": 472,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.309,
+            "u": 468,
+            "v": 400,
+            "flip": false
+          },
+          {
+            "score": 0.306,
+            "u": 472,
+            "v": 400,
+            "flip": false
+          },
+          {
+            "score": 0.303,
+            "u": 468,
+            "v": 396,
+            "flip": false
+          },
+          {
+            "score": 0.299,
+            "u": 464,
+            "v": 404,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          50,
+          49
+        ],
+        "top1": 0.559,
+        "dets": [
+          {
+            "score": 0.559,
+            "u": 512,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.551,
+            "u": 700,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.503,
+            "u": 516,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.494,
+            "u": 508,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.48,
+            "u": 512,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.48,
+            "u": 704,
+            "v": 256,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          50,
+          49
+        ],
+        "top1": 0.524,
+        "dets": [
+          {
+            "score": 0.524,
+            "u": 276,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.523,
+            "u": 464,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.467,
+            "u": 280,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.465,
+            "u": 276,
+            "v": 264,
+            "flip": false
+          },
+          {
+            "score": 0.456,
+            "u": 468,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.456,
+            "u": 464,
+            "v": 264,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-24": {
+      "east": {
+        "tmpl_px": [
+          140,
+          153
+        ],
+        "top1": 0.282,
+        "dets": [
+          {
+            "score": 0.282,
+            "u": 684,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.281,
+            "u": 700,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.279,
+            "u": 648,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.277,
+            "u": 716,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.276,
+            "u": 200,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.276,
+            "u": 648,
+            "v": 328,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          140,
+          154
+        ],
+        "top1": 0.304,
+        "dets": [
+          {
+            "score": 0.304,
+            "u": 180,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.302,
+            "u": 180,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.301,
+            "u": 180,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.297,
+            "u": 180,
+            "v": 328,
+            "flip": false
+          },
+          {
+            "score": 0.297,
+            "u": 180,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "score": 0.294,
+            "u": 676,
+            "v": 328,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          91,
+          100
+        ],
+        "top1": 0.545,
+        "dets": [
+          {
+            "score": 0.545,
+            "u": 584,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.481,
+            "u": 588,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.45,
+            "u": 584,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.433,
+            "u": 596,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.408,
+            "u": 576,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.391,
+            "u": 588,
+            "v": 228,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          91,
+          100
+        ],
+        "top1": 0.623,
+        "dets": [
+          {
+            "score": 0.623,
+            "u": 348,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.471,
+            "u": 348,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.446,
+            "u": 336,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.441,
+            "u": 360,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.44,
+            "u": 344,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.403,
+            "u": 348,
+            "v": 224,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-25": {
+      "east": {
+        "tmpl_px": [
+          58,
+          99
+        ],
+        "top1": 0.342,
+        "dets": [
+          {
+            "score": 0.342,
+            "u": 760,
+            "v": 348,
+            "flip": false
+          },
+          {
+            "score": 0.337,
+            "u": 760,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.335,
+            "u": 760,
+            "v": 368,
+            "flip": false
+          },
+          {
+            "score": 0.332,
+            "u": 760,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "score": 0.331,
+            "u": 760,
+            "v": 364,
+            "flip": false
+          },
+          {
+            "score": 0.328,
+            "u": 760,
+            "v": 372,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          58,
+          99
+        ],
+        "top1": 0.332,
+        "dets": [
+          {
+            "score": 0.332,
+            "u": 704,
+            "v": 368,
+            "flip": false
+          },
+          {
+            "score": 0.331,
+            "u": 704,
+            "v": 376,
+            "flip": false
+          },
+          {
+            "score": 0.327,
+            "u": 704,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.326,
+            "u": 704,
+            "v": 396,
+            "flip": false
+          },
+          {
+            "score": 0.325,
+            "u": 704,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.32,
+            "u": 704,
+            "v": 400,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          38,
+          64
+        ],
+        "top1": 0.534,
+        "dets": [
+          {
+            "score": 0.534,
+            "u": 464,
+            "v": 264,
+            "flip": false
+          },
+          {
+            "score": 0.447,
+            "u": 636,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.443,
+            "u": 464,
+            "v": 268,
+            "flip": false
+          },
+          {
+            "score": 0.432,
+            "u": 464,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.422,
+            "u": 636,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.418,
+            "u": 636,
+            "v": 256,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          38,
+          64
+        ],
+        "top1": 0.505,
+        "dets": [
+          {
+            "score": 0.505,
+            "u": 524,
+            "v": 268,
+            "flip": false
+          },
+          {
+            "score": 0.47,
+            "u": 352,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.428,
+            "u": 352,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.427,
+            "u": 352,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.424,
+            "u": 352,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.424,
+            "u": 524,
+            "v": 264,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-26": {
+      "east": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1": 0.0,
+        "dets": []
+      },
+      "west": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1": 0.0,
+        "dets": []
+      },
+      "south": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1": 0.351,
+        "dets": [
+          {
+            "score": 0.351,
+            "u": 188,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.341,
+            "u": 188,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.337,
+            "u": 376,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.333,
+            "u": 380,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.33,
+            "u": 376,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.317,
+            "u": 380,
+            "v": 252,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1": 0.362,
+        "dets": [
+          {
+            "score": 0.362,
+            "u": 776,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.352,
+            "u": 776,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.346,
+            "u": 584,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.338,
+            "u": 588,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.324,
+            "u": 584,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.324,
+            "u": 588,
+            "v": 260,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-27": {
+      "east": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1": 0.0,
+        "dets": []
+      },
+      "west": {
+        "tmpl_px": [
+          85,
+          91
+        ],
+        "top1": 0.0,
+        "dets": []
+      },
+      "south": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1": 0.327,
+        "dets": [
+          {
+            "score": 0.327,
+            "u": 376,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.318,
+            "u": 188,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.308,
+            "u": 376,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.301,
+            "u": 380,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.295,
+            "u": 184,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.295,
+            "u": 188,
+            "v": 256,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          55,
+          59
+        ],
+        "top1": 0.335,
+        "dets": [
+          {
+            "score": 0.335,
+            "u": 776,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.312,
+            "u": 588,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.312,
+            "u": 584,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.301,
+            "u": 776,
+            "v": 260,
+            "flip": false
+          },
+          {
+            "score": 0.301,
+            "u": 780,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.294,
+            "u": 772,
+            "v": 256,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-28": {
+      "east": {
+        "tmpl_px": [
+          143,
+          160
+        ],
+        "top1": 0.282,
+        "dets": [
+          {
+            "score": 0.282,
+            "u": 640,
+            "v": 324,
+            "flip": false
+          },
+          {
+            "score": 0.278,
+            "u": 660,
+            "v": 324,
+            "flip": false
+          },
+          {
+            "score": 0.276,
+            "u": 180,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.273,
+            "u": 680,
+            "v": 324,
+            "flip": false
+          },
+          {
+            "score": 0.272,
+            "u": 640,
+            "v": 328,
+            "flip": false
+          },
+          {
+            "score": 0.269,
+            "u": 660,
+            "v": 328,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          143,
+          160
+        ],
+        "top1": 0.348,
+        "dets": [
+          {
+            "score": 0.348,
+            "u": 652,
+            "v": 344,
+            "flip": false
+          },
+          {
+            "score": 0.348,
+            "u": 716,
+            "v": 344,
+            "flip": false
+          },
+          {
+            "score": 0.348,
+            "u": 220,
+            "v": 344,
+            "flip": false
+          },
+          {
+            "score": 0.345,
+            "u": 716,
+            "v": 340,
+            "flip": false
+          },
+          {
+            "score": 0.343,
+            "u": 220,
+            "v": 340,
+            "flip": false
+          },
+          {
+            "score": 0.341,
+            "u": 672,
+            "v": 344,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          93,
+          104
+        ],
+        "top1": 0.439,
+        "dets": [
+          {
+            "score": 0.439,
+            "u": 268,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.429,
+            "u": 264,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.388,
+            "u": 268,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.381,
+            "u": 264,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.377,
+            "u": 280,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.375,
+            "u": 252,
+            "v": 224,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          93,
+          104
+        ],
+        "top1": 0.505,
+        "dets": [
+          {
+            "score": 0.505,
+            "u": 668,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.409,
+            "u": 668,
+            "v": 224,
+            "flip": false
+          },
+          {
+            "score": 0.406,
+            "u": 668,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.394,
+            "u": 696,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.391,
+            "u": 640,
+            "v": 228,
+            "flip": false
+          },
+          {
+            "score": 0.39,
+            "u": 680,
+            "v": 228,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-29": {
+      "east": {
+        "tmpl_px": [
+          140,
+          122
+        ],
+        "top1": 0.375,
+        "dets": [
+          {
+            "score": 0.375,
+            "u": 264,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.374,
+            "u": 620,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.372,
+            "u": 264,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "score": 0.365,
+            "u": 620,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "score": 0.36,
+            "u": 268,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.359,
+            "u": 624,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          139,
+          122
+        ],
+        "top1": 0.363,
+        "dets": [
+          {
+            "score": 0.363,
+            "u": 292,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.363,
+            "u": 248,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.359,
+            "u": 244,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.358,
+            "u": 632,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.357,
+            "u": 292,
+            "v": 360,
+            "flip": false
+          },
+          {
+            "score": 0.356,
+            "u": 296,
+            "v": 388,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          91,
+          79
+        ],
+        "top1": 0.319,
+        "dets": [
+          {
+            "score": 0.319,
+            "u": 268,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.317,
+            "u": 268,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.309,
+            "u": 268,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.309,
+            "u": 268,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.3,
+            "u": 392,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.297,
+            "u": 144,
+            "v": 244,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          91,
+          79
+        ],
+        "top1": 0.32,
+        "dets": [
+          {
+            "score": 0.32,
+            "u": 120,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.312,
+            "u": 120,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.312,
+            "u": 792,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.31,
+            "u": 668,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.31,
+            "u": 668,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.304,
+            "u": 792,
+            "v": 252,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-30": {
+      "east": {
+        "tmpl_px": [
+          22,
+          15
+        ],
+        "top1": 0.517,
+        "dets": [
+          {
+            "score": 0.517,
+            "u": 300,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.506,
+            "u": 420,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.505,
+            "u": 368,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.505,
+            "u": 612,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.505,
+            "u": 588,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.494,
+            "u": 516,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          22,
+          16
+        ],
+        "top1": 0.386,
+        "dets": [
+          {
+            "score": 0.386,
+            "u": 424,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.371,
+            "u": 568,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.368,
+            "u": 564,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.365,
+            "u": 584,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.358,
+            "u": 420,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.355,
+            "u": 520,
+            "v": 404,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          14,
+          10
+        ],
+        "top1": 0.335,
+        "dets": [
+          {
+            "score": 0.335,
+            "u": 792,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.315,
+            "u": 816,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.302,
+            "u": 840,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.273,
+            "u": 812,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.268,
+            "u": 788,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.258,
+            "u": 496,
+            "v": 236,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          14,
+          10
+        ],
+        "top1": 0.293,
+        "dets": [
+          {
+            "score": 0.293,
+            "u": 148,
+            "v": 256,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-31": {
+      "east": {
+        "tmpl_px": [
+          24,
+          15
+        ],
+        "top1": 0.485,
+        "dets": [
+          {
+            "score": 0.485,
+            "u": 612,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.484,
+            "u": 416,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.478,
+            "u": 584,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.475,
+            "u": 368,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.47,
+            "u": 560,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.461,
+            "u": 420,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          24,
+          16
+        ],
+        "top1": 0.371,
+        "dets": [
+          {
+            "score": 0.371,
+            "u": 572,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.349,
+            "u": 576,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.337,
+            "u": 568,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.33,
+            "u": 584,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.324,
+            "u": 424,
+            "v": 404,
+            "flip": false
+          },
+          {
+            "score": 0.321,
+            "u": 580,
+            "v": 404,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          15,
+          10
+        ],
+        "top1": 0.309,
+        "dets": [
+          {
+            "score": 0.309,
+            "u": 828,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.305,
+            "u": 792,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.276,
+            "u": 832,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.276,
+            "u": 816,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.275,
+            "u": 824,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.265,
+            "u": 496,
+            "v": 236,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          15,
+          10
+        ],
+        "top1": 0.311,
+        "dets": [
+          {
+            "score": 0.311,
+            "u": 224,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.291,
+            "u": 228,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.29,
+            "u": 236,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.289,
+            "u": 288,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.285,
+            "u": 220,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.279,
+            "u": 284,
+            "v": 240,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-32": {
+      "east": {
+        "tmpl_px": [
+          30,
+          30
+        ],
+        "top1": 0.406,
+        "dets": [
+          {
+            "score": 0.406,
+            "u": 252,
+            "v": 352,
+            "flip": false
+          },
+          {
+            "score": 0.403,
+            "u": 440,
+            "v": 352,
+            "flip": true
+          },
+          {
+            "score": 0.39,
+            "u": 556,
+            "v": 352,
+            "flip": true
+          },
+          {
+            "score": 0.382,
+            "u": 336,
+            "v": 352,
+            "flip": true
+          },
+          {
+            "score": 0.374,
+            "u": 744,
+            "v": 352,
+            "flip": true
+          },
+          {
+            "score": 0.373,
+            "u": 608,
+            "v": 352,
+            "flip": true
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          30,
+          30
+        ],
+        "top1": 0.307,
+        "dets": [
+          {
+            "score": 0.307,
+            "u": 368,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.306,
+            "u": 284,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.275,
+            "u": 704,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.273,
+            "u": 236,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.273,
+            "u": 452,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.27,
+            "u": 624,
+            "v": 372,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          19,
+          19
+        ],
+        "top1": 0.347,
+        "dets": [
+          {
+            "score": 0.347,
+            "u": 860,
+            "v": 248,
+            "flip": true
+          },
+          {
+            "score": 0.316,
+            "u": 836,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.309,
+            "u": 492,
+            "v": 236,
+            "flip": true
+          },
+          {
+            "score": 0.305,
+            "u": 812,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.293,
+            "u": 788,
+            "v": 244,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          19,
+          19
+        ],
+        "top1": 0.345,
+        "dets": [
+          {
+            "score": 0.345,
+            "u": 148,
+            "v": 252,
+            "flip": false
+          },
+          {
+            "score": 0.293,
+            "u": 704,
+            "v": 256,
+            "flip": true
+          },
+          {
+            "score": 0.28,
+            "u": 124,
+            "v": 236,
+            "flip": true
+          },
+          {
+            "score": 0.278,
+            "u": 220,
+            "v": 244,
+            "flip": false
+          },
+          {
+            "score": 0.273,
+            "u": 244,
+            "v": 264,
+            "flip": true
+          },
+          {
+            "score": 0.273,
+            "u": 172,
+            "v": 248,
+            "flip": true
+          }
+        ]
+      }
+    },
+    "SJ-33": {
+      "east": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1": 0.371,
+        "dets": [
+          {
+            "score": 0.371,
+            "u": 420,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.358,
+            "u": 708,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.357,
+            "u": 588,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.354,
+            "u": 616,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.353,
+            "u": 516,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.347,
+            "u": 448,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1": 0.263,
+        "dets": [
+          {
+            "score": 0.263,
+            "u": 756,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "score": 0.26,
+            "u": 344,
+            "v": 372,
+            "flip": false
+          },
+          {
+            "score": 0.256,
+            "u": 752,
+            "v": 340,
+            "flip": false
+          },
+          {
+            "score": 0.255,
+            "u": 248,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "score": 0.255,
+            "u": 752,
+            "v": 336,
+            "flip": false
+          },
+          {
+            "score": 0.254,
+            "u": 264,
+            "v": 372,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          12,
+          8
+        ],
+        "top1": 0.0,
+        "dets": []
+      },
+      "north": {
+        "tmpl_px": [
+          12,
+          8
+        ],
+        "top1": 0.0,
+        "dets": []
+      }
+    },
+    "SJ-34": {
+      "east": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1": 0.431,
+        "dets": [
+          {
+            "score": 0.431,
+            "u": 420,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.417,
+            "u": 588,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.412,
+            "u": 708,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.407,
+            "u": 612,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.404,
+            "u": 516,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.394,
+            "u": 368,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          18,
+          9
+        ],
+        "top1": 0.285,
+        "dets": [
+          {
+            "score": 0.285,
+            "u": 308,
+            "v": 376,
+            "flip": false
+          },
+          {
+            "score": 0.263,
+            "u": 476,
+            "v": 376,
+            "flip": false
+          },
+          {
+            "score": 0.26,
+            "u": 452,
+            "v": 348,
+            "flip": false
+          },
+          {
+            "score": 0.26,
+            "u": 536,
+            "v": 348,
+            "flip": false
+          },
+          {
+            "score": 0.259,
+            "u": 392,
+            "v": 376,
+            "flip": false
+          },
+          {
+            "score": 0.258,
+            "u": 312,
+            "v": 376,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          12,
+          8
+        ],
+        "top1": 0.295,
+        "dets": [
+          {
+            "score": 0.295,
+            "u": 876,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.286,
+            "u": 872,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.286,
+            "u": 496,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "score": 0.286,
+            "u": 828,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.285,
+            "u": 760,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "score": 0.282,
+            "u": 760,
+            "v": 252,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          12,
+          8
+        ],
+        "top1": 0.287,
+        "dets": [
+          {
+            "score": 0.287,
+            "u": 140,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.285,
+            "u": 136,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.282,
+            "u": 224,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.28,
+            "u": 128,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.275,
+            "u": 248,
+            "v": 256,
+            "flip": false
+          },
+          {
+            "score": 0.274,
+            "u": 132,
+            "v": 240,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-35": {
+      "east": {
+        "tmpl_px": [
+          18,
+          13
+        ],
+        "top1": 0.47,
+        "dets": [
+          {
+            "score": 0.47,
+            "u": 420,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.47,
+            "u": 516,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.463,
+            "u": 588,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.448,
+            "u": 612,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.437,
+            "u": 368,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.436,
+            "u": 492,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          18,
+          13
+        ],
+        "top1": 0.269,
+        "dets": [
+          {
+            "score": 0.269,
+            "u": 264,
+            "v": 328,
+            "flip": false
+          },
+          {
+            "score": 0.257,
+            "u": 536,
+            "v": 340,
+            "flip": false
+          },
+          {
+            "score": 0.256,
+            "u": 620,
+            "v": 340,
+            "flip": false
+          },
+          {
+            "score": 0.254,
+            "u": 444,
+            "v": 380,
+            "flip": false
+          },
+          {
+            "score": 0.252,
+            "u": 248,
+            "v": 324,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          11,
+          8
+        ],
+        "top1": 0.275,
+        "dets": [
+          {
+            "score": 0.275,
+            "u": 796,
+            "v": 252,
+            "flip": true
+          },
+          {
+            "score": 0.255,
+            "u": 832,
+            "v": 236,
+            "flip": false
+          },
+          {
+            "score": 0.252,
+            "u": 816,
+            "v": 252,
+            "flip": true
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          11,
+          8
+        ],
+        "top1": 0.264,
+        "dets": [
+          {
+            "score": 0.264,
+            "u": 360,
+            "v": 236,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-36": {
+      "east": {
+        "tmpl_px": [
+          32,
+          41
+        ],
+        "top1": 0.615,
+        "dets": [
+          {
+            "score": 0.615,
+            "u": 748,
+            "v": 152,
+            "flip": false
+          },
+          {
+            "score": 0.544,
+            "u": 244,
+            "v": 152,
+            "flip": true
+          },
+          {
+            "score": 0.282,
+            "u": 440,
+            "v": 104,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          32,
+          41
+        ],
+        "top1": 0.267,
+        "dets": [
+          {
+            "score": 0.267,
+            "u": 516,
+            "v": 128,
+            "flip": false
+          },
+          {
+            "score": 0.255,
+            "u": 460,
+            "v": 128,
+            "flip": false
+          },
+          {
+            "score": 0.254,
+            "u": 572,
+            "v": 128,
+            "flip": true
+          },
+          {
+            "score": 0.251,
+            "u": 412,
+            "v": 128,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          21,
+          27
+        ],
+        "top1": 0.0,
+        "dets": []
+      },
+      "north": {
+        "tmpl_px": [
+          21,
+          27
+        ],
+        "top1": 0.263,
+        "dets": [
+          {
+            "score": 0.263,
+            "u": 732,
+            "v": 136,
+            "flip": true
+          },
+          {
+            "score": 0.251,
+            "u": 692,
+            "v": 128,
+            "flip": true
+          },
+          {
+            "score": 0.25,
+            "u": 700,
+            "v": 92,
+            "flip": true
+          }
+        ]
+      }
+    },
+    "SJ-37": {
+      "east": {
+        "tmpl_px": [
+          213,
+          84
+        ],
+        "top1": 0.659,
+        "dets": [
+          {
+            "score": 0.659,
+            "u": 408,
+            "v": 24,
+            "flip": false
+          },
+          {
+            "score": 0.539,
+            "u": 404,
+            "v": 24,
+            "flip": false
+          },
+          {
+            "score": 0.538,
+            "u": 408,
+            "v": 28,
+            "flip": false
+          },
+          {
+            "score": 0.458,
+            "u": 404,
+            "v": 28,
+            "flip": false
+          },
+          {
+            "score": 0.435,
+            "u": 408,
+            "v": 20,
+            "flip": false
+          },
+          {
+            "score": 0.391,
+            "u": 412,
+            "v": 24,
+            "flip": false
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          213,
+          84
+        ],
+        "top1": 0.65,
+        "dets": [
+          {
+            "score": 0.65,
+            "u": 400,
+            "v": 48,
+            "flip": false
+          },
+          {
+            "score": 0.622,
+            "u": 404,
+            "v": 48,
+            "flip": false
+          },
+          {
+            "score": 0.479,
+            "u": 400,
+            "v": 44,
+            "flip": false
+          },
+          {
+            "score": 0.466,
+            "u": 404,
+            "v": 44,
+            "flip": false
+          },
+          {
+            "score": 0.431,
+            "u": 400,
+            "v": 52,
+            "flip": false
+          },
+          {
+            "score": 0.411,
+            "u": 404,
+            "v": 52,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          139,
+          55
+        ],
+        "top1": 0.0,
+        "dets": []
+      },
+      "north": {
+        "tmpl_px": [
+          139,
+          55
+        ],
+        "top1": 0.0,
+        "dets": []
+      }
+    },
+    "SJ-38": {
+      "east": {
+        "tmpl_px": [
+          42,
+          46
+        ],
+        "top1": 0.316,
+        "dets": [
+          {
+            "score": 0.316,
+            "u": 736,
+            "v": 152,
+            "flip": false
+          },
+          {
+            "score": 0.308,
+            "u": 248,
+            "v": 152,
+            "flip": true
+          },
+          {
+            "score": 0.303,
+            "u": 340,
+            "v": 152,
+            "flip": false
+          },
+          {
+            "score": 0.296,
+            "u": 568,
+            "v": 152,
+            "flip": false
+          },
+          {
+            "score": 0.29,
+            "u": 496,
+            "v": 40,
+            "flip": true
+          },
+          {
+            "score": 0.284,
+            "u": 644,
+            "v": 152,
+            "flip": true
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          42,
+          46
+        ],
+        "top1": 0.291,
+        "dets": [
+          {
+            "score": 0.291,
+            "u": 492,
+            "v": 64,
+            "flip": true
+          },
+          {
+            "score": 0.282,
+            "u": 424,
+            "v": 84,
+            "flip": false
+          },
+          {
+            "score": 0.27,
+            "u": 552,
+            "v": 84,
+            "flip": true
+          },
+          {
+            "score": 0.265,
+            "u": 796,
+            "v": 300,
+            "flip": true
+          },
+          {
+            "score": 0.26,
+            "u": 564,
+            "v": 312,
+            "flip": true
+          },
+          {
+            "score": 0.251,
+            "u": 504,
+            "v": 312,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          27,
+          30
+        ],
+        "top1": 0.291,
+        "dets": [
+          {
+            "score": 0.291,
+            "u": 736,
+            "v": 188,
+            "flip": true
+          },
+          {
+            "score": 0.275,
+            "u": 120,
+            "v": 196,
+            "flip": false
+          },
+          {
+            "score": 0.265,
+            "u": 504,
+            "v": 188,
+            "flip": true
+          },
+          {
+            "score": 0.263,
+            "u": 200,
+            "v": 148,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          27,
+          30
+        ],
+        "top1": 0.302,
+        "dets": [
+          {
+            "score": 0.302,
+            "u": 164,
+            "v": 216,
+            "flip": false
+          },
+          {
+            "score": 0.298,
+            "u": 496,
+            "v": 192,
+            "flip": false
+          },
+          {
+            "score": 0.281,
+            "u": 596,
+            "v": 152,
+            "flip": false
+          },
+          {
+            "score": 0.279,
+            "u": 240,
+            "v": 208,
+            "flip": false
+          },
+          {
+            "score": 0.276,
+            "u": 260,
+            "v": 192,
+            "flip": false
+          },
+          {
+            "score": 0.267,
+            "u": 132,
+            "v": 224,
+            "flip": false
+          }
+        ]
+      }
+    },
+    "SJ-39": {
+      "east": {
+        "tmpl_px": [
+          44,
+          48
+        ],
+        "top1": 0.337,
+        "dets": [
+          {
+            "score": 0.337,
+            "u": 256,
+            "v": 332,
+            "flip": true
+          },
+          {
+            "score": 0.336,
+            "u": 728,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.311,
+            "u": 516,
+            "v": 332,
+            "flip": false
+          },
+          {
+            "score": 0.308,
+            "u": 764,
+            "v": 356,
+            "flip": false
+          },
+          {
+            "score": 0.308,
+            "u": 220,
+            "v": 356,
+            "flip": true
+          }
+        ]
+      },
+      "west": {
+        "tmpl_px": [
+          44,
+          48
+        ],
+        "top1": 0.298,
+        "dets": [
+          {
+            "score": 0.298,
+            "u": 712,
+            "v": 360,
+            "flip": true
+          },
+          {
+            "score": 0.286,
+            "u": 260,
+            "v": 356,
+            "flip": true
+          },
+          {
+            "score": 0.283,
+            "u": 216,
+            "v": 360,
+            "flip": true
+          },
+          {
+            "score": 0.271,
+            "u": 752,
+            "v": 356,
+            "flip": true
+          },
+          {
+            "score": 0.266,
+            "u": 628,
+            "v": 356,
+            "flip": false
+          }
+        ]
+      },
+      "south": {
+        "tmpl_px": [
+          29,
+          31
+        ],
+        "top1": 0.552,
+        "dets": [
+          {
+            "score": 0.552,
+            "u": 752,
+            "v": 248,
+            "flip": false
+          },
+          {
+            "score": 0.348,
+            "u": 816,
+            "v": 236,
+            "flip": true
+          },
+          {
+            "score": 0.345,
+            "u": 856,
+            "v": 232,
+            "flip": false
+          },
+          {
+            "score": 0.344,
+            "u": 776,
+            "v": 236,
+            "flip": true
+          },
+          {
+            "score": 0.339,
+            "u": 480,
+            "v": 232,
+            "flip": false
+          }
+        ]
+      },
+      "north": {
+        "tmpl_px": [
+          29,
+          31
+        ],
+        "top1": 0.526,
+        "dets": [
+          {
+            "score": 0.526,
+            "u": 248,
+            "v": 252,
+            "flip": true
+          },
+          {
+            "score": 0.397,
+            "u": 224,
+            "v": 240,
+            "flip": true
+          },
+          {
+            "score": 0.327,
+            "u": 204,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.325,
+            "u": 852,
+            "v": 240,
+            "flip": false
+          },
+          {
+            "score": 0.325,
+            "u": 180,
+            "v": 240,
+            "flip": false
+          }
+        ]
+      }
+    }
+  }
+}

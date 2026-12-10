@@ -1,0 +1,165 @@
+{
+  "baseline": "/home/ctq/下载/work/stage3_refinement/experiments/full_facade_ba_cyl_surface_v3/stage3_ba_facade_with_ctx.obj",
+  "modified_groups": [
+    "SJ-32_east_26",
+    "SJ-35_north_28",
+    "col_front_north_06"
+  ],
+  "n_groups_per_obj": 131,
+  "camera_model": "Fixed SIMPLE_RADIAL",
+  "cad_axis_initialization": {
+    "source_drawing_labels": [
+      "north elevation ① to ⑨",
+      "east elevation A to H",
+      "floor-plan intersections ⑨ / north outer line and ⑫/A",
+      "SJ-35 / SJ-32 details"
+    ],
+    "north_1_to_9_chain_m": [
+      5.26,
+      5.79,
+      5.23,
+      3.31,
+      3.405,
+      3.815,
+      3.83,
+      3.385
+    ],
+    "east_A_to_H_chain_m": [
+      3.2,
+      3.87,
+      4.48,
+      3.83,
+      3.2
+    ],
+    "front_north_exterior_offset_from_H_m_graphic_read": 1.5153846153846156,
+    "cad_seed_m": {
+      "SJ-35_north_28": [
+        34.025,
+        10.805384615384616,
+        5.232531428210444
+      ],
+      "SJ-32_east_26": [
+        40.725,
+        -9.290000000000001,
+        3.99
+      ]
+    },
+    "enu_seed_m": {
+      "SJ-35_north_28": [
+        -5.061709526050716,
+        5.236553901902044,
+        4.452531428210444
+      ],
+      "SJ-32_east_26": [
+        2.1446501779990257,
+        -14.682855292551611,
+        3.21
+      ]
+    }
+  },
+  "SJ-35_north_28": {
+    "column": "col_front_north_06",
+    "piv_enu_m": [
+      -4.872647989866764,
+      5.310975081415869,
+      4.776512919781621
+    ],
+    "delta_xyz_m": [
+      0.03360262247799751,
+      -0.10891037622463333,
+      -0.011517281480332934
+    ],
+    "delta_yaw_deg": 0.6885014068954026,
+    "shaft_head_diameter_mm": 230,
+    "original_shaft_base_diameter_mm": 320,
+    "shaft_transition_z_m": [
+      3.6,
+      4.321512919781621
+    ],
+    "round_end_landmarks": [
+      {
+        "photo": "DJI_20260417090626_0309_V.JPG",
+        "feature": "P1",
+        "target_source_image_uv": [
+          3559.5469696969694,
+          340.2893939393939
+        ],
+        "before_source_image_error_px": 71.57336189590747,
+        "after_source_image_error_px": 8.632289002534911
+      },
+      {
+        "photo": "DJI_20260417090626_0309_V.JPG",
+        "feature": "P2",
+        "target_source_image_uv": [
+          3313.9075757575756,
+          342.6742424242424
+        ],
+        "before_source_image_error_px": 57.24442046367452,
+        "after_source_image_error_px": 4.314483393862464
+      },
+      {
+        "photo": "DJI_20260417091102_0688_V.JPG",
+        "feature": "P1",
+        "target_source_image_uv": [
+          2624.9727272727273,
+          299.16363636363633
+        ],
+        "before_source_image_error_px": 53.007855946672194,
+        "after_source_image_error_px": 5.715218590725639
+      }
+    ],
+    "no_rigid_roll_or_pitch": true,
+    "landmark_mean_error_source_px": {
+      "before": 60.60854610208472,
+      "after": 6.220663662374338
+    }
+  },
+  "SJ-32_east_26": {
+    "piv_enu_m": [
+      2.1816092963335167,
+      -14.993566183171229,
+      3.1944303530518496
+    ],
+    "delta_xyz_m": [
+      -0.06120334030176089,
+      0.1263298557638901,
+      -0.10319923118008756
+    ],
+    "context_column_head_diameter_mm": 310,
+    "landmark_cap": {
+      "photo": "DJI_20260417090839_0499_V.JPG",
+      "source_target_uv": [
+        1773.0848484848484,
+        629.8666666666667
+      ],
+      "sparse_cap_plane_y_m": -15.2535,
+      "before_source_image_error_px": 111.4337936186492,
+      "after_source_image_error_px": 1.1869254318424454e-12
+    },
+    "R": {
+      "photo": "DJI_20260417090839_0499_V.JPG",
+      "source_target_uv": [
+        1939.6981818181819,
+        703.5345454545454
+      ],
+      "enu_m": [
+        2.4763347418901436,
+        -15.169999627968881,
+        3.82943035305185
+      ],
+      "local_vase_translation_enu_m": [
+        -0.06818372827486474,
+        0.1704766504032733,
+        0.085000346296769
+      ],
+      "nearby_track_candidates": 4,
+      "track_depth_m": 5.876539645116253,
+      "bearing_ray_depth_m": 5.852253338227847,
+      "foot_to_context_beam_gap_m": 4.157680626448723e-07,
+      "before_source_image_error_px": 163.22784112985008,
+      "after_source_image_error_px": 1.6077746776921857e-12
+    },
+    "limitation": "Vase spout and opposite profile are not resolved in the CAD approximation. Lantern/wall occlude the column in parts of the audit views."
+  },
+  "local_edit": "Independent manual alignments. The global V3 BA closure is not re-solved for these two corners."
+}

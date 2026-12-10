@@ -1,0 +1,3366 @@
+{
+  "scope": "63 件斗栱独立按图纸落位，其他 68 个模型组沿用原件。投影用于对照。",
+  "座基准": "坐斗底，CAD 米。CAD 到 ENU 使用项目固定坐标换算。",
+  "sources": {
+    "北立面": "/home/ctq/下载/考古/济南清真南大寺_SfM交接/大殿平立剖图纸/截屏2026-12-01 13.04.00.png",
+    "南立面": "/home/ctq/下载/考古/济南清真南大寺_SfM交接/大殿平立剖图纸/截屏2026-12-01 13.03.49.png",
+    "东立面": "/home/ctq/下载/考古/济南清真南大寺_SfM交接/大殿平立剖图纸/截屏2026-12-01 13.04.08.png",
+    "平面": "/home/ctq/下载/考古/济南清真南大寺_SfM交接/大殿平立剖图纸/截屏2026-12-01 13.13.00.png",
+    "前殿4-4剖面": "/home/ctq/下载/考古/济南清真南大寺_SfM交接/大殿平立剖图纸/截屏2026-12-01 13.13.55.png",
+    "抱厦3-3剖面": "/home/ctq/下载/考古/济南清真南大寺_SfM交接/大殿平立剖图纸/截屏2026-12-01 13.14.02.png",
+    "2018局部大样": "/home/ctq/下载/work/南大寺局部大样.pdf"
+  },
+  "axis_x_m": {
+    "1": 0.0,
+    "2": 5.26,
+    "3": 11.05,
+    "4": 16.28,
+    "5": 19.59,
+    "6": 22.995,
+    "7": 26.81,
+    "8": 30.64,
+    "9": 34.025,
+    "10": 35.195,
+    "11": 39.365,
+    "12": 40.725
+  },
+  "axis_y_m": {
+    "A": -9.29,
+    "B": -6.09,
+    "D": -2.22,
+    "E": 2.26,
+    "G": 6.09,
+    "H": 9.29
+  },
+  "front_corridor_y_m": {
+    "north": 10.819374149659863,
+    "south": -10.80673469387755
+  },
+  "front_corridor_plan_pixels": {
+    "A": 939.0,
+    "H": 204.0,
+    "north_column_center": 143.5,
+    "south_column_center": 999.0
+  },
+  "cad_to_enu": {
+    "yaw_deg": 1.45,
+    "pivot": [
+      8.155,
+      0.0
+    ],
+    "translation": [
+      -30.65,
+      -6.22,
+      -0.78
+    ]
+  },
+  "elevation_axis_dimension_tick_px": {
+    "north": [
+      [
+        12,
+        439.5
+      ],
+      [
+        11,
+        504.0
+      ],
+      [
+        10,
+        701.5
+      ],
+      [
+        9,
+        757.0
+      ],
+      [
+        8,
+        918.0
+      ],
+      [
+        7,
+        1099.0
+      ],
+      [
+        6,
+        1279.5
+      ],
+      [
+        5,
+        1441.5
+      ]
+    ],
+    "south": [
+      [
+        5,
+        1411.5
+      ],
+      [
+        6,
+        1573.0
+      ],
+      [
+        7,
+        1753.8
+      ],
+      [
+        8,
+        1935.5
+      ],
+      [
+        9,
+        2095.5
+      ],
+      [
+        10,
+        2151.0
+      ],
+      [
+        11,
+        2348.5
+      ],
+      [
+        12,
+        2413.0
+      ]
+    ],
+    "east": [
+      [
+        "A",
+        487.5
+      ],
+      [
+        "B",
+        638.8
+      ],
+      [
+        "D",
+        822.5
+      ],
+      [
+        "E",
+        1034.2
+      ],
+      [
+        "G",
+        1216.5
+      ],
+      [
+        "H",
+        1367.5
+      ]
+    ]
+  },
+  "elevation_z_marks_m_and_px": {
+    "east": [
+      [
+        0.0,
+        865.4
+      ],
+      [
+        4.65,
+        645.4
+      ]
+    ],
+    "north": [
+      [
+        0.0,
+        924.5
+      ],
+      [
+        6.19,
+        630.5
+      ]
+    ],
+    "south": [
+      [
+        0.0,
+        915.4
+      ],
+      [
+        5.06,
+        675.8
+      ]
+    ]
+  },
+  "elevation_seat_contact_v_px": {
+    "('east', 'baoxia')": 672.0,
+    "('north', 'baoxia')": 731.5,
+    "('south', 'baoxia')": 721.6,
+    "('north', 'front')": 665.0,
+    "('south', 'front')": 657.8
+  },
+  "unknown_front_angular_note": "前殿5.775与5.545线不直接用作坐斗底；此版用立面中接触线读数。",
+  "instances": [
+    {
+      "instance": "SJ-30_east_12",
+      "type": "SJ-30",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -6.09,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        2.063676,
+        -11.48388,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "B 轴 Y，东立面 A–H 数字尺寸链",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": "⑫/B",
+      "seat_mark_uv_elevation_px": [
+        638.8,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 639.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.168,
+        -11.46681,
+        3.29239
+      ],
+      "delta_enu_mm": [
+        -104.32,
+        -17.07,
+        15.38
+      ],
+      "previous_photo": "DJI_20260417090453_0176_V.JPG",
+      "image": "cases/SJ-30_east_12.png",
+      "photo_comparison_crop": [
+        979,
+        1212,
+        2466,
+        2699
+      ]
+    },
+    {
+      "instance": "SJ-30_east_18",
+      "type": "SJ-30",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        2.26,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.852382,
+        -3.136554,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "E 轴 Y，东立面 A–H 数字尺寸链",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": "⑫/E",
+      "seat_mark_uv_elevation_px": [
+        1034.2,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1035.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        1.971215,
+        -3.17918,
+        3.29056
+      ],
+      "delta_enu_mm": [
+        -118.83,
+        42.63,
+        17.21
+      ],
+      "previous_photo": "DJI_20260417090450_0173_V.JPG",
+      "image": "cases/SJ-30_east_18.png",
+      "photo_comparison_crop": [
+        2509,
+        0,
+        4706,
+        1925
+      ]
+    },
+    {
+      "instance": "SJ-30_east_23",
+      "type": "SJ-30",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -2.22,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.965747,
+        -7.615119,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "D 轴 Y，东立面 A–H 数字尺寸链",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": "⑫/D",
+      "seat_mark_uv_elevation_px": [
+        822.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 822.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.07398,
+        -7.598985,
+        3.29562
+      ],
+      "delta_enu_mm": [
+        -108.23,
+        -16.13,
+        12.15
+      ],
+      "previous_photo": "DJI_20260417090421_0131_V.JPG",
+      "image": "cases/SJ-30_east_23.png",
+      "photo_comparison_crop": [
+        1628,
+        1443,
+        2087,
+        1903
+      ]
+    },
+    {
+      "instance": "SJ-30_east_25",
+      "type": "SJ-30",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        6.09,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.755466,
+        0.69222,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "G 轴 Y，东立面 A–H 数字尺寸链",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": "⑫/G",
+      "seat_mark_uv_elevation_px": [
+        1216.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1218.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        1.88345,
+        0.68554,
+        3.29431
+      ],
+      "delta_enu_mm": [
+        -127.98,
+        6.68,
+        13.46
+      ],
+      "previous_photo": "DJI_20260417090449_0171_V.JPG",
+      "image": "cases/SJ-30_east_25.png",
+      "photo_comparison_crop": [
+        2796,
+        87,
+        4300,
+        1591
+      ]
+    },
+    {
+      "instance": "SJ-31_east_05",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -5.12724,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        2.039313,
+        -10.521428,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        684.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 684.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.14061,
+        -10.3204,
+        3.29373
+      ],
+      "delta_enu_mm": [
+        -101.3,
+        -201.03,
+        14.04
+      ],
+      "previous_photo": "DJI_20260417090437_0154_V.JPG",
+      "image": "cases/SJ-31_east_05.png",
+      "photo_comparison_crop": [
+        837,
+        256,
+        1847,
+        1266
+      ]
+    },
+    {
+      "instance": "SJ-31_east_06",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -1.3312,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.943256,
+        -6.726599,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        864.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 864.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.05209,
+        -6.68645,
+        3.29542
+      ],
+      "delta_enu_mm": [
+        -108.83,
+        -40.15,
+        12.35
+      ],
+      "previous_photo": "DJI_20260417090420_0130_V.JPG",
+      "image": "cases/SJ-31_east_06.png",
+      "photo_comparison_crop": [
+        1699,
+        1434,
+        2145,
+        1880
+      ]
+    },
+    {
+      "instance": "SJ-31_east_07",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        5.14458,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.779389,
+        -0.252897,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1171.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1171.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        1.90236,
+        -0.14068,
+        3.29664
+      ],
+      "delta_enu_mm": [
+        -122.97,
+        -112.22,
+        11.13
+      ],
+      "previous_photo": "DJI_20260417090449_0171_V.JPG",
+      "image": "cases/SJ-31_east_07.png",
+      "photo_comparison_crop": [
+        2424,
+        0,
+        4042,
+        1471
+      ]
+    },
+    {
+      "instance": "SJ-31_east_08",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        1.35638,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.875248,
+        -4.039883,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        991.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 991.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        1.99375,
+        -4.110545,
+        3.28973
+      ],
+      "delta_enu_mm": [
+        -118.5,
+        70.66,
+        18.04
+      ],
+      "previous_photo": "DJI_20260417090438_0155_V.JPG",
+      "image": "cases/SJ-31_east_08.png",
+      "photo_comparison_crop": [
+        4141,
+        0,
+        5280,
+        1057
+      ]
+    },
+    {
+      "instance": "SJ-31_east_09",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -3.19961,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.990536,
+        -8.594419,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        776.0,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 776.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.09485,
+        -8.54341,
+        3.29493
+      ],
+      "delta_enu_mm": [
+        -104.31,
+        -51.01,
+        12.84
+      ],
+      "previous_photo": "DJI_20260417090419_0128_V.JPG",
+      "image": "cases/SJ-31_east_09.png",
+      "photo_comparison_crop": [
+        1690,
+        1423,
+        2123,
+        1857
+      ]
+    },
+    {
+      "instance": "SJ-31_east_10",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        3.22223,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.828034,
+        -2.174635,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1080.0,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1080.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        1.94899,
+        -2.291725,
+        3.29369
+      ],
+      "delta_enu_mm": [
+        -120.96,
+        117.09,
+        14.08
+      ],
+      "previous_photo": "DJI_20260417090450_0172_V.JPG",
+      "image": "cases/SJ-31_east_10.png",
+      "photo_comparison_crop": [
+        2494,
+        0,
+        4436,
+        1684
+      ]
+    },
+    {
+      "instance": "SJ-31_east_11",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        0.46758,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.897739,
+        -4.928403,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        949.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 949.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.009975,
+        -4.85455,
+        3.2946
+      ],
+      "delta_enu_mm": [
+        -112.24,
+        -73.85,
+        13.17
+      ],
+      "previous_photo": "DJI_20260417090451_0174_V.JPG",
+      "image": "cases/SJ-31_east_11.png",
+      "photo_comparison_crop": [
+        2007,
+        0,
+        4288,
+        1835
+      ]
+    },
+    {
+      "instance": "SJ-31_east_13",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -4.15816,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        2.014791,
+        -9.552659,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        730.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 730.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.11807,
+        -9.518275,
+        3.2922
+      ],
+      "delta_enu_mm": [
+        -103.28,
+        -34.38,
+        15.57
+      ],
+      "previous_photo": "DJI_20260417090419_0128_V.JPG",
+      "image": "cases/SJ-31_east_13.png",
+      "photo_comparison_crop": [
+        1551,
+        1421,
+        1988,
+        1858
+      ]
+    },
+    {
+      "instance": "SJ-31_east_14",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        4.1834,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.803711,
+        -1.213766,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1125.75,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1125.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        1.92329,
+        -1.094065,
+        3.29512
+      ],
+      "delta_enu_mm": [
+        -119.58,
+        -119.7,
+        12.65
+      ],
+      "previous_photo": "DJI_20260417090450_0172_V.JPG",
+      "image": "cases/SJ-31_east_14.png",
+      "photo_comparison_crop": [
+        3046,
+        0,
+        4945,
+        1778
+      ]
+    },
+    {
+      "instance": "SJ-31_east_15",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -0.4371,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.920631,
+        -5.83279,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        906.75,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 907.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.03003,
+        -5.766175,
+        3.29403
+      ],
+      "delta_enu_mm": [
+        -109.4,
+        -66.61,
+        13.74
+      ],
+      "previous_photo": "DJI_20260417090421_0131_V.JPG",
+      "image": "cases/SJ-31_east_15.png",
+      "photo_comparison_crop": [
+        1918,
+        1444,
+        2368,
+        1894
+      ]
+    },
+    {
+      "instance": "SJ-31_east_16",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -8.54975,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        2.125918,
+        -13.942841,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        522.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 525.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.21384,
+        -13.64828,
+        3.29017
+      ],
+      "delta_enu_mm": [
+        -87.92,
+        -294.56,
+        17.6
+      ],
+      "previous_photo": "DJI_20260417090453_0177_V.JPG",
+      "image": "cases/SJ-31_east_16.png",
+      "photo_comparison_crop": [
+        1495,
+        1057,
+        2712,
+        2274
+      ]
+    },
+    {
+      "instance": "SJ-31_east_17",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        7.74828,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.713504,
+        2.349967,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1294.75,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1297.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        1.84411,
+        2.487235,
+        3.29919
+      ],
+      "delta_enu_mm": [
+        -130.61,
+        -137.27,
+        8.58
+      ],
+      "previous_photo": "DJI_20260417090448_0170_V.JPG",
+      "image": "cases/SJ-31_east_17.png",
+      "photo_comparison_crop": [
+        2562,
+        0,
+        3910,
+        1326
+      ]
+    },
+    {
+      "instance": "SJ-31_east_19",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        6.93238,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.73415,
+        1.534334,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1256.25,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1256.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        1.86526,
+        1.570415,
+        3.29697
+      ],
+      "delta_enu_mm": [
+        -131.11,
+        -36.08,
+        10.8
+      ],
+      "previous_photo": "DJI_20260417090448_0170_V.JPG",
+      "image": "cases/SJ-31_east_19.png",
+      "photo_comparison_crop": [
+        2273,
+        0,
+        3736,
+        1235
+      ]
+    },
+    {
+      "instance": "SJ-31_east_20",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -6.91591,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        2.084575,
+        -12.309524,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        599.75,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 602.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.18155,
+        -12.220955,
+        3.29124
+      ],
+      "delta_enu_mm": [
+        -96.97,
+        -88.57,
+        16.53
+      ],
+      "previous_photo": "DJI_20260417090453_0176_V.JPG",
+      "image": "cases/SJ-31_east_20.png",
+      "photo_comparison_crop": [
+        894,
+        1397,
+        2272,
+        2775
+      ]
+    },
+    {
+      "instance": "SJ-31_east_22",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        8.56947,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        1.692724,
+        3.170896,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1333.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1333.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        1.81949,
+        3.25204,
+        3.29602
+      ],
+      "delta_enu_mm": [
+        -126.77,
+        -81.14,
+        11.75
+      ],
+      "previous_photo": "DJI_20260417090448_0170_V.JPG",
+      "image": "cases/SJ-31_east_22.png",
+      "photo_comparison_crop": [
+        2785,
+        140,
+        4042,
+        1397
+      ]
+    },
+    {
+      "instance": "SJ-31_east_24",
+      "type": "SJ-31",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -7.73019,
+        4.08777
+      ],
+      "enu_xyz_m": [
+        2.10518,
+        -13.12354,
+        3.307773
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "东立面坐斗中心图面量读，按 A–H 尺寸链标定",
+        "z": "east 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        561.25,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 561.5,
+      "orientation_outward_in_enu": [
+        0.9996797880281931,
+        0.02530457286552966
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        2.207385,
+        -13.07478,
+        3.2855
+      ],
+      "delta_enu_mm": [
+        -102.21,
+        -48.76,
+        22.27
+      ],
+      "previous_photo": "DJI_20260417090453_0177_V.JPG",
+      "image": "cases/SJ-31_east_24.png",
+      "photo_comparison_crop": [
+        1529,
+        889,
+        2855,
+        2215
+      ]
+    },
+    {
+      "instance": "SJ-31_north_11",
+      "type": "SJ-31",
+      "facade": "north",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        36.58852,
+        9.29,
+        4.0635
+      ],
+      "enu_xyz_m": [
+        -2.460665,
+        3.786523,
+        3.283503
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图与抱厦 3-3 剖面 H 轴承托线，采用轴线深度",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        635.5,
+        731.5
+      ],
+      "catalog_center_u_px_for_identity_only": 635.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -2.606345,
+        4.28401,
+        3.29017
+      ],
+      "delta_enu_mm": [
+        145.68,
+        -497.49,
+        -6.67
+      ],
+      "previous_photo": "DJI_20260417090626_0310_V.JPG",
+      "image": "cases/SJ-31_north_11.png",
+      "photo_comparison_crop": [
+        702,
+        0,
+        2969,
+        1792
+      ]
+    },
+    {
+      "instance": "SJ-31_north_15",
+      "type": "SJ-31",
+      "facade": "north",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        37.98204,
+        9.29,
+        4.0635
+      ],
+      "enu_xyz_m": [
+        -1.067592,
+        3.821786,
+        3.283503
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图与抱厦 3-3 剖面 H 轴承托线，采用轴线深度",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        569.5,
+        731.5
+      ],
+      "catalog_center_u_px_for_identity_only": 569.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -1.13369,
+        4.32509,
+        3.28669
+      ],
+      "delta_enu_mm": [
+        66.1,
+        -503.3,
+        -3.19
+      ],
+      "previous_photo": "DJI_20260417091106_0695_V.JPG",
+      "image": "cases/SJ-31_north_15.png",
+      "photo_comparison_crop": [
+        2626,
+        0,
+        4966,
+        1952
+      ]
+    },
+    {
+      "instance": "SJ-31_north_18",
+      "type": "SJ-31",
+      "facade": "north",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        39.37554,
+        9.29,
+        4.0635
+      ],
+      "enu_xyz_m": [
+        0.325466,
+        3.857048,
+        3.283503
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图与抱厦 3-3 剖面 H 轴承托线，采用轴线深度",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        503.5,
+        731.5
+      ],
+      "catalog_center_u_px_for_identity_only": 504.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        0.2127,
+        4.366315,
+        3.28725
+      ],
+      "delta_enu_mm": [
+        112.77,
+        -509.27,
+        -3.75
+      ],
+      "previous_photo": "DJI_20260417091107_0696_V.JPG",
+      "image": "cases/SJ-31_north_18.png",
+      "photo_comparison_crop": [
+        2023,
+        106,
+        3997,
+        2080
+      ]
+    },
+    {
+      "instance": "SJ-31_south_10",
+      "type": "SJ-31",
+      "facade": "south",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        36.57796,
+        -9.29,
+        4.09277
+      ],
+      "enu_xyz_m": [
+        -2.00106,
+        -14.787794,
+        3.312771
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图与抱厦 3-3 剖面 A 轴承托线，采用轴线深度",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        2216.5,
+        721.6
+      ],
+      "catalog_center_u_px_for_identity_only": 2216.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -1.916635,
+        -15.241735,
+        3.29524
+      ],
+      "delta_enu_mm": [
+        -84.42,
+        453.94,
+        17.53
+      ],
+      "previous_photo": "DJI_20260417090836_0495_V.JPG",
+      "image": "cases/SJ-31_south_10.png",
+      "photo_comparison_crop": [
+        76,
+        0,
+        2171,
+        1800
+      ]
+    },
+    {
+      "instance": "SJ-31_south_13",
+      "type": "SJ-31",
+      "facade": "south",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        39.35972,
+        -9.29,
+        4.09277
+      ],
+      "enu_xyz_m": [
+        0.779809,
+        -14.717403,
+        3.312771
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图与抱厦 3-3 剖面 A 轴承托线，采用轴线深度",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        2348.25,
+        721.6
+      ],
+      "catalog_center_u_px_for_identity_only": 2348.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        0.790195,
+        -15.160105,
+        3.29365
+      ],
+      "delta_enu_mm": [
+        -10.39,
+        442.7,
+        19.12
+      ],
+      "previous_photo": "DJI_20260417090840_0501_V.JPG",
+      "image": "cases/SJ-31_south_13.png",
+      "photo_comparison_crop": [
+        2038,
+        0,
+        3993,
+        1775
+      ]
+    },
+    {
+      "instance": "SJ-31_south_14",
+      "type": "SJ-31",
+      "facade": "south",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        37.97148,
+        -9.29,
+        4.09277
+      ],
+      "enu_xyz_m": [
+        -0.607987,
+        -14.752532,
+        3.312771
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图与抱厦 3-3 剖面 A 轴承托线，采用轴线深度",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        2282.5,
+        721.6
+      ],
+      "catalog_center_u_px_for_identity_only": 2282.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -0.58858,
+        -15.199885,
+        3.29429
+      ],
+      "delta_enu_mm": [
+        -19.41,
+        447.35,
+        18.48
+      ],
+      "previous_photo": "DJI_20260417090837_0496_V.JPG",
+      "image": "cases/SJ-31_south_14.png",
+      "photo_comparison_crop": [
+        79,
+        0,
+        2207,
+        1783
+      ]
+    },
+    {
+      "instance": "SJ-32_east_21",
+      "type": "SJ-32",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        9.29,
+        4.08
+      ],
+      "enu_xyz_m": [
+        1.674491,
+        3.891195,
+        3.3
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "H 轴 Y，东立面 A–H 数字尺寸链",
+        "z": "东立面 H 侧柱上皮 +3.990 m + 大样90 mm"
+      },
+      "axis_cross": "⑫/H",
+      "seat_mark_uv_elevation_px": [
+        1367.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1372.0,
+      "orientation_outward_in_enu": [
+        0.9743752151626635,
+        1.0249843608937228
+      ],
+      "pose_quality": "三向数值链",
+      "previous_enu_xyz_m": [
+        1.798075,
+        4.414965,
+        3.25502
+      ],
+      "delta_enu_mm": [
+        -123.58,
+        -523.77,
+        44.98
+      ],
+      "previous_photo": null,
+      "image": "cases/SJ-32_east_21.png",
+      "photo_comparison_crop": null
+    },
+    {
+      "instance": "SJ-32_east_26",
+      "type": "SJ-32",
+      "facade": "east",
+      "zone": "baoxia",
+      "cad_xyz_m": [
+        40.725,
+        -9.29,
+        4.135
+      ],
+      "enu_xyz_m": [
+        2.14465,
+        -14.682855,
+        3.355
+      ],
+      "derived_from": {
+        "x": "⑫轴 X，北立面底部数字尺寸链",
+        "y": "A 轴 Y，东立面 A–H 数字尺寸链",
+        "z": "东立面 A 侧同列尺寸链 + 大样90 mm，3-3剖面交叉核对"
+      },
+      "axis_cross": "⑫/A",
+      "seat_mark_uv_elevation_px": [
+        487.5,
+        672.0
+      ],
+      "catalog_center_u_px_for_identity_only": 484.0,
+      "orientation_outward_in_enu": [
+        1.0249843608937228,
+        -0.9743752151626635
+      ],
+      "pose_quality": "三向数值链",
+      "previous_enu_xyz_m": [
+        2.181615,
+        -14.993565,
+        3.19443
+      ],
+      "delta_enu_mm": [
+        -36.96,
+        310.71,
+        160.57
+      ],
+      "previous_photo": "DJI_20260417090839_0499_V.JPG",
+      "image": "cases/SJ-32_east_26.png",
+      "photo_comparison_crop": [
+        1255,
+        308,
+        2391,
+        1444
+      ]
+    },
+    {
+      "instance": "SJ-33_north_08",
+      "type": "SJ-33",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        29.16936,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -9.916144,
+        5.127669,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        987.5,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 988.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -10.0547,
+        5.255125,
+        4.80778
+      ],
+      "delta_enu_mm": [
+        138.56,
+        -127.46,
+        -124.16
+      ],
+      "previous_photo": "DJI_20260417090630_0315_V.JPG",
+      "image": "cases/SJ-33_north_08.png",
+      "photo_comparison_crop": [
+        2928,
+        117,
+        4328,
+        1517
+      ]
+    },
+    {
+      "instance": "SJ-33_north_09",
+      "type": "SJ-33",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        24.85494,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -14.229183,
+        5.018495,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1191.5,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1192.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -14.14145,
+        5.125405,
+        4.80937
+      ],
+      "delta_enu_mm": [
+        -87.73,
+        -106.91,
+        -125.75
+      ],
+      "previous_photo": "DJI_20260417090633_0320_V.JPG",
+      "image": "cases/SJ-33_north_09.png",
+      "photo_comparison_crop": [
+        3268,
+        0,
+        4620,
+        1131
+      ]
+    },
+    {
+      "instance": "SJ-33_north_10",
+      "type": "SJ-33",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        31.75957,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -7.326765,
+        5.193213,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        864.75,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 865.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -7.5124,
+        5.335955,
+        4.81007
+      ],
+      "delta_enu_mm": [
+        185.63,
+        -142.74,
+        -126.45
+      ],
+      "previous_photo": "DJI_20260417090626_0310_V.JPG",
+      "image": "cases/SJ-33_north_10.png",
+      "photo_comparison_crop": [
+        3549,
+        314,
+        4777,
+        1542
+      ]
+    },
+    {
+      "instance": "SJ-33_north_12",
+      "type": "SJ-33",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        22.24359,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -16.839703,
+        4.952415,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1315.25,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1316.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -16.781705,
+        5.040345,
+        4.80758
+      ],
+      "delta_enu_mm": [
+        -58.0,
+        -87.93,
+        -123.96
+      ],
+      "previous_photo": "DJI_20260417090636_0324_V.JPG",
+      "image": "cases/SJ-33_north_12.png",
+      "photo_comparison_crop": [
+        3337,
+        0,
+        4671,
+        1148
+      ]
+    },
+    {
+      "instance": "SJ-33_south_08",
+      "type": "SJ-33",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        28.80615,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -9.732,
+        -16.500706,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1848.5,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1849.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -9.631155,
+        -16.460045,
+        4.75015
+      ],
+      "delta_enu_mm": [
+        -100.84,
+        -40.66,
+        -90.02
+      ],
+      "previous_photo": "DJI_20260417090826_0481_V.JPG",
+      "image": "cases/SJ-33_south_08.png",
+      "photo_comparison_crop": [
+        2283,
+        843,
+        3435,
+        1995
+      ]
+    },
+    {
+      "instance": "SJ-33_south_09",
+      "type": "SJ-33",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        22.23072,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -16.305328,
+        -16.667094,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1536.75,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1537.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -16.28127,
+        -16.645685,
+        4.75242
+      ],
+      "delta_enu_mm": [
+        -24.06,
+        -21.41,
+        -92.29
+      ],
+      "previous_photo": "DJI_20260417090818_0469_V.JPG",
+      "image": "cases/SJ-33_south_09.png",
+      "photo_comparison_crop": [
+        2915,
+        677,
+        3934,
+        1695
+      ]
+    },
+    {
+      "instance": "SJ-33_south_11",
+      "type": "SJ-33",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        31.40691,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -7.132072,
+        -16.434894,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1971.75,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1972.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -7.032145,
+        -16.390315,
+        4.75271
+      ],
+      "delta_enu_mm": [
+        -99.93,
+        -44.58,
+        -92.58
+      ],
+      "previous_photo": "DJI_20260417090829_0485_V.JPG",
+      "image": "cases/SJ-33_south_11.png",
+      "photo_comparison_crop": [
+        2242,
+        201,
+        3523,
+        1482
+      ]
+    },
+    {
+      "instance": "SJ-33_south_12",
+      "type": "SJ-33",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        24.83603,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -13.700849,
+        -16.601168,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1660.25,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1660.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -13.66298,
+        -16.56609,
+        4.75114
+      ],
+      "delta_enu_mm": [
+        -37.87,
+        -35.08,
+        -91.01
+      ],
+      "previous_photo": "DJI_20260417090818_0469_V.JPG",
+      "image": "cases/SJ-33_south_12.png",
+      "photo_comparison_crop": [
+        3856,
+        813,
+        4822,
+        1780
+      ]
+    },
+    {
+      "instance": "SJ-34_north_13",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        20.53058,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -18.552164,
+        4.909068,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1396.75,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1397.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -18.68155,
+        4.982155,
+        4.8076
+      ],
+      "delta_enu_mm": [
+        129.39,
+        -73.09,
+        -123.98
+      ],
+      "previous_photo": "DJI_20260417090638_0326_V.JPG",
+      "image": "cases/SJ-34_north_13.png",
+      "photo_comparison_crop": [
+        3431,
+        95,
+        4544,
+        1208
+      ]
+    },
+    {
+      "instance": "SJ-34_north_14",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        32.52172,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -6.564859,
+        5.212499,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        828.5,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 829.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -6.687555,
+        5.363905,
+        4.81038
+      ],
+      "delta_enu_mm": [
+        122.7,
+        -151.41,
+        -126.76
+      ],
+      "previous_photo": "DJI_20260417090628_0313_V.JPG",
+      "image": "cases/SJ-34_north_14.png",
+      "photo_comparison_crop": [
+        2432,
+        0,
+        3960,
+        1235
+      ]
+    },
+    {
+      "instance": "SJ-34_north_16",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        21.37657,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -17.706439,
+        4.930476,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1356.5,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1357.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -17.814975,
+        5.008645,
+        4.80765
+      ],
+      "delta_enu_mm": [
+        108.54,
+        -78.17,
+        -124.03
+      ],
+      "previous_photo": "DJI_20260417091045_0665_V.JPG",
+      "image": "cases/SJ-34_north_16.png",
+      "photo_comparison_crop": [
+        3183,
+        309,
+        4389,
+        1515
+      ]
+    },
+    {
+      "instance": "SJ-34_north_17",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        26.57222,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -12.512454,
+        5.06195,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1110.25,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1113.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -12.67227,
+        5.171455,
+        4.80805
+      ],
+      "delta_enu_mm": [
+        159.82,
+        -109.5,
+        -124.43
+      ],
+      "previous_photo": "DJI_20260417090632_0318_V.JPG",
+      "image": "cases/SJ-34_north_17.png",
+      "photo_comparison_crop": [
+        3253,
+        0,
+        4514,
+        1032
+      ]
+    },
+    {
+      "instance": "SJ-34_north_19",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        30.89755,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -8.188508,
+        5.1714,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        905.75,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 909.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -8.34989,
+        5.310465,
+        4.80839
+      ],
+      "delta_enu_mm": [
+        161.38,
+        -139.07,
+        -124.77
+      ],
+      "previous_photo": "DJI_20260417090627_0311_V.JPG",
+      "image": "cases/SJ-34_north_19.png",
+      "photo_comparison_crop": [
+        3492,
+        771,
+        4578,
+        1857
+      ]
+    },
+    {
+      "instance": "SJ-34_north_20",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        23.97253,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -15.111317,
+        4.996165,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1233.25,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1233.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -15.233425,
+        5.091485,
+        4.8082
+      ],
+      "delta_enu_mm": [
+        122.11,
+        -95.32,
+        -124.58
+      ],
+      "previous_photo": "DJI_20260417090634_0321_V.JPG",
+      "image": "cases/SJ-34_north_20.png",
+      "photo_comparison_crop": [
+        3435,
+        0,
+        4595,
+        1148
+      ]
+    },
+    {
+      "instance": "SJ-34_north_21",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        28.25948,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -10.825742,
+        5.104645,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1030.5,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1029.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -10.89898,
+        5.228675,
+        4.81112
+      ],
+      "delta_enu_mm": [
+        73.24,
+        -124.03,
+        -127.5
+      ],
+      "previous_photo": "DJI_20260417090631_0317_V.JPG",
+      "image": "cases/SJ-34_north_21.png",
+      "photo_comparison_crop": [
+        2950,
+        0,
+        4312,
+        1233
+      ]
+    },
+    {
+      "instance": "SJ-34_north_22",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        23.11653,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -15.96704,
+        4.974505,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1273.75,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1274.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -16.069515,
+        5.065095,
+        4.81058
+      ],
+      "delta_enu_mm": [
+        102.47,
+        -90.59,
+        -126.96
+      ],
+      "previous_photo": "DJI_20260417090634_0321_V.JPG",
+      "image": "cases/SJ-34_north_22.png",
+      "photo_comparison_crop": [
+        3609,
+        257,
+        4646,
+        1295
+      ]
+    },
+    {
+      "instance": "SJ-34_north_23",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        25.71623,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -13.368177,
+        5.040289,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1150.75,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1154.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -13.52027,
+        5.145755,
+        4.80832
+      ],
+      "delta_enu_mm": [
+        152.09,
+        -105.47,
+        -124.7
+      ],
+      "previous_photo": "DJI_20260417090633_0319_V.JPG",
+      "image": "cases/SJ-34_north_23.png",
+      "photo_comparison_crop": [
+        3319,
+        0,
+        4539,
+        1078
+      ]
+    },
+    {
+      "instance": "SJ-34_north_24",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        30.03693,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -9.048853,
+        5.149623,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        946.5,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 949.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -9.208785,
+        5.282845,
+        4.8095
+      ],
+      "delta_enu_mm": [
+        159.93,
+        -133.22,
+        -125.88
+      ],
+      "previous_photo": "DJI_20260417090630_0315_V.JPG",
+      "image": "cases/SJ-34_north_24.png",
+      "photo_comparison_crop": [
+        2784,
+        0,
+        4181,
+        1274
+      ]
+    },
+    {
+      "instance": "SJ-34_north_25",
+      "type": "SJ-34",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        27.43423,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -11.650727,
+        5.083762,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "north 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1069.5,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1069.5,
+      "orientation_outward_in_enu": [
+        -0.02530457286552966,
+        0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -11.752215,
+        5.201665,
+        4.80999
+      ],
+      "delta_enu_mm": [
+        101.49,
+        -117.9,
+        -126.37
+      ],
+      "previous_photo": "DJI_20260417090628_0312_V.JPG",
+      "image": "cases/SJ-34_north_25.png",
+      "photo_comparison_crop": [
+        3924,
+        1938,
+        4790,
+        2804
+      ]
+    },
+    {
+      "instance": "SJ-34_south_15",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        20.50187,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -18.033628,
+        -16.710842,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1454.75,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1458.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -17.985865,
+        -16.684765,
+        4.74876
+      ],
+      "delta_enu_mm": [
+        -47.76,
+        -26.08,
+        -88.63
+      ],
+      "previous_photo": "DJI_20260417090819_0471_V.JPG",
+      "image": "cases/SJ-34_south_15.png",
+      "photo_comparison_crop": [
+        2136,
+        1217,
+        2940,
+        2021
+      ]
+    },
+    {
+      "instance": "SJ-34_south_16",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        28.0157,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -10.522198,
+        -16.520708,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1811.0,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1814.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -10.46018,
+        -16.483925,
+        4.71163
+      ],
+      "delta_enu_mm": [
+        -62.02,
+        -36.78,
+        -51.5
+      ],
+      "previous_photo": "DJI_20260417090826_0481_V.JPG",
+      "image": "cases/SJ-34_south_16.png",
+      "photo_comparison_crop": [
+        2025,
+        883,
+        2943,
+        1801
+      ]
+    },
+    {
+      "instance": "SJ-34_south_17",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        21.36102,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -17.174747,
+        -16.689102,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1495.5,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1496.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -17.187615,
+        -16.661795,
+        4.75059
+      ],
+      "delta_enu_mm": [
+        12.87,
+        -27.31,
+        -90.46
+      ],
+      "previous_photo": "DJI_20260417090820_0473_V.JPG",
+      "image": "cases/SJ-34_south_17.png",
+      "photo_comparison_crop": [
+        2440,
+        1161,
+        3262,
+        1983
+      ]
+    },
+    {
+      "instance": "SJ-34_south_18",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        30.55569,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -7.983028,
+        -16.456434,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1931.5,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1932.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -7.96556,
+        -16.41256,
+        4.75043
+      ],
+      "delta_enu_mm": [
+        -17.47,
+        -43.87,
+        -90.3
+      ],
+      "previous_photo": "DJI_20260417090828_0484_V.JPG",
+      "image": "cases/SJ-34_south_18.png",
+      "photo_comparison_crop": [
+        2110,
+        0,
+        3133,
+        948
+      ]
+    },
+    {
+      "instance": "SJ-34_south_19",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        23.96036,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -14.576246,
+        -16.623326,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1618.75,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1622.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -14.53825,
+        -16.594475,
+        4.7548
+      ],
+      "delta_enu_mm": [
+        -38.0,
+        -28.85,
+        -94.67
+      ],
+      "previous_photo": "DJI_20260417090823_0477_V.JPG",
+      "image": "cases/SJ-34_south_19.png",
+      "photo_comparison_crop": [
+        1652,
+        1031,
+        2546,
+        1924
+      ]
+    },
+    {
+      "instance": "SJ-34_south_20",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        32.2849,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -6.254368,
+        -16.412677,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        2013.25,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 2013.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -6.25754,
+        -16.369005,
+        4.71163
+      ],
+      "delta_enu_mm": [
+        3.17,
+        -43.67,
+        -51.5
+      ],
+      "previous_photo": "DJI_20260417090830_0486_V.JPG",
+      "image": "cases/SJ-34_south_20.png",
+      "photo_comparison_crop": [
+        2461,
+        244,
+        3504,
+        1287
+      ]
+    },
+    {
+      "instance": "SJ-34_south_21",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        33.14173,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -5.397815,
+        -16.390996,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        2053.75,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 2057.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -5.332475,
+        -16.34224,
+        4.71163
+      ],
+      "delta_enu_mm": [
+        -65.34,
+        -48.76,
+        -51.5
+      ],
+      "previous_photo": "DJI_20260417090830_0486_V.JPG",
+      "image": "cases/SJ-34_south_21.png",
+      "photo_comparison_crop": [
+        2914,
+        283,
+        3980,
+        1349
+      ]
+    },
+    {
+      "instance": "SJ-34_south_22",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        27.21998,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -11.317664,
+        -16.540843,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1773.25,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1773.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -11.357595,
+        -16.506675,
+        4.71163
+      ],
+      "delta_enu_mm": [
+        39.93,
+        -34.17,
+        -51.5
+      ],
+      "previous_photo": "DJI_20260417090825_0480_V.JPG",
+      "image": "cases/SJ-34_south_22.png",
+      "photo_comparison_crop": [
+        1982,
+        941,
+        2885,
+        1843
+      ]
+    },
+    {
+      "instance": "SJ-34_south_23",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        26.42386,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -12.113532,
+        -16.560989,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1735.5,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1736.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -12.11731,
+        -16.52445,
+        4.71163
+      ],
+      "delta_enu_mm": [
+        3.78,
+        -36.54,
+        -51.5
+      ],
+      "previous_photo": "DJI_20260417090825_0479_V.JPG",
+      "image": "cases/SJ-34_south_23.png",
+      "photo_comparison_crop": [
+        1942,
+        915,
+        2825,
+        1799
+      ]
+    },
+    {
+      "instance": "SJ-34_south_24",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        25.62731,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -12.909827,
+        -16.581145,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1697.75,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1701.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -12.86017,
+        -16.544115,
+        4.7478
+      ],
+      "delta_enu_mm": [
+        -49.66,
+        -37.03,
+        -87.67
+      ],
+      "previous_photo": "DJI_20260417090824_0478_V.JPG",
+      "image": "cases/SJ-34_south_24.png",
+      "photo_comparison_crop": [
+        2029,
+        1037,
+        2895,
+        1903
+      ]
+    },
+    {
+      "instance": "SJ-34_south_25",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        29.67565,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -8.862782,
+        -16.478703,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1889.75,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1893.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -8.79378,
+        -16.43914,
+        4.75041
+      ],
+      "delta_enu_mm": [
+        -69.0,
+        -39.56,
+        -90.28
+      ],
+      "previous_photo": "DJI_20260417090828_0484_V.JPG",
+      "image": "cases/SJ-34_south_25.png",
+      "photo_comparison_crop": [
+        1667,
+        0,
+        2713,
+        902
+      ]
+    },
+    {
+      "instance": "SJ-34_south_26",
+      "type": "SJ-34",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        23.08995,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -15.44637,
+        -16.645352,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "south 立面坐斗中心图面量读，按纵向轴距标定",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": null,
+      "seat_mark_uv_elevation_px": [
+        1577.5,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1577.5,
+      "orientation_outward_in_enu": [
+        0.02530457286552966,
+        -0.9996797880281931
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -15.633315,
+        -16.622325,
+        4.75336
+      ],
+      "delta_enu_mm": [
+        186.94,
+        -23.03,
+        -93.23
+      ],
+      "previous_photo": "DJI_20260417090823_0476_V.JPG",
+      "image": "cases/SJ-34_south_26.png",
+      "photo_comparison_crop": [
+        2108,
+        1089,
+        2947,
+        1928
+      ]
+    },
+    {
+      "instance": "SJ-35_north_27",
+      "type": "SJ-35",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        19.59,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -19.492441,
+        4.885267,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "5 轴 X，纵向数字尺寸链",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": "5轴/north外廊",
+      "seat_mark_uv_elevation_px": [
+        1441.5,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 1440.0,
+      "orientation_outward_in_enu": [
+        -1.0249843608937228,
+        0.9743752151626635
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -19.30613,
+        4.96017,
+        4.77274
+      ],
+      "delta_enu_mm": [
+        -186.31,
+        -74.9,
+        -89.12
+      ],
+      "previous_photo": "DJI_20260417091034_0649_V.JPG",
+      "image": "cases/SJ-35_north_27.png",
+      "photo_comparison_crop": [
+        3437,
+        1804,
+        4024,
+        2391
+      ]
+    },
+    {
+      "instance": "SJ-35_north_28",
+      "type": "SJ-35",
+      "facade": "north",
+      "zone": "front",
+      "cad_xyz_m": [
+        34.025,
+        10.81937,
+        5.46362
+      ],
+      "enu_xyz_m": [
+        -5.062064,
+        5.250539,
+        4.683622
+      ],
+      "derived_from": {
+        "x": "9 轴 X，纵向数字尺寸链",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "north 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": "9轴/north外廊",
+      "seat_mark_uv_elevation_px": [
+        757.0,
+        665.0
+      ],
+      "catalog_center_u_px_for_identity_only": 768.0,
+      "orientation_outward_in_enu": [
+        0.9743752151626635,
+        1.0249843608937228
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -4.872645,
+        5.310975,
+        4.77651
+      ],
+      "delta_enu_mm": [
+        -189.42,
+        -60.44,
+        -92.89
+      ],
+      "previous_photo": "DJI_20260417090626_0309_V.JPG",
+      "image": "cases/SJ-35_north_28.png",
+      "photo_comparison_crop": [
+        3079,
+        134,
+        3866,
+        961
+      ]
+    },
+    {
+      "instance": "SJ-35_south_27",
+      "type": "SJ-35",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        19.59,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -18.945202,
+        -16.733916,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "5 轴 X，纵向数字尺寸链",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": "5轴/south外廊",
+      "seat_mark_uv_elevation_px": [
+        1411.5,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 1412.0,
+      "orientation_outward_in_enu": [
+        -0.9743752151626635,
+        -1.0249843608937228
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -18.665765,
+        -16.700435,
+        4.72127
+      ],
+      "delta_enu_mm": [
+        -279.44,
+        -33.48,
+        -61.14
+      ],
+      "previous_photo": "DJI_20260417090816_0467_V.JPG",
+      "image": "cases/SJ-35_south_27.png",
+      "photo_comparison_crop": [
+        2275,
+        361,
+        3354,
+        1439
+      ]
+    },
+    {
+      "instance": "SJ-35_south_29",
+      "type": "SJ-35",
+      "facade": "south",
+      "zone": "front",
+      "cad_xyz_m": [
+        34.025,
+        -10.80673,
+        5.44013
+      ],
+      "enu_xyz_m": [
+        -4.514824,
+        -16.368645,
+        4.660134
+      ],
+      "derived_from": {
+        "x": "9 轴 X，纵向数字尺寸链",
+        "y": "平面图外廊柱轴图面量读，采用同排柱中心线",
+        "z": "south 立面坐斗底/平板枋上皮图面量读，用两个标高箭头定尺"
+      },
+      "axis_cross": "9轴/south外廊",
+      "seat_mark_uv_elevation_px": [
+        2095.5,
+        657.8
+      ],
+      "catalog_center_u_px_for_identity_only": 2100.0,
+      "orientation_outward_in_enu": [
+        1.0249843608937228,
+        -0.9743752151626635
+      ],
+      "pose_quality": "含图面量读",
+      "previous_enu_xyz_m": [
+        -4.263755,
+        -16.312925,
+        4.74198
+      ],
+      "delta_enu_mm": [
+        -251.07,
+        -55.72,
+        -81.85
+      ],
+      "previous_photo": "DJI_20260417090843_0505_V.JPG",
+      "image": "cases/SJ-35_south_29.png",
+      "photo_comparison_crop": [
+        2647,
+        0,
+        4049,
+        1239
+      ]
+    }
+  ],
+  "evidence_notes": {
+    "三向数值链": "两处抱厦角科。取 ⑫/A、⑫/H 轴交点作为 XY，柱上皮加大样中到坐斗底的 90 mm。A 侧按同侧两条数字链复核。",
+    "含图面量读": "其余 61 件至少一轴需要量图。北南前殿各按平面同排柱轴读取 Y。图面量读的 Z 使用各排立面画出的坐斗接触线。清单的数值位数用于复算，不代表图纸量测精度。",
+    "elevation_pick_points": "立面图红点标示两处数值链角科在原图中的示意位置，两处的 Z 由尺寸链得出。",
+    "old_pose": "对照为现有手工校准版 OBJ。原片只用于显示投影。模型使用既有工程坐标配准。",
+    "column_context": "新模型两份各 131 组。含上下文版在斗栱组中显示大样模板的柱段。本体版可独立查看斗栱轮廓。两份的 68 个非斗栱组均逐顶点、逐面沿用。"
+  },
+  "verification": {
+    "models": {
+      "facade_dougong_drawing_with_ctx.obj": {
+        "groups": 131,
+        "repositioned_dougong": 63,
+        "copied_groups_equal": 68,
+        "max_abs_exported_seat_xyz_difference_mm": 0.004
+      },
+      "facade_dougong_drawing_body.obj": {
+        "groups": 131,
+        "repositioned_dougong": 63,
+        "copied_groups_equal": 68,
+        "max_abs_exported_seat_xyz_difference_mm": 0.004
+      }
+    },
+    "case_images": 63,
+    "photographic_comparisons": 62,
+    "without_usable_photo": "SJ-32_east_21"
+  }
+}

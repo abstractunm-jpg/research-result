@@ -1,6 +1,7 @@
 # 济南清真南大寺精修点云
 
 - [精修点云全流程详解](docs/精修点云全流程详解.md)
+- [Stage 0 人工标定与初始粗对齐](cad_to_3d/)
 - [语义分层 DXF 重建规范](docs/语义分层DXF全自动重建与点云融合规范.md) · [50 柱平面图示例](docs/examples/dxf_columns_demo/nandasi_50_columns_plan.dxf) · [预览图](docs/examples/dxf_columns_demo/nandasi_50_columns_dxf_preview.png)
 - [118.2 万点展示 PLY](stage3_refinement/experiments/pointcloud_fusion_enu/facade_fused_colored.ply) · [四视角渲染](stage3_refinement/experiments/pointcloud_fusion_enu/fusion_overview_renders.png) · [融合报告](stage3_refinement/experiments/pointcloud_fusion_enu/pointcloud_fusion_report.json)
 - [131 件立面本体 OBJ](stage3_refinement/experiments/facade_131_lineart_review/stage3_ba_facade_refined.obj) · [含上下文 OBJ](stage3_refinement/experiments/facade_131_lineart_review/stage3_ba_facade_with_ctx.obj) · [逐件总检索引](stage3_refinement/experiments/facade_131_lineart_review/index.html)
